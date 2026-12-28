@@ -1,107 +1,100 @@
-// src/App.jsx
-import React from 'react';
-import { Routes, Route } from 'react-router-dom';
-import { HelmetProvider } from 'react-helmet-async'; // ✅ ADD THIS
-import { Toaster } from 'react-hot-toast';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
+import { Component, lazy, Suspense, useEffect } from 'react';
+import { Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
+import meta from '../../backend/site_meta.json';
+import Layout from './components/Layout';
+import { Loading } from './components/ui';
+import { company } from './data/company';
 import Home from './pages/Home';
-import Products from './pages/Products';
-import ProductDetail from './pages/ProductDetail';
-import Testimonials from './pages/Testimonials';
-import Contact from './pages/Contact';
-import Admin from './pages/Admin';
-import Login from './pages/Login';
-import Pricing from './pages/Pricing';
 
-// Tools Imports
-import Tools from './pages/Tools';
-import ResumeBuilder from './pages/tools/ResumeBuilder';
-import CoverLetterGenerator from './pages/tools/CoverLetterGenerator';
-import QRGenerator from './pages/tools/QRGenerator';
-import PDFToImage from './pages/tools/PDFToImage';
-import PDFToWord from './pages/tools/PDFToWord';
-import PDFToExcel from './pages/tools/PDFToExcel';
-import ImageToPDF from './pages/tools/ImageToPDF';
-import PDFCompressor from './pages/tools/PDFCompressor';
-import MergePDF from './pages/tools/MergePDF';
-import SplitPDF from './pages/tools/SplitPDF';
-import ImageResizer from './pages/tools/ImageResizer';
-import TextToPDF from './pages/tools/TextToPDF';
-import WebDevelopmentAgra from './pages/services/WebDevelopmentAgra';
-import HRMSSoftware from './pages/services/HRMSSoftware';
-import PropertyManagement from './pages/services/PropertyManagement';
-import WhatsAppAutomation from './pages/services/WhatsAppAutomation';
-import EnterpriseSoftware from './pages/services/EnterpriseSoftware';
+const page = (load) => lazy(load);
+const Products = page(() => import('./pages/Products'));
+const ProductDetail = page(() => import('./pages/ProductDetail'));
+const Demo = page(() => import('./pages/Demo'));
+const Service = page(() => import('./pages/Service'));
+const Tools = page(() => import('./pages/Tools'));
+const Pricing = page(() => import('./pages/Pricing'));
+const Reviews = page(() => import('./pages/Reviews'));
+const Contact = page(() => import('./pages/Contact'));
+const Login = page(() => import('./pages/Login'));
+const Account = page(() => import('./pages/Account'));
+const Admin = page(() => import('./pages/Admin'));
+const Legal = page(() => import('./pages/Legal'));
+const NotFound = page(() => import('./pages/NotFound'));
 
-import { useSecurity } from './hooks/useSecurity';
-
-function App() {
-  useSecurity();
-
-  return (
-    <HelmetProvider> {/* ✅ WRAP EVERYTHING WITH HelmetProvider */}
-      <Toaster 
-        position="top-right"
-        toastOptions={{
-          duration: 4000,
-          style: {
-            background: '#363636',
-            color: '#fff',
-            borderRadius: '12px',
-          },
-          success: {
-            duration: 3000,
-            iconTheme: {
-              primary: '#4ade80',
-              secondary: '#fff',
-            },
-          },
-          error: {
-            duration: 4000,
-            iconTheme: {
-              primary: '#ef4444',
-              secondary: '#fff',
-            },
-          },
-        }}
-      />
-      <Navbar />
-      <Routes>
-        {/* Main Pages */}
-        <Route path="/" element={<Home />} />
-        <Route path="/products" element={<Products />} />
-        <Route path="/products/:id" element={<ProductDetail />} />
-        <Route path="/products/category/:category" element={<Products />} />
-        <Route path="/testimonials" element={<Testimonials />} />
-        <Route path="/contact" element={<Contact />} />
-        <Route path="/admin" element={<Admin />} />
-        <Route path="/login" element={<Login />} />
-        <Route path="/pricing" element={<Pricing />} />
-        
-        {/* Tools Routes */}
-        <Route path="/tools" element={<Tools />} />
-        <Route path="/tools/resume-builder" element={<ResumeBuilder />} />
-        <Route path="/tools/cover-letter" element={<CoverLetterGenerator />} />
-        <Route path="/tools/qr-generator" element={<QRGenerator />} />
-        <Route path="/tools/pdf-to-image" element={<PDFToImage />} />
-        <Route path="/tools/pdf-to-word" element={<PDFToWord />} />
-        <Route path="/tools/pdf-to-excel" element={<PDFToExcel />} />
-        <Route path="/tools/image-to-pdf" element={<ImageToPDF />} />
-        <Route path="/tools/pdf-compressor" element={<PDFCompressor />} />
-        <Route path="/tools/merge-pdf" element={<MergePDF />} />
-        <Route path="/tools/split-pdf" element={<SplitPDF />} />
-        <Route path="/tools/image-resizer" element={<ImageResizer />} />
-        <Route path="/tools/text-to-pdf" element={<TextToPDF />} />
-        <Route path="/services/web-development-agra" element={<WebDevelopmentAgra />} />
-        <Route path="/services/hrms-software" element={<HRMSSoftware />} />
-        <Route path="/services/property-management" element={<PropertyManagement />} />
-        <Route path="/services/whatsapp-automation" element={<WhatsAppAutomation />} />
-        <Route path="/services/enterprise-software" element={<EnterpriseSoftware />} />
-      </Routes>
-      <Footer />
-    </HelmetProvider>
-  );
+const toolPages = {
+  'merge-pdf': page(() => import('./tools/MergePdf')), 'split-pdf': page(() => import('./tools/SplitPdf')),
+  'pdf-compressor': page(() => import('./tools/CompressPdf')), 'pdf-to-word': page(() => import('./tools/PdfToWord')),
+  'pdf-to-excel': page(() => import('./tools/PdfToExcel')), 'pdf-to-image': page(() => import('./tools/PdfToImage')),
+  'image-to-pdf': page(() => import('./tools/ImageToPdf')), 'image-resizer': page(() => import('./tools/ImageResizer')),
+  'qr-generator': page(() => import('./tools/QrCode')), 'resume-builder': page(() => import('./tools/Resume')),
+  'cover-letter': page(() => import('./tools/CoverLetter')), 'text-to-pdf': page(() => import('./tools/TextToPdf')),
+};
+function ToolPage() {
+  const Tool = toolPages[useParams().id];
+  return Tool ? <Tool /> : <NotFound />;
 }
 
-export default App;
+/** Title, scroll position and page-view counting on each navigation. */
+function usePage() {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (meta[pathname]) document.title = meta[pathname].title;
+    if (!hash) window.scrollTo({ top: 0, behavior: 'instant' });
+    window.gtag?.('event', 'page_view', { page_path: pathname });
+  }, [pathname, hash]);
+  useEffect(() => {
+    if (!company.analyticsId || window.location.hostname === 'localhost') return;
+    const s = document.createElement('script');
+    s.async = true;
+    s.src = `https://www.googletagmanager.com/gtag/js?id=${company.analyticsId}`;
+    document.head.append(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function gtag() { window.dataLayer.push(arguments); }; // eslint-disable-line prefer-rest-params
+    window.gtag('js', new Date());
+    window.gtag('config', company.analyticsId, { send_page_view: false });
+    window.gtag('event', 'page_view', { page_path: window.location.pathname });
+  }, []);
+}
+
+class Boundary extends Component {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  componentDidUpdate(prev) { if (prev.path !== this.props.path && this.state.failed) this.setState({ failed: false }); }
+  render() {
+    return this.state.failed
+      ? <div className="wrap py-24 text-center"><h1 className="!text-3xl">This page did not load</h1><p className="my-4">Reloading usually fixes it.</p><button type="button" className="btn" onClick={() => window.location.reload()}>Reload</button></div>
+      : this.props.children;
+  }
+}
+
+export default function App() {
+  usePage();
+  const { pathname } = useLocation();
+  return (
+    <Layout>
+      <Boundary path={pathname}>
+        <Suspense fallback={<Loading />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/products" element={<Products />} />
+            <Route path="/products/:slug" element={<ProductDetail />} />
+            <Route path="/demos/:slug" element={<Demo />} />
+            <Route path="/services/:id" element={<Service />} />
+            <Route path="/tools" element={<Tools />} />
+            <Route path="/tools/:id" element={<ToolPage />} />
+            <Route path="/pricing" element={<Pricing />} />
+            <Route path="/testimonials" element={<Reviews />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/forgot-password" element={<Navigate to="/login?forgot=1" replace />} />
+            <Route path="/reset-password" element={<Login reset />} />
+            <Route path="/account" element={<Account />} />
+            <Route path="/admin" element={<Admin />} />
+            {['privacy-policy', 'terms-of-service', 'refund-policy'].map((p) => <Route key={p} path={`/${p}`} element={<Legal page={p} />} />)}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
+      </Boundary>
+    </Layout>
+  );
+}

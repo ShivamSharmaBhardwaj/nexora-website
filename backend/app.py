@@ -1,252 +1,160 @@
-# backend/app.py
-import sys
-import os
-from flask import Flask, jsonify, request, send_from_directory
-from flask_cors import CORS
-from dotenv import load_dotenv
-from datetime import datetime
+"""Krynova Technologies website: JSON API plus the built React site from frontend/dist."""
+import json
+import logging
+import mimetypes
+from html import escape
 
-print("=" * 50, flush=True)
-print("🚀 Starting Krynova Backend...", flush=True)
+from flask import Flask, Response, jsonify, redirect, request, send_from_directory
+from werkzeug.exceptions import HTTPException
 
-# Load environment variables
-load_dotenv()
-print("✅ Environment loaded", flush=True)
+import config
+from db import get_db, init_db
+from routes import admin, auth, catalog, contact, payments, tools
+from security import BadInput
 
-# ============================================
-# CHECK RAZORPAY KEYS
-# ============================================
-RAZORPAY_KEY_ID = os.environ.get('RAZORPAY_KEY_ID')
-RAZORPAY_KEY_SECRET = os.environ.get('RAZORPAY_KEY_SECRET')
+logging.basicConfig(level=logging.INFO, format='%(levelname)s %(name)s: %(message)s')
 
-if RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET:
-    print(f"✅ Razorpay configured with Key ID: {RAZORPAY_KEY_ID[:10]}...", flush=True)
-else:
-    print("⚠️ WARNING: Razorpay keys not set!", flush=True)
-    print("   Please set RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET", flush=True)
+for ext, kind in (('.webp', 'image/webp'), ('.woff2', 'font/woff2'), ('.js', 'text/javascript'), ('.ttf', 'font/ttf')):
+    mimetypes.add_type(kind, ext)  # not known to every server
 
-# Detect if running on PythonAnywhere
-ON_PYTHONANYWHERE = 'PYTHONANYWHERE_DOMAIN' in os.environ
+app = Flask(__name__, static_folder=None)
+app.config['MAX_CONTENT_LENGTH'] = 1024 * 1024  # the API only receives small JSON; files never leave the browser
+app.url_map.strict_slashes = False
 
-# Set static folder path based on environment
-if ON_PYTHONANYWHERE:
-    STATIC_FOLDER = os.path.join(os.path.dirname(__file__), '..', 'frontend', 'dist')
-else:
-    STATIC_FOLDER = '../frontend/dist'
+for module in (auth, catalog, contact, payments, tools, admin):
+    app.register_blueprint(module.bp)
 
-# Initialize Flask app
-app = Flask(__name__, static_folder=STATIC_FOLDER, static_url_path='')
-app.url_map.strict_slashes = False 
-print("✅ Flask app created", flush=True)
+init_db()
 
-# Get PythonAnywhere username if deployed
-PA_USERNAME = os.environ.get('PYTHONANYWHERE_USERNAME', 'YOURUSERNAME')
+META = json.loads((config.BASE_DIR / 'site_meta.json').read_text(encoding='utf-8'))
+PRIVATE = ('/admin', '/login', '/account', '/reset-password')
 
-# CORS Configuration - Works everywhere
-CORS(app, 
-     origins=[
-         'http://localhost:5173',
-         'http://localhost:5174',
-         'http://127.0.0.1:5173',
-         'http://127.0.0.1:5174',
-         'https://nexora-website-epts.onrender.com',
-         'https://nexora-website-1.onrender.com',
-         f'https://{PA_USERNAME}.pythonanywhere.com'
-     ],
-     supports_credentials=True,
-     methods=['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS', 'PATCH'],
-     allow_headers=['Content-Type', 'Authorization', 'Accept'],
-     max_age=3600)
-print("✅ CORS configured", flush=True)
+CSP = '; '.join([
+    "default-src 'self'",
+    "script-src 'self' 'wasm-unsafe-eval' https://checkout.razorpay.com https://www.googletagmanager.com",
+    "style-src 'self' 'unsafe-inline'", "font-src 'self' data:", "img-src 'self' data: blob: https:",
+    "connect-src 'self' blob: data: https://*.razorpay.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
+    "frame-src https://*.razorpay.com https://www.youtube-nocookie.com", "worker-src 'self' blob:",
+    "object-src 'none'", "base-uri 'self'", "form-action 'self' https://*.razorpay.com", "frame-ancestors 'none'"])
 
-# Handle OPTIONS preflight for ALL routes
-@app.before_request
-def handle_preflight():
-    if request.method == 'OPTIONS':
-        response = app.make_default_options_response()
-        response.headers['Access-Control-Allow-Origin'] = '*'
-        response.headers['Access-Control-Allow-Methods'] = 'GET,POST,PUT,DELETE,OPTIONS,PATCH'
-        response.headers['Access-Control-Allow-Headers'] = 'Content-Type,Authorization,Accept'
-        response.headers['Access-Control-Max-Age'] = '3600'
-        return response
 
-# After request headers
 @app.after_request
-def after_request(response):
-    origin = request.headers.get('Origin', '')
-    allowed_origins = [
-        'http://localhost:5173',
-        'http://localhost:5174',
-        'http://127.0.0.1:5173',
-        'http://127.0.0.1:5174',
-    ]
-    if origin in allowed_origins or '.pythonanywhere.com' in origin or '.onrender.com' in origin:
-        response.headers['Access-Control-Allow-Origin'] = origin
-    else:
-        response.headers['Access-Control-Allow-Origin'] = '*'
-    
-    response.headers['Access-Control-Allow-Headers'] = 'Content-Type,Authorization,Accept'
-    response.headers['Access-Control-Allow-Methods'] = 'GET,POST,PUT,DELETE,OPTIONS,PATCH'
-    response.headers['Access-Control-Allow-Credentials'] = 'true'
+def headers(response):
+    response.headers.setdefault('Content-Security-Policy', CSP)
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    response.headers['X-Frame-Options'] = 'DENY'
+    response.headers['Referrer-Policy'] = 'strict-origin-when-cross-origin'
+    if request.path.startswith('/api/'):
+        response.headers['Cache-Control'] = 'no-store'
     return response
 
-# ============================================
-# IMPORT AND REGISTER ROUTES
-# ============================================
 
-print("📦 Importing routes...", flush=True)
+# ---------- errors: details go to the log, not to the visitor ----------
+@app.errorhandler(BadInput)
+def bad_input(exc):
+    return jsonify(message='Please check the highlighted fields.', errors=exc.errors), 400
 
-try:
-    from routes.auth_routes import auth_bp
-    app.register_blueprint(auth_bp, url_prefix='/api/auth')
-    print("  ✅ Auth routes loaded", flush=True)
-except Exception as e:
-    print(f"  ❌ Auth routes failed: {e}", flush=True)
 
-try:
-    from routes.project_routes import projects_bp
-    app.register_blueprint(projects_bp, url_prefix='/api/projects')
-    print("  ✅ Project routes loaded", flush=True)
-except Exception as e:
-    print(f"  ❌ Project routes failed: {e}", flush=True)
-
-try:
-    from routes.contact_routes import contact_bp
-    app.register_blueprint(contact_bp, url_prefix='/api/contact')
-    print("  ✅ Contact routes loaded", flush=True)
-except Exception as e:
-    print(f"  ❌ Contact routes failed: {e}", flush=True)
-
-try:
-    from routes.testimonial_routes import testimonials_bp
-    app.register_blueprint(testimonials_bp, url_prefix='/api/testimonials')
-    print("  ✅ Testimonial routes loaded", flush=True)
-except Exception as e:
-    print(f"  ❌ Testimonial routes failed: {e}", flush=True)
-
-try:
-    from routes.service_routes import service_bp
-    app.register_blueprint(service_bp, url_prefix='/api/services')
-    print("  ✅ Service routes loaded", flush=True)
-except Exception as e:
-    print(f"  ❌ Service routes failed: {e}", flush=True)
-    import traceback
-    traceback.print_exc()
-
-try:
-    from routes.tools_routes import tools_bp
-    app.register_blueprint(tools_bp, url_prefix='/api/tools')
-    print("  ✅ Tools routes loaded", flush=True)
-    print("  📋 Tools endpoints available at /api/tools/*")
-except Exception as e:
-    print(f"  ❌ Tools routes failed: {e}", flush=True)
-    import traceback
-    traceback.print_exc()
-
-# ============================================
-# PAYMENT ROUTES - NEW
-# ============================================
-
-try:
-    from routes.payment_routes import payment_bp  # ← CHANGE: payment → payment_routes
-    app.register_blueprint(payment_bp, url_prefix='/api')
-    print("  ✅ Payment routes loaded", flush=True)
-    print("  💳 Payment endpoints:")
-    print("     - POST /api/create-razorpay-order")
-    print("     - POST /api/verify-razorpay-payment")
-    print("     - GET  /api/premium/check")
-    print("     - POST /api/razorpay-webhook")
-except Exception as e:
-    print(f"  ❌ Payment routes failed: {e}", flush=True)
-    import traceback
-    traceback.print_exc()
-
-# ============================================
-# ROOT AND STATIC ROUTES
-# ============================================
-
-# Health check
-@app.route('/api/health')
-def health_check():
-    return jsonify({
-        'status': 'OK',
-        'database': 'SQLite',
-        'message': 'Krynova API is running',
-        'timestamp': datetime.now().isoformat()
-    })
-
-@app.route('/sitemap.xml')
-def sitemap():
-    return send_from_directory(app.static_folder, 'sitemap.xml', mimetype='application/xml')
-
-@app.route('/robots.txt')
-def robots():
-    return send_from_directory(app.static_folder, 'robots.txt', mimetype='text/plain')
-
-@app.route('/')
-def root():
-    try:
-        return send_from_directory(app.static_folder, 'index.html')
-    except:
-        return jsonify({
-            'name': 'Krynova Technologies API',
-            'version': '1.0.0',
-            'endpoints': {
-                'health': '/api/health',
-                'auth': '/api/auth',
-                'projects': '/api/projects',
-                'testimonials': '/api/testimonials',
-                'contact': '/api/contact',
-                'tools': '/api/tools',
-                'services': '/api/services',
-                'payment': '/api/create-razorpay-order'
-            }
-        })
-
-@app.route('/<path:path>')
-def serve_static(path):
-    try:
-        return send_from_directory(app.static_folder, path)
-    except:
-        if os.path.exists(os.path.join(app.static_folder, 'index.html')):
-            return send_from_directory(app.static_folder, 'index.html')
-        return jsonify({'error': 'Page not found'}), 404
-
-# ============================================
-# ERROR HANDLERS
-# ============================================
-
-@app.errorhandler(404)
-def not_found(e):
+@app.errorhandler(HTTPException)
+def http_error(exc):
     if request.path.startswith('/api/'):
-        return jsonify({'error': 'Not found'}), 404
-    if os.path.exists(os.path.join(app.static_folder, 'index.html')):
-        return send_from_directory(app.static_folder, 'index.html')
-    return jsonify({'error': 'Page not found'}), 404
+        return jsonify(message='Not found.' if exc.code == 404 else exc.description), exc.code
+    return exc
 
-# ============================================
-# DATABASE INITIALIZATION
-# ============================================
 
-print("🔧 Initializing database...", flush=True)
-try:
-    from config import init_db
-    init_db()
-    print("✅ Database initialized", flush=True)
-except Exception as e:
-    print(f"⚠️ Database warning: {e}", flush=True)
+@app.errorhandler(Exception)
+def crash(exc):
+    app.logger.exception('Error on %s %s', request.method, request.path)
+    if request.path.startswith('/api/'):
+        return jsonify(message='Something went wrong on our side. Please try again.'), 500
+    return 'Something went wrong. Please try again.', 500
 
-# ============================================
-# APPLICATION ENTRY POINT
-# ============================================
 
-# For PythonAnywhere - this is needed
-application = app
+@app.get('/api/health')
+def health():
+    with get_db() as db:
+        db.execute('SELECT 1 FROM projects LIMIT 1')
+    return jsonify(status='ok')
+
+
+# ---------- pages ----------
+def page_meta(path):
+    """(title, description, image) for a public page, or None if it does not exist."""
+    if path in META:
+        return META[path]['title'], META[path]['description'], None
+    kind, _, slug = path.strip('/').partition('/')
+    if kind in ('products', 'demos') and slug and '/' not in slug:
+        with get_db() as db:
+            p = db.execute('SELECT title, short_desc, image_url, demo_url FROM projects WHERE is_active=1 AND slug=?', (slug,)).fetchone()
+        if p and (kind == 'products' or p['demo_url'] == path):
+            label = 'software' if kind == 'products' else 'live demo'
+            return f"{p['title']} {label} | Krynova Technologies", p['short_desc'] or '', p['image_url']
+    return None
+
+
+def render_page(path):
+    index = config.DIST_DIR / 'index.html'
+    if not index.exists():
+        return 'The website files are missing. Upload the frontend/dist folder.', 503
+    meta, private = page_meta(path), path in PRIVATE
+    title, description, image = meta or ('Krynova Technologies' if private else 'Page not found | Krynova Technologies', '', None)
+    url = config.SITE_URL + ('' if path == '/' else path)
+    image = image if image and image.startswith('http') else config.SITE_URL + (image or '/og.jpg')
+    tags = [f'<title>{escape(title)}</title>', f'<meta name="description" content="{escape(description)}">']
+    if meta:
+        tags += [f'<link rel="canonical" href="{escape(url or config.SITE_URL)}">', '<meta property="og:type" content="website">',
+                 '<meta property="og:site_name" content="Krynova Technologies">',
+                 f'<meta property="og:title" content="{escape(title)}">',
+                 f'<meta property="og:description" content="{escape(description)}">',
+                 f'<meta property="og:url" content="{escape(url)}">', f'<meta property="og:image" content="{escape(image)}">',
+                 '<meta name="twitter:card" content="summary_large_image">']
+    else:
+        tags.append('<meta name="robots" content="noindex">')
+    html = index.read_text(encoding='utf-8').replace('<!--PAGE_META-->', '\n    '.join(tags))
+    response = Response(html, 200 if meta or private else 404, mimetype='text/html')
+    response.headers['Cache-Control'] = 'no-cache'  # a new upload shows up immediately
+    return response
+
+
+@app.get('/sitemap.xml')
+def sitemap():
+    paths = list(META)
+    with get_db() as db:
+        for r in db.execute('SELECT slug, demo_url FROM projects WHERE is_active=1 ORDER BY priority DESC'):
+            paths.append(f"/products/{r['slug']}")
+            if r['demo_url'] == f"/demos/{r['slug']}":
+                paths.append(r['demo_url'])
+    urls = ''.join(f"<url><loc>{escape(config.SITE_URL + p)}</loc></url>" for p in paths)
+    return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
+                    mimetype='application/xml')
+
+
+@app.get('/robots.txt')
+def robots():
+    return Response(f'User-agent: *\nDisallow: /api/\nDisallow: /admin\nDisallow: /account\n\nSitemap: {config.SITE_URL}/sitemap.xml\n',
+                    mimetype='text/plain')
+
+
+@app.get('/', defaults={'path': ''})
+@app.get('/<path:path>')
+def site(path):
+    if path.startswith('api/'):
+        return jsonify(message='Not found.'), 404
+    if path and path != 'index.html' and (config.DIST_DIR / path).is_file():
+        response = send_from_directory(config.DIST_DIR, path)
+        hashed = path.startswith('assets/')
+        response.headers['Cache-Control'] = 'public, max-age=31536000, immutable' if hashed else 'public, max-age=86400'
+        return response
+    if path.startswith('assets/'):
+        return 'Not found', 404
+    if path.startswith('products/') and path[9:].isdigit():  # links from the previous site
+        with get_db() as db:
+            row = db.execute('SELECT slug FROM projects WHERE id=?', (int(path[9:]),)).fetchone()
+        return redirect(f"/products/{row['slug']}" if row else '/products', 301)
+    return render_page('/' + path.strip('/'))
+
+
+application = app  # the name PythonAnywhere looks for
 
 if __name__ == '__main__':
-    port = int(os.getenv('PORT', 8080))
-    print(f"🌐 Server starting at: http://localhost:{port}", flush=True)
-    print(f"📊 Health check: http://localhost:{port}/api/health", flush=True)
-    print("=" * 50, flush=True)
-    
-    app.run(debug=True, host='0.0.0.0', port=port)
+    app.run(port=8080, debug=False)
