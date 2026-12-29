@@ -1,0 +1,1 @@
+import{r as a}from"./index-Bhgz6e2P.js";function o(t,r){const[e,s]=a.useState(()=>{try{return{...r,...JSON.parse(localStorage.getItem(t))}}catch{return r}});return a.useEffect(()=>{try{localStorage.setItem(t,JSON.stringify(e))}catch{}},[t,e]),[e,s,()=>s(r)]}export{o as u};

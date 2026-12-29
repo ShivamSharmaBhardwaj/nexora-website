@@ -1,1 +1,0 @@
-import{r as e,c as u}from"./index-88wFfCDm.js";let s=null;function n(){const[c,r]=e.useState({products:s,error:null});return e.useEffect(()=>{u("/projects").then(t=>{s=t,r({products:t,error:null})}).catch(t=>r(o=>({...o,error:t.message})))},[]),c}export{n as u};
