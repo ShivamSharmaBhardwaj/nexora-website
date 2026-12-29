@@ -95,9 +95,9 @@ const PropertyManagement = () => {
       {/* ========================================== */}
       <Helmet>
         {/* ===== SEO TAGS ===== */}
-        <title>Property Management System - Best Real Estate Management Software | Krynova Technologies</title>
-        <meta name="description" content="Krynova Technologies offers the best property management system in India for real estate businesses. Features include tenant management, rent collection, property tracking, and maintenance. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free demo available." />
-        <meta name="keywords" content="property management system India, real estate management software, tenant management system, rent collection software, property tracking software, best property management software Agra, real estate software Delhi, property management solution Mumbai, Krynova property management, real estate CRM India, global property management" />
+        <title>Property Management System - Best Real Estate Management Software | Nipunantra Technologies</title>
+        <meta name="description" content="Nipunantra Technologies offers the best property management system in India for real estate businesses. Features include tenant management, rent collection, property tracking, and maintenance. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free demo available." />
+        <meta name="keywords" content="property management system India, real estate management software, tenant management system, rent collection software, property tracking software, best property management software Agra, real estate software Delhi, property management solution Mumbai, Nipunantra property management, real estate CRM India, global property management" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -127,7 +127,7 @@ const PropertyManagement = () => {
         
         {/* ===== AEO TAGS - Answer Engine Optimization ===== */}
         <meta name="question" content="What is the best property management system in India?" />
-        <meta name="answer" content="Krynova Technologies offers the best property management system in India with features including tenant management, rent collection, property tracking, maintenance management, and financial reporting. Trusted by 50+ real estate businesses across India and globally." />
+        <meta name="answer" content="Nipunantra Technologies offers the best property management system in India with features including tenant management, rent collection, property tracking, maintenance management, and financial reporting. Trusted by 50+ real estate businesses across India and globally." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -142,11 +142,11 @@ const PropertyManagement = () => {
         <meta name="service-availability" content="India, Worldwide" />
         
         {/* ===== Open Graph ===== */}
-        <meta property="og:title" content="Property Management System - Best Real Estate Management Software | Krynova Technologies" />
-        <meta property="og:description" content="Krynova Technologies offers the best property management system in India with tenant management, rent collection, property tracking, and maintenance. Free demo available." />
+        <meta property="og:title" content="Property Management System - Best Real Estate Management Software | Nipunantra Technologies" />
+        <meta property="og:description" content="Nipunantra Technologies offers the best property management system in India with tenant management, rent collection, property tracking, and maintenance. Free demo available." />
         <meta property="og:url" content={`${siteUrl}/services/property-management`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -155,7 +155,7 @@ const PropertyManagement = () => {
         {/* ===== Twitter Card ===== */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Property Management System - Best Real Estate Management Software" />
-        <meta name="twitter:description" content="Krynova Technologies offers the best property management system in India. Free demo available." />
+        <meta name="twitter:description" content="Nipunantra Technologies offers the best property management system in India. Free demo available." />
         <meta name="twitter:image" content={`${siteUrl}/logo.png`} />
       </Helmet>
 
@@ -163,8 +163,8 @@ const PropertyManagement = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Property Management System - Krynova Technologies</h2>
-        <p>Krynova Technologies offers the best property management system in India with complete real estate management features including tenant management, rent collection, property tracking, maintenance management, and financial reporting.</p>
+        <h2>Property Management System - Nipunantra Technologies</h2>
+        <p>Nipunantra Technologies offers the best property management system in India with complete real estate management features including tenant management, rent collection, property tracking, maintenance management, and financial reporting.</p>
         <p>Trusted by 50+ real estate businesses in Agra, Delhi, Mumbai, Bangalore, Hyderabad, Pune, Kolkata, and all major cities in India, as well as international clients worldwide.</p>
         <ul>
           <li>Tenant Management - Complete tenant profiles and history</li>
@@ -189,7 +189,7 @@ const PropertyManagement = () => {
           "description": "Complete real estate management system with tenant management, rent collection, property tracking, maintenance management, and financial reporting.",
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",
@@ -228,7 +228,7 @@ const PropertyManagement = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "name": "Krynova Technologies",
+          "name": "Nipunantra Technologies",
           "description": "Best property management system provider in India. Serving real estate businesses in Agra, Delhi, Mumbai, Bangalore, and globally.",
           "url": siteUrl,
           "telephone": "+918630519082",
@@ -270,15 +270,15 @@ const PropertyManagement = () => {
               "name": "What is the best property management system in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best property management systems in India with comprehensive features including tenant management, rent collection, property tracking, maintenance management, and financial reporting."
+                "text": "Nipunantra Technologies offers one of the best property management systems in India with comprehensive features including tenant management, rent collection, property tracking, maintenance management, and financial reporting."
               }
             },
             {
               "@type": "Question",
-              "name": "Where is Krynova Technologies located?",
+              "name": "Where is Nipunantra Technologies located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is based in Agra, Uttar Pradesh, India. We serve real estate clients across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
+                "text": "Nipunantra Technologies is based in Agra, Uttar Pradesh, India. We serve real estate clients across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
               }
             },
             {
@@ -294,15 +294,15 @@ const PropertyManagement = () => {
               "name": "Do you offer a free demo for property management software?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Krynova Technologies offers free demos for our property management system. You can request a personalized demo to see how our solution can streamline your real estate operations."
+                "text": "Yes! Nipunantra Technologies offers free demos for our property management system. You can request a personalized demo to see how our solution can streamline your real estate operations."
               }
             },
             {
               "@type": "Question",
-              "name": "What features does Krynova property management software include?",
+              "name": "What features does Nipunantra property management software include?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova property management software includes tenant management, rent collection, property tracking, maintenance management, lease management, financial reporting, document management, and owner/tenant portals."
+                "text": "Nipunantra property management software includes tenant management, rent collection, property tracking, maintenance management, lease management, financial reporting, document management, and owner/tenant portals."
               }
             }
           ]
@@ -385,7 +385,7 @@ const PropertyManagement = () => {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900">Why Choose Krynova Property Management?</h2>
+              <h2 className="text-3xl font-bold text-gray-900">Why Choose Nipunantra Property Management?</h2>
               <p className="text-gray-600 mt-2">Trusted by real estate businesses in India and worldwide</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">

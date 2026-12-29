@@ -35,7 +35,7 @@ const safeArray = (data) => {
 // SEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -759,9 +759,9 @@ const MergePDF = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free Merge PDF Online - Combine PDF Files | Krynova Technologies</title>
-        <meta name="description" content="Merge PDF files online for free with Krynova Technologies. Combine multiple PDFs into one document. Free users get 3 merges per day. Premium users get unlimited merges." />
-        <meta name="keywords" content="merge PDF, combine PDF files, PDF merger online, free PDF merge, merge multiple PDFs, PDF combiner, Krynova PDF merge, merge PDF India, best PDF merger tool" />
+        <title>Free Merge PDF Online - Combine PDF Files | Nipunantra Technologies</title>
+        <meta name="description" content="Merge PDF files online for free with Nipunantra Technologies. Combine multiple PDFs into one document. Free users get 3 merges per day. Premium users get unlimited merges." />
+        <meta name="keywords" content="merge PDF, combine PDF files, PDF merger online, free PDF merge, merge multiple PDFs, PDF combiner, Nipunantra PDF merge, merge PDF India, best PDF merger tool" />
         <link rel="canonical" href={`${siteUrl}/tools/merge-pdf`} />
         
         {/* GEO Meta Tags */}
@@ -775,29 +775,29 @@ const MergePDF = () => {
         
         {/* AEO Meta Tags */}
         <meta name="question" content="How to merge PDF files for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free PDF merger in India. Upload multiple PDF files, arrange them in the desired order, and merge them into a single PDF. Free users get 3 merges per day with up to 35 files per merge. Premium users get unlimited merges." />
+        <meta name="answer" content="Nipunantra Technologies offers a free PDF merger in India. Upload multiple PDF files, arrange them in the desired order, and merge them into a single PDF. Free users get 3 merges per day with up to 35 files per merge. Premium users get unlimited merges." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="Free Merge PDF Online - Combine PDF Files | Krynova Technologies" />
+        <meta property="og:title" content="Free Merge PDF Online - Combine PDF Files | Nipunantra Technologies" />
         <meta property="og:description" content="Merge PDF files online for free. Combine multiple PDFs into one document. Free users get 3 merges per day." />
         <meta property="og:url" content={`${siteUrl}/tools/merge-pdf`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free Merge PDF Online - Combine PDF Files" />
-        <meta name="twitter:description" content="Merge PDF files online for free with Krynova Technologies." />
+        <meta name="twitter:description" content="Merge PDF files online for free with Nipunantra Technologies." />
       </Helmet>
 
       {/* ============================================ */}
       {/* Speakable Content for Voice Assistants */}
       {/* ============================================ */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free Merge PDF Online - Krynova Technologies</h2>
+        <h2>Free Merge PDF Online - Nipunantra Technologies</h2>
         <p>Merge PDF files online for free. Combine multiple PDF documents into a single PDF file.</p>
         <ul>
           <li>Free PDF merging - 3 merges per day for free users</li>
@@ -808,7 +808,7 @@ const MergePDF = () => {
           <li>Compress output PDF (Premium)</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best PDF merger in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best PDF merger in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* ============================================ */}
@@ -832,7 +832,7 @@ const MergePDF = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -867,7 +867,7 @@ const MergePDF = () => {
               "name": "How to merge PDF files for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To merge PDF files for free, visit Krynova Technologies' PDF Merger, upload multiple PDF files, arrange them in the desired order using drag and drop or the move buttons, and click Merge. Download your combined PDF instantly. Free users get 3 merges per day with up to 35 files per merge."
+                "text": "To merge PDF files for free, visit Nipunantra Technologies' PDF Merger, upload multiple PDF files, arrange them in the desired order using drag and drop or the move buttons, and click Merge. Download your combined PDF instantly. Free users get 3 merges per day with up to 35 files per merge."
               }
             },
             {
@@ -891,7 +891,7 @@ const MergePDF = () => {
               "name": "What is the best PDF merger in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free PDF mergers in India. It supports merging multiple files, offers reordering capabilities, provides advanced options for premium users, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free PDF mergers in India. It supports merging multiple files, offers reordering capabilities, provides advanced options for premium users, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -899,7 +899,7 @@ const MergePDF = () => {
               "name": "Is it safe to merge PDF files online?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure PDF merging with encrypted file processing. All uploaded files are automatically deleted after merging, and your documents are never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure PDF merging with encrypted file processing. All uploaded files are automatically deleted after merging, and your documents are never shared with third parties."
               }
             },
             {

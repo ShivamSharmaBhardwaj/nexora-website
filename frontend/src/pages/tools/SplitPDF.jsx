@@ -37,7 +37,7 @@ const safeMap = (data, callback) => {
 // SEO + GEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -727,9 +727,9 @@ const SplitPDF = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free PDF Splitter - Split PDF Pages Online | Krynova Technologies</title>
-        <meta name="description" content="Split PDF files into separate pages online for free with Krynova Technologies. Split large PDF documents into individual pages or custom ranges. Free users get 3 splits per day (20MB max). Premium users get unlimited splits (50MB max)." />
-        <meta name="keywords" content="split PDF, PDF splitter, split PDF online, free PDF splitter, split PDF pages, extract PDF pages, PDF split tool, Krynova PDF splitter, best PDF splitter India" />
+        <title>Free PDF Splitter - Split PDF Pages Online | Nipunantra Technologies</title>
+        <meta name="description" content="Split PDF files into separate pages online for free with Nipunantra Technologies. Split large PDF documents into individual pages or custom ranges. Free users get 3 splits per day (20MB max). Premium users get unlimited splits (50MB max)." />
+        <meta name="keywords" content="split PDF, PDF splitter, split PDF online, free PDF splitter, split PDF pages, extract PDF pages, PDF split tool, Nipunantra PDF splitter, best PDF splitter India" />
         <link rel="canonical" href={`${siteUrl}/tools/split-pdf`} />
         
         <meta name="geo.region" content="IN-UP" />
@@ -741,25 +741,25 @@ const SplitPDF = () => {
         <meta name="targetGeo" content="India" />
         
         <meta name="question" content="How to split PDF pages for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free PDF splitter in India. Upload your PDF file, choose your split mode (all pages, range, or custom), and download individual pages. Free users get 3 splits per day with 20MB file limit. Premium users get unlimited splits with 50MB file limit." />
+        <meta name="answer" content="Nipunantra Technologies offers a free PDF splitter in India. Upload your PDF file, choose your split mode (all pages, range, or custom), and download individual pages. Free users get 3 splits per day with 20MB file limit. Premium users get unlimited splits with 50MB file limit." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
-        <meta property="og:title" content="Free PDF Splitter - Split PDF Pages Online | Krynova Technologies" />
+        <meta property="og:title" content="Free PDF Splitter - Split PDF Pages Online | Nipunantra Technologies" />
         <meta property="og:description" content="Split PDF files into separate pages online for free. Split large PDF documents into individual pages. Free users get 3 splits per day." />
         <meta property="og:url" content={`${siteUrl}/tools/split-pdf`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free PDF Splitter - Split PDF Pages Online" />
-        <meta name="twitter:description" content="Split PDF files into separate pages online for free with Krynova Technologies." />
+        <meta name="twitter:description" content="Split PDF files into separate pages online for free with Nipunantra Technologies." />
       </Helmet>
 
       {/* Speakable Content */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free PDF Splitter - Krynova Technologies</h2>
+        <h2>Free PDF Splitter - Nipunantra Technologies</h2>
         <p>Split PDF files into separate pages online for free. Split large PDF documents into individual pages or custom ranges.</p>
         <ul>
           <li>Free PDF splitting - 3 splits per day</li>
@@ -770,7 +770,7 @@ const SplitPDF = () => {
           <li>Merge selected pages (Premium)</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best PDF splitter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best PDF splitter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* Schema.org WebApplication */}
@@ -792,7 +792,7 @@ const SplitPDF = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -825,7 +825,7 @@ const SplitPDF = () => {
               "name": "How to split a PDF into individual pages for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To split a PDF into individual pages for free, visit Krynova Technologies' PDF Splitter, upload your PDF file, choose 'Split All Pages' mode, and click Split. Download each page as a separate PDF. Free users get 3 splits per day."
+                "text": "To split a PDF into individual pages for free, visit Nipunantra Technologies' PDF Splitter, upload your PDF file, choose 'Split All Pages' mode, and click Split. Download each page as a separate PDF. Free users get 3 splits per day."
               }
             },
             {
@@ -833,7 +833,7 @@ const SplitPDF = () => {
               "name": "What are the file size limits for PDF splitting?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies' PDF splitter offers 20MB file limit for free users and 50MB file limit for premium users. Premium users also get unlimited splits per day."
+                "text": "Nipunantra Technologies' PDF splitter offers 20MB file limit for free users and 50MB file limit for premium users. Premium users also get unlimited splits per day."
               }
             },
             {
@@ -849,7 +849,7 @@ const SplitPDF = () => {
               "name": "What is the best PDF splitter in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free PDF splitters in India. It supports multiple split modes, individual page downloads, compress output, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free PDF splitters in India. It supports multiple split modes, individual page downloads, compress output, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -857,7 +857,7 @@ const SplitPDF = () => {
               "name": "Is it safe to split PDF online?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure PDF splitting with encrypted file processing. All uploaded files are automatically deleted after splitting, and your documents are never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure PDF splitting with encrypted file processing. All uploaded files are automatically deleted after splitting, and your documents are never shared with third parties."
               }
             }
           ]

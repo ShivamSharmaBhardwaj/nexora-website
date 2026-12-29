@@ -69,7 +69,7 @@ const STATIC_TESTIMONIALS = [
     id: 1,
     client_name: 'Rahul Singh',
     client_company: 'Torrent Power',
-    feedback: 'Krynova delivered an exceptional HRMS solution that streamlined our entire HR operations. Highly recommended!',
+    feedback: 'Nipunantra delivered an exceptional HRMS solution that streamlined our entire HR operations. Highly recommended!',
     rating: 5,
     created_at: new Date().toISOString(),
     is_approved: true
@@ -78,7 +78,7 @@ const STATIC_TESTIMONIALS = [
     id: 2,
     client_name: 'Priya Sharma',
     client_company: 'Tech Mahindra',
-    feedback: 'The property management system developed by Krynova is robust, user-friendly, and has transformed our business.',
+    feedback: 'The property management system developed by Nipunantra is robust, user-friendly, and has transformed our business.',
     rating: 5,
     created_at: new Date().toISOString(),
     is_approved: true
@@ -105,7 +105,7 @@ const STATIC_TESTIMONIALS = [
     id: 5,
     client_name: 'Vikram Singh',
     client_company: 'Anna Infrastructure',
-    feedback: 'The WhatsApp automation bot has revolutionized our customer support. Great work by the Krynova team!',
+    feedback: 'The WhatsApp automation bot has revolutionized our customer support. Great work by the Nipunantra team!',
     rating: 5,
     created_at: new Date().toISOString(),
     is_approved: true
@@ -114,7 +114,7 @@ const STATIC_TESTIMONIALS = [
     id: 6,
     client_name: 'Neha Gupta',
     client_company: 'Tech Solutions India',
-    feedback: 'Krynova provided us with a custom web application that solved all our business challenges. 10/10 would recommend.',
+    feedback: 'Nipunantra provided us with a custom web application that solved all our business challenges. 10/10 would recommend.',
     rating: 5,
     created_at: new Date().toISOString(),
     is_approved: true
@@ -619,21 +619,21 @@ const Testimonials = () => {
       {/* HELMET - SEO + AEO + GEO */}
       {/* ========================================== */}
       <Helmet>
-        <title>Client Testimonials - Krynova Technologies | 50+ Happy Clients in Agra, India | Global Reviews</title>
-        <meta name="description" content="Read what our clients say about Krynova Technologies - the best web development company in Agra, India. Real feedback from 50+ businesses across HRMS, Property Management, and custom solutions." />
-        <meta name="keywords" content="Krynova Technologies testimonials, client reviews, web development company Agra reviews, HRMS software reviews" />
+        <title>Client Testimonials - Nipunantra Technologies | 50+ Happy Clients in Agra, India | Global Reviews</title>
+        <meta name="description" content="Read what our clients say about Nipunantra Technologies - the best web development company in Agra, India. Real feedback from 50+ businesses across HRMS, Property Management, and custom solutions." />
+        <meta name="keywords" content="Nipunantra Technologies testimonials, client reviews, web development company Agra reviews, HRMS software reviews" />
         <link rel="canonical" href={`${siteUrl}/testimonials`} />
         <meta name="geo.region" content="IN-UP" />
         <meta name="geo.placename" content="Agra" />
         <meta name="geo.position" content="27.1767;78.0081" />
         <meta name="ICBM" content="27.1767, 78.0081" />
-        <meta property="og:title" content="Client Testimonials - Krynova Technologies | 50+ Happy Clients" />
+        <meta property="og:title" content="Client Testimonials - Nipunantra Technologies | 50+ Happy Clients" />
         <meta property="og:description" content="Real feedback from 50+ happy clients about our web development and software solutions." />
         <meta property="og:url" content={`${siteUrl}/testimonials`} />
         <meta property="og:type" content="website" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Client Testimonials - Krynova Technologies | 50+ Happy Clients" />
+        <meta name="twitter:title" content="Client Testimonials - Nipunantra Technologies | 50+ Happy Clients" />
         <meta name="twitter:description" content="Real feedback from 50+ happy clients about our web development and software solutions." />
         <meta name="twitter:image" content={`${siteUrl}/logo.png`} />
       </Helmet>
@@ -642,8 +642,8 @@ const Testimonials = () => {
       {/* AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Krynova Technologies Client Testimonials</h2>
-        <p>Krynova Technologies has 50+ happy clients with an average rating of 4.8 out of 5 stars. Clients praise our HRMS software, property management systems, and custom web solutions.</p>
+        <h2>Nipunantra Technologies Client Testimonials</h2>
+        <p>Nipunantra Technologies has 50+ happy clients with an average rating of 4.8 out of 5 stars. Clients praise our HRMS software, property management systems, and custom web solutions.</p>
         <p>Testimonials from businesses in Agra, Delhi, Mumbai, Bangalore, Hyderabad, Pune, Kolkata, and many other cities across India and globally.</p>
       </div>
 
@@ -654,8 +654,8 @@ const Testimonials = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ReviewPage",
-          "name": "Krynova Technologies Testimonials",
-          "description": "Client reviews and feedback for Krynova Technologies - the best web development company in Agra, India.",
+          "name": "Nipunantra Technologies Testimonials",
+          "description": "Client reviews and feedback for Nipunantra Technologies - the best web development company in Agra, India.",
           "url": `${siteUrl}/testimonials`,
           "aggregateRating": {
             "@type": "AggregateRating",

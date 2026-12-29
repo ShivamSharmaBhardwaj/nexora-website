@@ -35,7 +35,7 @@ const safeArray = (data) => {
 // SEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -577,9 +577,9 @@ const PDFToExcel = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free PDF to Excel Converter - Extract Tables from PDF | Krynova Technologies</title>
-        <meta name="description" content="Convert PDF to Excel online for free with Krynova Technologies. Extract tables and data from PDF files to editable Excel spreadsheets. Free users get 5 conversions per day." />
-        <meta name="keywords" content="PDF to Excel, convert PDF to Excel online, extract tables from PDF, PDF data extraction, Excel converter, PDF to XLSX, Krynova PDF to Excel, best PDF to Excel tool, free PDF to Excel India" />
+        <title>Free PDF to Excel Converter - Extract Tables from PDF | Nipunantra Technologies</title>
+        <meta name="description" content="Convert PDF to Excel online for free with Nipunantra Technologies. Extract tables and data from PDF files to editable Excel spreadsheets. Free users get 5 conversions per day." />
+        <meta name="keywords" content="PDF to Excel, convert PDF to Excel online, extract tables from PDF, PDF data extraction, Excel converter, PDF to XLSX, Nipunantra PDF to Excel, best PDF to Excel tool, free PDF to Excel India" />
         <link rel="canonical" href={`${siteUrl}/tools/pdf-to-excel`} />
         
         {/* GEO Meta Tags */}
@@ -593,29 +593,29 @@ const PDFToExcel = () => {
         
         {/* AEO Meta Tags */}
         <meta name="question" content="How to convert PDF to Excel for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free PDF to Excel converter in India. Upload your PDF file, choose extraction options, and download your editable Excel spreadsheet. Free users get 5 conversions per day. Premium users get unlimited conversions and batch processing." />
+        <meta name="answer" content="Nipunantra Technologies offers a free PDF to Excel converter in India. Upload your PDF file, choose extraction options, and download your editable Excel spreadsheet. Free users get 5 conversions per day. Premium users get unlimited conversions and batch processing." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="Free PDF to Excel Converter - Extract Tables from PDF | Krynova Technologies" />
+        <meta property="og:title" content="Free PDF to Excel Converter - Extract Tables from PDF | Nipunantra Technologies" />
         <meta property="og:description" content="Convert PDF to Excel online for free. Extract tables and data from PDF to editable Excel spreadsheets." />
         <meta property="og:url" content={`${siteUrl}/tools/pdf-to-excel`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free PDF to Excel Converter - Extract Tables from PDF" />
-        <meta name="twitter:description" content="Convert PDF to Excel online for free with Krynova Technologies." />
+        <meta name="twitter:description" content="Convert PDF to Excel online for free with Nipunantra Technologies." />
       </Helmet>
 
       {/* ============================================ */}
       {/* Speakable Content for Voice Assistants */}
       {/* ============================================ */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free PDF to Excel Converter - Krynova Technologies</h2>
+        <h2>Free PDF to Excel Converter - Nipunantra Technologies</h2>
         <p>Convert PDF to Excel online for free. Extract tables and data from PDF files to editable Excel spreadsheets.</p>
         <ul>
           <li>Free PDF to Excel conversion - 5 conversions per day</li>
@@ -626,7 +626,7 @@ const PDFToExcel = () => {
           <li>Batch processing for multiple PDFs (Premium)</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best PDF to Excel converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best PDF to Excel converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* ============================================ */}
@@ -650,7 +650,7 @@ const PDFToExcel = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -685,7 +685,7 @@ const PDFToExcel = () => {
               "name": "How to convert PDF to Excel for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To convert PDF to Excel for free, visit Krynova Technologies' PDF to Excel Converter, upload your PDF file, choose your extraction options, and click Convert. Download your Excel file instantly. Free users get 5 conversions per day."
+                "text": "To convert PDF to Excel for free, visit Nipunantra Technologies' PDF to Excel Converter, upload your PDF file, choose your extraction options, and click Convert. Download your Excel file instantly. Free users get 5 conversions per day."
               }
             },
             {
@@ -693,7 +693,7 @@ const PDFToExcel = () => {
               "name": "What output formats are supported?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies' PDF to Excel converter supports multiple output formats including Excel (.xlsx), Excel 97-2003 (.xls), and CSV (.csv). You can choose your preferred format before conversion."
+                "text": "Nipunantra Technologies' PDF to Excel converter supports multiple output formats including Excel (.xlsx), Excel 97-2003 (.xls), and CSV (.csv). You can choose your preferred format before conversion."
               }
             },
             {
@@ -709,7 +709,7 @@ const PDFToExcel = () => {
               "name": "What is the best PDF to Excel converter in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free PDF to Excel converters in India. It supports multiple formats, automatic table detection, preserves formatting, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free PDF to Excel converters in India. It supports multiple formats, automatic table detection, preserves formatting, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -717,7 +717,7 @@ const PDFToExcel = () => {
               "name": "Is it safe to convert PDF to Excel online?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure PDF to Excel conversion with encrypted file processing. All uploaded files are automatically deleted after conversion, and your data is never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure PDF to Excel conversion with encrypted file processing. All uploaded files are automatically deleted after conversion, and your data is never shared with third parties."
               }
             },
             {

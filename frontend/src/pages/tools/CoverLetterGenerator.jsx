@@ -936,9 +936,9 @@ const CoverLetterGenerator = () => {
       {/* ✅ HELMET - SEO + AEO + GEO */}
       {/* ========================================== */}
       <Helmet>
-        <title>Free Cover Letter Generator - Professional Cover Letter Maker | Krynova Technologies</title>
+        <title>Free Cover Letter Generator - Professional Cover Letter Maker | Nipunantra Technologies</title>
         <meta name="description" content="Create professional cover letters with our free cover letter generator. Get real-time ATS scoring, multiple templates, and download as PDF, Word, or Excel. No sign-up required. Best free cover letter maker in India and globally." />
-        <meta name="keywords" content="free cover letter generator, cover letter maker, professional cover letter, ATS friendly cover letter, cover letter templates, best cover letter builder, cover letter India, Krynova cover letter, job application letter, cover letter online" />
+        <meta name="keywords" content="free cover letter generator, cover letter maker, professional cover letter, ATS friendly cover letter, cover letter templates, best cover letter builder, cover letter India, Nipunantra cover letter, job application letter, cover letter online" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -958,7 +958,7 @@ const CoverLetterGenerator = () => {
         <meta name="language" content="en, hi, bn, te, ta, ur, gu, mr, kn, ml, pa" />
         
         <meta name="question" content="What is the best free cover letter generator in India?" />
-        <meta name="answer" content="Krynova Technologies offers the best free cover letter generator in India with real-time ATS scoring, multiple templates, and PDF/Word/Excel export. No sign-up required." />
+        <meta name="answer" content="Nipunantra Technologies offers the best free cover letter generator in India with real-time ATS scoring, multiple templates, and PDF/Word/Excel export. No sign-up required." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -971,11 +971,11 @@ const CoverLetterGenerator = () => {
         <meta name="application-category" content="Cover Letter Generator" />
         <meta name="application-rating" content="4.8" />
         
-        <meta property="og:title" content="Free Cover Letter Generator - Professional Cover Letter Maker | Krynova Technologies" />
+        <meta property="og:title" content="Free Cover Letter Generator - Professional Cover Letter Maker | Nipunantra Technologies" />
         <meta property="og:description" content="Create professional cover letters with our free cover letter generator. Real-time ATS scoring, multiple templates. No sign-up required." />
         <meta property="og:url" content={`${siteUrl}/tools/cover-letter`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -991,7 +991,7 @@ const CoverLetterGenerator = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free Cover Letter Generator - Krynova Technologies</h2>
+        <h2>Free Cover Letter Generator - Nipunantra Technologies</h2>
         <p>Create professional cover letters with our free cover letter generator. Get real-time ATS scoring, multiple templates, and download as PDF, Word, or Excel.</p>
         <p>Available for users in Agra, Delhi, Mumbai, Bangalore, and all Indian cities, as well as globally in USA, UK, Canada, Australia, and more.</p>
         <ul>
@@ -1030,7 +1030,7 @@ const CoverLetterGenerator = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",

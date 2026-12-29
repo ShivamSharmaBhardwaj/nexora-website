@@ -34,7 +34,7 @@ const safeArray = (data) => {
 // SEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -743,9 +743,9 @@ const PDFCompressor = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free PDF Compressor - Compress PDF Files Online | Krynova Technologies</title>
-        <meta name="description" content="Compress PDF files online for free with Krynova Technologies. Reduce PDF size by up to 70% while maintaining quality. Free users get unlimited single compressions and 3 batch compressions per day." />
-        <meta name="keywords" content="PDF compressor, compress PDF online, reduce PDF size, free PDF compression, PDF optimiser, Krynova PDF compressor, compress PDF India, best PDF compression tool, reduce PDF file size" />
+        <title>Free PDF Compressor - Compress PDF Files Online | Nipunantra Technologies</title>
+        <meta name="description" content="Compress PDF files online for free with Nipunantra Technologies. Reduce PDF size by up to 70% while maintaining quality. Free users get unlimited single compressions and 3 batch compressions per day." />
+        <meta name="keywords" content="PDF compressor, compress PDF online, reduce PDF size, free PDF compression, PDF optimiser, Nipunantra PDF compressor, compress PDF India, best PDF compression tool, reduce PDF file size" />
         <link rel="canonical" href={`${siteUrl}/tools/pdf-compressor`} />
         
         {/* GEO Meta Tags */}
@@ -759,29 +759,29 @@ const PDFCompressor = () => {
         
         {/* AEO Meta Tags */}
         <meta name="question" content="How to compress PDF files for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free PDF compressor in India. Upload your PDF file, choose compression level (1-9), and download your compressed PDF instantly. Free users get unlimited single compressions and 3 batch compressions per day with up to 70% size reduction." />
+        <meta name="answer" content="Nipunantra Technologies offers a free PDF compressor in India. Upload your PDF file, choose compression level (1-9), and download your compressed PDF instantly. Free users get unlimited single compressions and 3 batch compressions per day with up to 70% size reduction." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="Free PDF Compressor - Compress PDF Files Online | Krynova Technologies" />
+        <meta property="og:title" content="Free PDF Compressor - Compress PDF Files Online | Nipunantra Technologies" />
         <meta property="og:description" content="Compress PDF files online for free. Reduce PDF size by up to 70% while maintaining quality." />
         <meta property="og:url" content={`${siteUrl}/tools/pdf-compressor`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free PDF Compressor - Compress PDF Files Online" />
-        <meta name="twitter:description" content="Compress PDF files online for free with Krynova Technologies. Reduce size by up to 70%." />
+        <meta name="twitter:description" content="Compress PDF files online for free with Nipunantra Technologies. Reduce size by up to 70%." />
       </Helmet>
 
       {/* ============================================ */}
       {/* Speakable Content for Voice Assistants */}
       {/* ============================================ */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free PDF Compressor - Krynova Technologies</h2>
+        <h2>Free PDF Compressor - Nipunantra Technologies</h2>
         <p>Compress PDF files online for free. Reduce PDF file size while maintaining quality.</p>
         <ul>
           <li>Free PDF compression - Unlimited single compressions</li>
@@ -794,7 +794,7 @@ const PDFCompressor = () => {
           <li>Target file size compression (Premium: 5 KB minimum)</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best PDF compressor in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best PDF compressor in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* ============================================ */}
@@ -818,7 +818,7 @@ const PDFCompressor = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -853,7 +853,7 @@ const PDFCompressor = () => {
               "name": "How to compress PDF files for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To compress PDF files for free, visit Krynova Technologies' PDF Compressor, upload your PDF file, adjust the compression level (1-9), choose your compression mode, and click Compress. Download your compressed PDF instantly. Free users get unlimited single compressions and 3 batch compressions per day."
+                "text": "To compress PDF files for free, visit Nipunantra Technologies' PDF Compressor, upload your PDF file, adjust the compression level (1-9), choose your compression mode, and click Compress. Download your compressed PDF instantly. Free users get unlimited single compressions and 3 batch compressions per day."
               }
             },
             {
@@ -861,7 +861,7 @@ const PDFCompressor = () => {
               "name": "How much can I reduce PDF file size?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies' PDF compressor can reduce file size by up to 70% while maintaining quality. Premium users can target specific file sizes down to 5 KB. The actual reduction depends on the content of your PDF and the compression level you choose."
+                "text": "Nipunantra Technologies' PDF compressor can reduce file size by up to 70% while maintaining quality. Premium users can target specific file sizes down to 5 KB. The actual reduction depends on the content of your PDF and the compression level you choose."
               }
             },
             {
@@ -877,7 +877,7 @@ const PDFCompressor = () => {
               "name": "What is the best PDF compressor in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free PDF compressors in India. It supports multiple compression modes, adjustable levels, batch processing, target size compression, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free PDF compressors in India. It supports multiple compression modes, adjustable levels, batch processing, target size compression, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -885,7 +885,7 @@ const PDFCompressor = () => {
               "name": "Is it safe to compress PDF files online?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure PDF compression with encrypted file processing. All uploaded files are automatically deleted after compression, and your documents are never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure PDF compression with encrypted file processing. All uploaded files are automatically deleted after compression, and your documents are never shared with third parties."
               }
             },
             {

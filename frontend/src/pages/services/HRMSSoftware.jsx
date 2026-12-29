@@ -93,9 +93,9 @@ const HRMSSoftware = () => {
       {/* ========================================== */}
       <Helmet>
         {/* ===== SEO TAGS ===== */}
-        <title>HRMS Software India - Best Human Resource Management System | Krynova Technologies</title>
-        <meta name="description" content="Krynova Technologies offers the best HRMS software in India for attendance tracking, payroll management, leave management, and employee performance. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free demo available." />
-        <meta name="keywords" content="HRMS software India, HR management system, payroll software India, attendance management system, leave management software, employee tracking system, best HRMS software Agra, HR software Delhi, human resource management system, Krynova HRMS, enterprise HR solutions India, global HRMS" />
+        <title>HRMS Software India - Best Human Resource Management System | Nipunantra Technologies</title>
+        <meta name="description" content="Nipunantra Technologies offers the best HRMS software in India for attendance tracking, payroll management, leave management, and employee performance. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free demo available." />
+        <meta name="keywords" content="HRMS software India, HR management system, payroll software India, attendance management system, leave management software, employee tracking system, best HRMS software Agra, HR software Delhi, human resource management system, Nipunantra HRMS, enterprise HR solutions India, global HRMS" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -125,7 +125,7 @@ const HRMSSoftware = () => {
         
         {/* ===== AEO TAGS - Answer Engine Optimization ===== */}
         <meta name="question" content="What is the best HRMS software in India?" />
-        <meta name="answer" content="Krynova Technologies offers the best HRMS software in India with features including attendance management, payroll processing, leave management, performance tracking, and employee self-service portal. Trusted by 50+ businesses across India and globally." />
+        <meta name="answer" content="Nipunantra Technologies offers the best HRMS software in India with features including attendance management, payroll processing, leave management, performance tracking, and employee self-service portal. Trusted by 50+ businesses across India and globally." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -140,11 +140,11 @@ const HRMSSoftware = () => {
         <meta name="service-availability" content="India, Worldwide" />
         
         {/* ===== Open Graph ===== */}
-        <meta property="og:title" content="HRMS Software India - Best Human Resource Management System | Krynova Technologies" />
-        <meta property="og:description" content="Krynova Technologies offers the best HRMS software in India with attendance tracking, payroll, leave management, and performance tracking. Free demo available." />
+        <meta property="og:title" content="HRMS Software India - Best Human Resource Management System | Nipunantra Technologies" />
+        <meta property="og:description" content="Nipunantra Technologies offers the best HRMS software in India with attendance tracking, payroll, leave management, and performance tracking. Free demo available." />
         <meta property="og:url" content={`${siteUrl}/services/hrms-software`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -153,7 +153,7 @@ const HRMSSoftware = () => {
         {/* ===== Twitter Card ===== */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="HRMS Software India - Best Human Resource Management System" />
-        <meta name="twitter:description" content="Krynova Technologies offers the best HRMS software in India. Free demo available." />
+        <meta name="twitter:description" content="Nipunantra Technologies offers the best HRMS software in India. Free demo available." />
         <meta name="twitter:image" content={`${siteUrl}/logo.png`} />
       </Helmet>
 
@@ -161,8 +161,8 @@ const HRMSSoftware = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>HRMS Software India - Krynova Technologies</h2>
-        <p>Krynova Technologies offers the best HRMS software in India with complete human resource management features including attendance tracking, payroll processing, leave management, employee performance tracking, and self-service portal.</p>
+        <h2>HRMS Software India - Nipunantra Technologies</h2>
+        <p>Nipunantra Technologies offers the best HRMS software in India with complete human resource management features including attendance tracking, payroll processing, leave management, employee performance tracking, and self-service portal.</p>
         <p>Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, Hyderabad, Pune, Kolkata, and all major cities in India, as well as international clients worldwide.</p>
         <ul>
           <li>Attendance Management - Biometric integration, real-time tracking</li>
@@ -187,7 +187,7 @@ const HRMSSoftware = () => {
           "description": "Complete Human Resource Management System for businesses in India and globally. Features include attendance tracking, payroll management, leave management, and performance tracking.",
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",
@@ -226,7 +226,7 @@ const HRMSSoftware = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "name": "Krynova Technologies",
+          "name": "Nipunantra Technologies",
           "description": "Best HRMS software provider in India. Serving businesses in Agra, Delhi, Mumbai, Bangalore, and globally.",
           "url": siteUrl,
           "telephone": "+918630519082",
@@ -268,15 +268,15 @@ const HRMSSoftware = () => {
               "name": "What is the best HRMS software in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best HRMS software solutions in India with comprehensive features including attendance tracking, payroll processing, leave management, and performance tracking. Trusted by 50+ businesses across India."
+                "text": "Nipunantra Technologies offers one of the best HRMS software solutions in India with comprehensive features including attendance tracking, payroll processing, leave management, and performance tracking. Trusted by 50+ businesses across India."
               }
             },
             {
               "@type": "Question",
-              "name": "Where is Krynova Technologies located?",
+              "name": "Where is Nipunantra Technologies located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is based in Agra, Uttar Pradesh, India. We serve clients across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
+                "text": "Nipunantra Technologies is based in Agra, Uttar Pradesh, India. We serve clients across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
               }
             },
             {
@@ -284,7 +284,7 @@ const HRMSSoftware = () => {
               "name": "How much does HRMS software cost in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "HRMS software from Krynova Technologies starts from ₹25,000 with flexible pricing options for businesses of all sizes. Contact us for a custom quote tailored to your specific requirements."
+                "text": "HRMS software from Nipunantra Technologies starts from ₹25,000 with flexible pricing options for businesses of all sizes. Contact us for a custom quote tailored to your specific requirements."
               }
             },
             {
@@ -292,15 +292,15 @@ const HRMSSoftware = () => {
               "name": "Do you offer a free demo for HRMS software?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Krynova Technologies offers free demos for our HRMS software. You can request a personalized demo to see how our system can streamline your HR operations."
+                "text": "Yes! Nipunantra Technologies offers free demos for our HRMS software. You can request a personalized demo to see how our system can streamline your HR operations."
               }
             },
             {
               "@type": "Question",
-              "name": "What features does Krynova HRMS software include?",
+              "name": "What features does Nipunantra HRMS software include?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova HRMS software includes attendance management, payroll processing, leave management, employee performance tracking, employee self-service portal, reporting and analytics, and integration with biometric devices."
+                "text": "Nipunantra HRMS software includes attendance management, payroll processing, leave management, employee performance tracking, employee self-service portal, reporting and analytics, and integration with biometric devices."
               }
             }
           ]
@@ -399,7 +399,7 @@ const HRMSSoftware = () => {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900">Why Choose Krynova HRMS?</h2>
+              <h2 className="text-3xl font-bold text-gray-900">Why Choose Nipunantra HRMS?</h2>
               <p className="text-gray-600 mt-2">Trusted by businesses in India and worldwide</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">

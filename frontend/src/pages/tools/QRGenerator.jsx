@@ -18,7 +18,7 @@ import * as XLSX from 'xlsx';
 // ✅ CONSTANTS
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const QR_STYLES = [
   { id: 'default', name: 'Default', color: 'black', bg: 'white' },
@@ -592,15 +592,15 @@ const QRGenerator = () => {
   // ============================================
   
   const examples = [
-    { label: 'Website URL', value: 'https://krynova.com' },
-    { label: 'Business Card', value: 'John Doe\nCEO, Krynova Technologies\n+91 86305 19082' },
-    { label: 'WiFi Network', value: 'WIFI:S:Krynova;T:WPA;P:password123;;' },
+    { label: 'Website URL', value: 'https://nipunantra.com' },
+    { label: 'Business Card', value: 'John Doe\nCEO, Nipunantra Technologies\n+91 86305 19082' },
+    { label: 'WiFi Network', value: 'WIFI:S:Nipunantra;T:WPA;P:password123;;' },
     { label: 'Email', value: 'mailto:princeb744@gmail.com' },
     { label: 'Phone Number', value: 'tel:+918630519082' },
   ];
 
   const bulkExamples = [
-    { label: '5 URLs', value: 'https://krynova.com\nhttps://google.com\nhttps://github.com\nhttps://stackoverflow.com\nhttps://npmjs.com' },
+    { label: '5 URLs', value: 'https://nipunantra.com\nhttps://google.com\nhttps://github.com\nhttps://stackoverflow.com\nhttps://npmjs.com' },
     { label: 'Business Cards', value: 'John Doe, CEO, +911234567890\nJane Smith, CTO, +911234567891\nBob Johnson, CMO, +911234567892' },
   ];
 
@@ -611,8 +611,8 @@ const QRGenerator = () => {
   return (
     <>
       <Helmet>
-        <title>Free QR Code Generator - Create Custom QR Codes Online | Krynova Technologies</title>
-        <meta name="description" content="Generate free custom QR codes online with Krynova Technologies. Create QR codes for websites, business cards, WiFi networks, and more. No registration required." />
+        <title>Free QR Code Generator - Create Custom QR Codes Online | Nipunantra Technologies</title>
+        <meta name="description" content="Generate free custom QR codes online with Nipunantra Technologies. Create QR codes for websites, business cards, WiFi networks, and more. No registration required." />
         <meta name="keywords" content="free QR code generator, create QR codes online, QR code maker, custom QR code generator, QR generator India" />
         <link rel="canonical" href={`${siteUrl}/tools/qr-generator`} />
         <meta name="geo.region" content="IN-UP" />
@@ -641,7 +641,7 @@ const QRGenerator = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl
           }
         })}
@@ -794,7 +794,7 @@ const QRGenerator = () => {
                         <div className="relative">
                           <textarea
                             rows="6"
-                            placeholder="Enter multiple QR code contents, one per line&#10;Example:&#10;https://krynova.com&#10;https://google.com&#10;John Doe, CEO, +911234567890"
+                            placeholder="Enter multiple QR code contents, one per line&#10;Example:&#10;https://nipunantra.com&#10;https://google.com&#10;John Doe, CEO, +911234567890"
                             value={bulkContent}
                             onChange={(e) => setBulkContent(e.target.value)}
                             className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent font-mono text-sm transition"

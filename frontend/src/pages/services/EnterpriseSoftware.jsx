@@ -96,9 +96,9 @@ const EnterpriseSoftware = () => {
       {/* ========================================== */}
       <Helmet>
         {/* ===== SEO TAGS ===== */}
-        <title>Enterprise Software Development - Custom Solutions for Large Businesses | Krynova Technologies</title>
-        <meta name="description" content="Krynova Technologies offers enterprise software development services in India with scalable, secure, and custom solutions for large organizations. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free consultation available." />
-        <meta name="keywords" content="enterprise software development India, custom enterprise solutions, scalable software development, enterprise application development, business software solutions, enterprise software Agra, custom ERP solutions Delhi, enterprise software Mumbai, Krynova enterprise solutions, global enterprise software, large business software India" />
+        <title>Enterprise Software Development - Custom Solutions for Large Businesses | Nipunantra Technologies</title>
+        <meta name="description" content="Nipunantra Technologies offers enterprise software development services in India with scalable, secure, and custom solutions for large organizations. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free consultation available." />
+        <meta name="keywords" content="enterprise software development India, custom enterprise solutions, scalable software development, enterprise application development, business software solutions, enterprise software Agra, custom ERP solutions Delhi, enterprise software Mumbai, Nipunantra enterprise solutions, global enterprise software, large business software India" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -128,7 +128,7 @@ const EnterpriseSoftware = () => {
         
         {/* ===== AEO TAGS - Answer Engine Optimization ===== */}
         <meta name="question" content="What is the best enterprise software development company in India?" />
-        <meta name="answer" content="Krynova Technologies is one of the best enterprise software development companies in India, offering scalable, secure, and custom solutions for large organizations. Trusted by 50+ businesses with 8+ years of experience and 50+ enterprise systems built." />
+        <meta name="answer" content="Nipunantra Technologies is one of the best enterprise software development companies in India, offering scalable, secure, and custom solutions for large organizations. Trusted by 50+ businesses with 8+ years of experience and 50+ enterprise systems built." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -143,11 +143,11 @@ const EnterpriseSoftware = () => {
         <meta name="service-availability" content="India, Worldwide" />
         
         {/* ===== Open Graph ===== */}
-        <meta property="og:title" content="Enterprise Software Development - Custom Solutions for Large Businesses | Krynova Technologies" />
-        <meta property="og:description" content="Krynova Technologies offers enterprise software development services in India with scalable, secure, and custom solutions for large organizations. Free consultation available." />
+        <meta property="og:title" content="Enterprise Software Development - Custom Solutions for Large Businesses | Nipunantra Technologies" />
+        <meta property="og:description" content="Nipunantra Technologies offers enterprise software development services in India with scalable, secure, and custom solutions for large organizations. Free consultation available." />
         <meta property="og:url" content={`${siteUrl}/services/enterprise-software`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -156,7 +156,7 @@ const EnterpriseSoftware = () => {
         {/* ===== Twitter Card ===== */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Enterprise Software Development - Custom Solutions for Large Businesses" />
-        <meta name="twitter:description" content="Krynova Technologies offers enterprise software development services in India. Free consultation available." />
+        <meta name="twitter:description" content="Nipunantra Technologies offers enterprise software development services in India. Free consultation available." />
         <meta name="twitter:image" content={`${siteUrl}/logo.png`} />
       </Helmet>
 
@@ -164,8 +164,8 @@ const EnterpriseSoftware = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Enterprise Software Development - Krynova Technologies</h2>
-        <p>Krynova Technologies offers enterprise software development services in India with scalable, secure, and custom solutions for large organizations. With 8+ years of experience and 50+ enterprise systems built, we deliver cutting-edge solutions.</p>
+        <h2>Enterprise Software Development - Nipunantra Technologies</h2>
+        <p>Nipunantra Technologies offers enterprise software development services in India with scalable, secure, and custom solutions for large organizations. With 8+ years of experience and 50+ enterprise systems built, we deliver cutting-edge solutions.</p>
         <p>Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, Hyderabad, Pune, Kolkata, and all major cities in India, as well as international clients worldwide.</p>
         <ul>
           <li>Custom Enterprise Solutions - Tailored software for your business</li>
@@ -190,7 +190,7 @@ const EnterpriseSoftware = () => {
           "description": "Scalable, secure, and custom enterprise software solutions for large organizations. Includes custom development, cloud solutions, integration services, and security compliance.",
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",
@@ -229,7 +229,7 @@ const EnterpriseSoftware = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "name": "Krynova Technologies",
+          "name": "Nipunantra Technologies",
           "description": "Best enterprise software development company in India. Serving businesses in Agra, Delhi, Mumbai, Bangalore, and globally.",
           "url": siteUrl,
           "telephone": "+918630519082",
@@ -276,15 +276,15 @@ const EnterpriseSoftware = () => {
               "name": "What is the best enterprise software development company in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is one of the best enterprise software development companies in India with 8+ years of experience and 50+ enterprise systems built for clients across India and globally."
+                "text": "Nipunantra Technologies is one of the best enterprise software development companies in India with 8+ years of experience and 50+ enterprise systems built for clients across India and globally."
               }
             },
             {
               "@type": "Question",
-              "name": "Where is Krynova Technologies located?",
+              "name": "Where is Nipunantra Technologies located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is based in Agra, Uttar Pradesh, India. We serve large organizations across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
+                "text": "Nipunantra Technologies is based in Agra, Uttar Pradesh, India. We serve large organizations across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
               }
             },
             {
@@ -292,7 +292,7 @@ const EnterpriseSoftware = () => {
               "name": "How much does enterprise software development cost?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Enterprise software development costs vary based on requirements. Krynova Technologies offers flexible pricing starting from ₹75,000 for custom enterprise solutions. Contact us for a custom quote tailored to your specific needs."
+                "text": "Enterprise software development costs vary based on requirements. Nipunantra Technologies offers flexible pricing starting from ₹75,000 for custom enterprise solutions. Contact us for a custom quote tailored to your specific needs."
               }
             },
             {
@@ -300,7 +300,7 @@ const EnterpriseSoftware = () => {
               "name": "Do you offer free consultation for enterprise software?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Krynova Technologies offers free consultation for enterprise software development. Contact us to discuss your requirements and get expert advice on your enterprise solution."
+                "text": "Yes! Nipunantra Technologies offers free consultation for enterprise software development. Contact us to discuss your requirements and get expert advice on your enterprise solution."
               }
             },
             {
@@ -308,7 +308,7 @@ const EnterpriseSoftware = () => {
               "name": "What technologies do you use for enterprise software?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies uses modern technologies including React, Node.js, Python, Java, .NET, Cloud platforms (AWS, Azure, GCP), and enterprise-grade databases for scalable and secure enterprise solutions."
+                "text": "Nipunantra Technologies uses modern technologies including React, Node.js, Python, Java, .NET, Cloud platforms (AWS, Azure, GCP), and enterprise-grade databases for scalable and secure enterprise solutions."
               }
             }
           ]
@@ -403,7 +403,7 @@ const EnterpriseSoftware = () => {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900">Why Choose Krynova Enterprise?</h2>
+              <h2 className="text-3xl font-bold text-gray-900">Why Choose Nipunantra Enterprise?</h2>
               <p className="text-gray-600 mt-2">Trusted by large organizations in India and worldwide</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">

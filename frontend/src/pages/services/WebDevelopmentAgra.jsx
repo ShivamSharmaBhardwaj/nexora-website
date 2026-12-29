@@ -95,9 +95,9 @@ const WebDevelopmentAgra = () => {
       {/* ========================================== */}
       <Helmet>
         {/* ===== SEO TAGS ===== */}
-        <title>Web Development Company in Agra - Best Website Design & Development | Krynova Technologies</title>
-        <meta name="description" content="Krynova Technologies is the best web development company in Agra, India. We offer custom website design, web application development, e-commerce solutions, and enterprise web solutions. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free quote available." />
-        <meta name="keywords" content="web development company Agra, website design Agra, web development Agra, best web development company Agra, custom website development, web application development, e-commerce website development, website design company Agra, web development India, Krynova web development, professional web development Agra, global web development" />
+        <title>Web Development Company in Agra - Best Website Design & Development | Nipunantra Technologies</title>
+        <meta name="description" content="Nipunantra Technologies is the best web development company in Agra, India. We offer custom website design, web application development, e-commerce solutions, and enterprise web solutions. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free quote available." />
+        <meta name="keywords" content="web development company Agra, website design Agra, web development Agra, best web development company Agra, custom website development, web application development, e-commerce website development, website design company Agra, web development India, Nipunantra web development, professional web development Agra, global web development" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -127,7 +127,7 @@ const WebDevelopmentAgra = () => {
         
         {/* ===== AEO TAGS - Answer Engine Optimization ===== */}
         <meta name="question" content="Which is the best web development company in Agra?" />
-        <meta name="answer" content="Krynova Technologies is the best web development company in Agra, India, offering custom website design, web application development, e-commerce solutions, and enterprise web solutions. Trusted by 50+ businesses with 8+ years of experience." />
+        <meta name="answer" content="Nipunantra Technologies is the best web development company in Agra, India, offering custom website design, web application development, e-commerce solutions, and enterprise web solutions. Trusted by 50+ businesses with 8+ years of experience." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -142,11 +142,11 @@ const WebDevelopmentAgra = () => {
         <meta name="service-availability" content="India, Worldwide" />
         
         {/* ===== Open Graph ===== */}
-        <meta property="og:title" content="Web Development Company in Agra - Best Website Design & Development | Krynova Technologies" />
-        <meta property="og:description" content="Krynova Technologies is the best web development company in Agra, India. We offer custom website design, web application development, and enterprise web solutions. Free quote available." />
+        <meta property="og:title" content="Web Development Company in Agra - Best Website Design & Development | Nipunantra Technologies" />
+        <meta property="og:description" content="Nipunantra Technologies is the best web development company in Agra, India. We offer custom website design, web application development, and enterprise web solutions. Free quote available." />
         <meta property="og:url" content={`${siteUrl}/services/web-development-agra`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -155,7 +155,7 @@ const WebDevelopmentAgra = () => {
         {/* ===== Twitter Card ===== */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Web Development Company in Agra - Best Website Design & Development" />
-        <meta name="twitter:description" content="Krynova Technologies is the best web development company in Agra, India. Free quote available." />
+        <meta name="twitter:description" content="Nipunantra Technologies is the best web development company in Agra, India. Free quote available." />
         <meta name="twitter:image" content={`${siteUrl}/logo.png`} />
       </Helmet>
 
@@ -163,8 +163,8 @@ const WebDevelopmentAgra = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Web Development Company in Agra - Krynova Technologies</h2>
-        <p>Krynova Technologies is the best web development company in Agra, India, offering custom website design, web application development, e-commerce solutions, and enterprise web solutions. With 8+ years of experience and 50+ systems built, we deliver cutting-edge web solutions.</p>
+        <h2>Web Development Company in Agra - Nipunantra Technologies</h2>
+        <p>Nipunantra Technologies is the best web development company in Agra, India, offering custom website design, web application development, e-commerce solutions, and enterprise web solutions. With 8+ years of experience and 50+ systems built, we deliver cutting-edge web solutions.</p>
         <p>Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, Hyderabad, Pune, Kolkata, and all major cities in India, as well as international clients worldwide.</p>
         <ul>
           <li>Custom Website Design - Beautiful, responsive websites</li>
@@ -189,7 +189,7 @@ const WebDevelopmentAgra = () => {
           "description": "Custom web development services including website design, web application development, e-commerce solutions, and enterprise web solutions.",
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",
@@ -228,7 +228,7 @@ const WebDevelopmentAgra = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "name": "Krynova Technologies",
+          "name": "Nipunantra Technologies",
           "description": "Best web development company in Agra, India. Serving businesses in Agra, Delhi, Mumbai, Bangalore, and globally.",
           "url": siteUrl,
           "telephone": "+918630519082",
@@ -267,7 +267,7 @@ const WebDevelopmentAgra = () => {
               "name": "Which is the best web development company in Agra?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is the best web development company in Agra, India, offering custom website design, web application development, e-commerce solutions, and enterprise web solutions with 8+ years of experience."
+                "text": "Nipunantra Technologies is the best web development company in Agra, India, offering custom website design, web application development, e-commerce solutions, and enterprise web solutions with 8+ years of experience."
               }
             },
             {
@@ -280,10 +280,10 @@ const WebDevelopmentAgra = () => {
             },
             {
               "@type": "Question",
-              "name": "Where is Krynova Technologies located?",
+              "name": "Where is Nipunantra Technologies located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is based in Agra, Uttar Pradesh, India. We serve clients across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
+                "text": "Nipunantra Technologies is based in Agra, Uttar Pradesh, India. We serve clients across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
               }
             },
             {
@@ -291,7 +291,7 @@ const WebDevelopmentAgra = () => {
               "name": "How much does web development cost?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Web development costs vary based on requirements. Krynova Technologies offers flexible pricing starting from ₹15,000 for basic websites. Contact us for a custom quote tailored to your specific needs."
+                "text": "Web development costs vary based on requirements. Nipunantra Technologies offers flexible pricing starting from ₹15,000 for basic websites. Contact us for a custom quote tailored to your specific needs."
               }
             },
             {
@@ -299,7 +299,7 @@ const WebDevelopmentAgra = () => {
               "name": "Do you offer free consultation for web development?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Krynova Technologies offers free consultation for web development. Contact us to discuss your requirements and get expert advice on your website project."
+                "text": "Yes! Nipunantra Technologies offers free consultation for web development. Contact us to discuss your requirements and get expert advice on your website project."
               }
             },
             {
@@ -307,7 +307,7 @@ const WebDevelopmentAgra = () => {
               "name": "What technologies do you use for web development?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies uses modern technologies including React, Node.js, Python, PHP, WordPress, Shopify, and other cutting-edge frameworks for fast, secure, and scalable web solutions."
+                "text": "Nipunantra Technologies uses modern technologies including React, Node.js, Python, PHP, WordPress, Shopify, and other cutting-edge frameworks for fast, secure, and scalable web solutions."
               }
             }
           ]
@@ -422,7 +422,7 @@ const WebDevelopmentAgra = () => {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900">Why Choose Krynova Technologies?</h2>
+              <h2 className="text-3xl font-bold text-gray-900">Why Choose Nipunantra Technologies?</h2>
               <p className="text-gray-600 mt-2">The best web development company in Agra</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">

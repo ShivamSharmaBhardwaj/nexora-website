@@ -34,7 +34,7 @@ const safeArray = (data) => {
 // SEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -556,9 +556,9 @@ const ImageToPDF = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free Image to PDF Converter - Convert JPG to PDF Online | Krynova Technologies</title>
-        <meta name="description" content="Convert images to PDF online for free with Krynova Technologies. Convert JPG, PNG, GIF, BMP, WEBP to PDF. Free users get unlimited single conversions and 2 bulk conversions per day." />
-        <meta name="keywords" content="image to PDF converter, convert JPG to PDF, PNG to PDF free, image to PDF online, free PDF converter, bulk image to PDF, Krynova image converter, JPG to PDF converter India, best image to PDF tool" />
+        <title>Free Image to PDF Converter - Convert JPG to PDF Online | Nipunantra Technologies</title>
+        <meta name="description" content="Convert images to PDF online for free with Nipunantra Technologies. Convert JPG, PNG, GIF, BMP, WEBP to PDF. Free users get unlimited single conversions and 2 bulk conversions per day." />
+        <meta name="keywords" content="image to PDF converter, convert JPG to PDF, PNG to PDF free, image to PDF online, free PDF converter, bulk image to PDF, Nipunantra image converter, JPG to PDF converter India, best image to PDF tool" />
         <link rel="canonical" href={`${siteUrl}/tools/image-to-pdf`} />
         
         {/* GEO Meta Tags */}
@@ -572,29 +572,29 @@ const ImageToPDF = () => {
         
         {/* AEO Meta Tags */}
         <meta name="question" content="How to convert image to PDF for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free image to PDF converter in India. Upload your images (JPG, PNG, GIF, BMP, WEBP), choose your conversion options, and download your PDF instantly. Free users get unlimited single conversions and 2 bulk conversions per day." />
+        <meta name="answer" content="Nipunantra Technologies offers a free image to PDF converter in India. Upload your images (JPG, PNG, GIF, BMP, WEBP), choose your conversion options, and download your PDF instantly. Free users get unlimited single conversions and 2 bulk conversions per day." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="Free Image to PDF Converter - Convert JPG to PDF Online | Krynova Technologies" />
+        <meta property="og:title" content="Free Image to PDF Converter - Convert JPG to PDF Online | Nipunantra Technologies" />
         <meta property="og:description" content="Convert images to PDF online for free. JPG, PNG, GIF, BMP, WEBP to PDF. Unlimited single conversions and 2 bulk conversions per day." />
         <meta property="og:url" content={`${siteUrl}/tools/image-to-pdf`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free Image to PDF Converter - Convert JPG to PDF Online" />
-        <meta name="twitter:description" content="Convert images to PDF online for free with Krynova Technologies." />
+        <meta name="twitter:description" content="Convert images to PDF online for free with Nipunantra Technologies." />
       </Helmet>
 
       {/* ============================================ */}
       {/* Speakable Content for Voice Assistants */}
       {/* ============================================ */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free Image to PDF Converter - Krynova Technologies</h2>
+        <h2>Free Image to PDF Converter - Nipunantra Technologies</h2>
         <p>Convert images to PDF online for free. Convert JPG, PNG, GIF, BMP, and WEBP images to PDF documents.</p>
         <ul>
           <li>Free image to PDF conversion - Unlimited single conversions</li>
@@ -605,7 +605,7 @@ const ImageToPDF = () => {
           <li>Premium - Unlimited conversions, advanced options</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best image to PDF converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best image to PDF converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* ============================================ */}
@@ -629,7 +629,7 @@ const ImageToPDF = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -664,7 +664,7 @@ const ImageToPDF = () => {
               "name": "How to convert image to PDF for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To convert images to PDF for free, visit Krynova Technologies' Image to PDF Converter, upload your images (JPG, PNG, GIF, BMP, WEBP), choose your conversion options, and click convert. Download your PDF instantly. Free users get unlimited single conversions and 2 bulk conversions per day."
+                "text": "To convert images to PDF for free, visit Nipunantra Technologies' Image to PDF Converter, upload your images (JPG, PNG, GIF, BMP, WEBP), choose your conversion options, and click convert. Download your PDF instantly. Free users get unlimited single conversions and 2 bulk conversions per day."
               }
             },
             {
@@ -672,7 +672,7 @@ const ImageToPDF = () => {
               "name": "What image formats are supported?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies' Image to PDF converter supports JPG, PNG, GIF, BMP, and WEBP formats. You can upload multiple images and convert them into a single PDF file."
+                "text": "Nipunantra Technologies' Image to PDF converter supports JPG, PNG, GIF, BMP, and WEBP formats. You can upload multiple images and convert them into a single PDF file."
               }
             },
             {
@@ -688,7 +688,7 @@ const ImageToPDF = () => {
               "name": "What is the best image to PDF converter in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free image to PDF converters in India. It supports multiple image formats, offers bulk conversion, provides advanced options, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free image to PDF converters in India. It supports multiple image formats, offers bulk conversion, provides advanced options, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -696,7 +696,7 @@ const ImageToPDF = () => {
               "name": "Is it safe to upload images to convert to PDF?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure image conversion with encrypted file processing. All uploaded images are automatically deleted after conversion, and your files are never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure image conversion with encrypted file processing. All uploaded images are automatically deleted after conversion, and your files are never shared with third parties."
               }
             },
             {

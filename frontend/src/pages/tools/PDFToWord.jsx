@@ -34,7 +34,7 @@ const safeArray = (data) => {
 // SEO + GEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -658,9 +658,9 @@ const PDFToWord = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free PDF to Word Converter - Convert PDF to DOCX Online | Krynova Technologies</title>
-        <meta name="description" content="Convert PDF to Word documents online for free with Krynova Technologies. Convert PDF to editable DOCX files while preserving formatting. Free users get 2 conversions per day. Premium users get unlimited conversions and batch processing." />
-        <meta name="keywords" content="PDF to Word converter, convert PDF to DOCX, PDF to Word online, free PDF to Word converter, PDF to Word India, Krynova PDF to Word, best PDF to Word tool, PDF to Word converter free, editable PDF to Word" />
+        <title>Free PDF to Word Converter - Convert PDF to DOCX Online | Nipunantra Technologies</title>
+        <meta name="description" content="Convert PDF to Word documents online for free with Nipunantra Technologies. Convert PDF to editable DOCX files while preserving formatting. Free users get 2 conversions per day. Premium users get unlimited conversions and batch processing." />
+        <meta name="keywords" content="PDF to Word converter, convert PDF to DOCX, PDF to Word online, free PDF to Word converter, PDF to Word India, Nipunantra PDF to Word, best PDF to Word tool, PDF to Word converter free, editable PDF to Word" />
         <link rel="canonical" href={`${siteUrl}/tools/pdf-to-word`} />
         
         {/* GEO Meta Tags */}
@@ -674,29 +674,29 @@ const PDFToWord = () => {
         
         {/* AEO Meta Tags */}
         <meta name="question" content="How to convert PDF to Word for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free PDF to Word converter in India. Upload your PDF file, choose your conversion options, and download your editable Word document. Free users get 2 conversions per day. Premium users get unlimited conversions and batch processing." />
+        <meta name="answer" content="Nipunantra Technologies offers a free PDF to Word converter in India. Upload your PDF file, choose your conversion options, and download your editable Word document. Free users get 2 conversions per day. Premium users get unlimited conversions and batch processing." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="Free PDF to Word Converter - Convert PDF to DOCX Online | Krynova Technologies" />
+        <meta property="og:title" content="Free PDF to Word Converter - Convert PDF to DOCX Online | Nipunantra Technologies" />
         <meta property="og:description" content="Convert PDF to Word documents online for free. Convert PDF to editable DOCX files while preserving formatting. Free users get 2 conversions per day." />
         <meta property="og:url" content={`${siteUrl}/tools/pdf-to-word`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free PDF to Word Converter - Convert PDF to DOCX Online" />
-        <meta name="twitter:description" content="Convert PDF to Word documents online for free with Krynova Technologies." />
+        <meta name="twitter:description" content="Convert PDF to Word documents online for free with Nipunantra Technologies." />
       </Helmet>
 
       {/* ============================================ */}
       {/* Speakable Content for Voice Assistants */}
       {/* ============================================ */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free PDF to Word Converter - Krynova Technologies</h2>
+        <h2>Free PDF to Word Converter - Nipunantra Technologies</h2>
         <p>Convert PDF to Word documents online for free. Convert PDF to editable DOCX files while preserving formatting.</p>
         <ul>
           <li>Free PDF to Word conversion - 2 conversions per day</li>
@@ -707,7 +707,7 @@ const PDFToWord = () => {
           <li>Premium - Unlimited conversions, batch processing</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best PDF to Word converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best PDF to Word converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* ============================================ */}
@@ -731,7 +731,7 @@ const PDFToWord = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -766,7 +766,7 @@ const PDFToWord = () => {
               "name": "How to convert PDF to Word for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To convert PDF to Word for free, visit Krynova Technologies' PDF to Word Converter, upload your PDF file, choose your conversion options, and click Convert. Download your editable Word document instantly. Free users get 2 conversions per day."
+                "text": "To convert PDF to Word for free, visit Nipunantra Technologies' PDF to Word Converter, upload your PDF file, choose your conversion options, and click Convert. Download your editable Word document instantly. Free users get 2 conversions per day."
               }
             },
             {
@@ -774,7 +774,7 @@ const PDFToWord = () => {
               "name": "What formats does the PDF to Word converter support?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies' PDF to Word converter supports DOCX, DOC, and RTF output formats. DOCX is recommended for modern Word versions, while DOC is compatible with older versions."
+                "text": "Nipunantra Technologies' PDF to Word converter supports DOCX, DOC, and RTF output formats. DOCX is recommended for modern Word versions, while DOC is compatible with older versions."
               }
             },
             {
@@ -790,7 +790,7 @@ const PDFToWord = () => {
               "name": "What is the best PDF to Word converter in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free PDF to Word converters in India. It preserves original formatting, supports multiple output formats, offers batch processing, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free PDF to Word converters in India. It preserves original formatting, supports multiple output formats, offers batch processing, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -798,7 +798,7 @@ const PDFToWord = () => {
               "name": "Is it safe to convert PDF to Word online?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure PDF to Word conversion with encrypted file processing. All uploaded files are automatically deleted after conversion, and your documents are never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure PDF to Word conversion with encrypted file processing. All uploaded files are automatically deleted after conversion, and your documents are never shared with third parties."
               }
             },
             {
@@ -806,7 +806,7 @@ const PDFToWord = () => {
               "name": "Does the PDF to Word converter preserve formatting?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies' PDF to Word converter preserves original formatting including fonts, layouts, tables, and images. You can choose between standard, exact, or flow layout preservation modes."
+                "text": "Yes, Nipunantra Technologies' PDF to Word converter preserves original formatting including fonts, layouts, tables, and images. You can choose between standard, exact, or flow layout preservation modes."
               }
             }
           ]

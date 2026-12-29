@@ -59,7 +59,7 @@ const NavbarSchema = () => {
       {JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "Krynova Technologies",
+        "name": "Nipunantra Technologies",
         "description": "Leading web development company in Agra, India offering custom web solutions, HRMS software, property management systems, and enterprise applications.",
         "url": siteUrl,
         "potentialAction": {
@@ -297,7 +297,7 @@ const Navbar = () => {
             <Link 
               to="/" 
               className="flex items-center gap-3 group flex-shrink-0"
-              aria-label="Krynova Technologies Home"
+              aria-label="Nipunantra Technologies Home"
             >
               <motion.div 
                 whileHover={{ rotate: 360, scale: 1.1 }}
@@ -307,7 +307,7 @@ const Navbar = () => {
                 {!logoError ? (
                   <img 
                     src="/logo.png" 
-                    alt="Krynova Technologies Logo" 
+                    alt="Nipunantra Technologies Logo" 
                     className="h-8 w-auto md:h-10 transition-transform duration-300 group-hover:scale-105"
                     onError={() => setLogoError(true)}
                     loading="lazy"
@@ -321,7 +321,7 @@ const Navbar = () => {
               </motion.div>
               <div className="flex flex-col">
                 <span className="text-lg md:text-xl font-bold gradient-text">
-                  Krynova
+                  Nipunantra
                 </span>
                 <span className="text-[8px] md:text-[10px] font-medium text-gray-400 dark:text-gray-500 tracking-wider uppercase">
                   Technologies

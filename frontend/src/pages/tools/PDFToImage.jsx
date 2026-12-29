@@ -33,7 +33,7 @@ const safeArray = (data) => {
 // SEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -336,9 +336,9 @@ const PDFToImage = () => {
       {/* SEO + AEO + GEO Helmet Implementation */}
       {/* ============================================ */}
       <Helmet>
-        <title>Free PDF to Image Converter - Convert PDF to PNG/JPG Online | Krynova Technologies</title>
-        <meta name="description" content="Convert PDF to images online for free with Krynova Technologies. Convert PDF pages to high-quality PNG/JPG images. Free users get 3 pages per day. Premium users get unlimited conversions." />
-        <meta name="keywords" content="PDF to image converter, convert PDF to PNG, PDF to JPG, PDF to image online, free PDF to image converter, extract images from PDF, Krynova PDF to image, best PDF to image tool, PDF to PNG converter India" />
+        <title>Free PDF to Image Converter - Convert PDF to PNG/JPG Online | Nipunantra Technologies</title>
+        <meta name="description" content="Convert PDF to images online for free with Nipunantra Technologies. Convert PDF pages to high-quality PNG/JPG images. Free users get 3 pages per day. Premium users get unlimited conversions." />
+        <meta name="keywords" content="PDF to image converter, convert PDF to PNG, PDF to JPG, PDF to image online, free PDF to image converter, extract images from PDF, Nipunantra PDF to image, best PDF to image tool, PDF to PNG converter India" />
         <link rel="canonical" href={`${siteUrl}/tools/pdf-to-image`} />
         
         {/* GEO Meta Tags */}
@@ -352,29 +352,29 @@ const PDFToImage = () => {
         
         {/* AEO Meta Tags */}
         <meta name="question" content="How to convert PDF to image for free in India?" />
-        <meta name="answer" content="Krynova Technologies offers a free PDF to image converter in India. Upload your PDF file, choose your conversion options, and download your images as PNG or JPG. Free users get 3 pages per day. Premium users get unlimited conversions." />
+        <meta name="answer" content="Nipunantra Technologies offers a free PDF to image converter in India. Upload your PDF file, choose your conversion options, and download your images as PNG or JPG. Free users get 3 pages per day. Premium users get unlimited conversions." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="voice-search" content="true" />
         
         {/* Open Graph */}
-        <meta property="og:title" content="Free PDF to Image Converter - Convert PDF to PNG/JPG Online | Krynova Technologies" />
+        <meta property="og:title" content="Free PDF to Image Converter - Convert PDF to PNG/JPG Online | Nipunantra Technologies" />
         <meta property="og:description" content="Convert PDF to images online for free. Convert PDF pages to high-quality PNG/JPG images. Free users get 3 pages per day." />
         <meta property="og:url" content={`${siteUrl}/tools/pdf-to-image`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         
         {/* Twitter Card */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free PDF to Image Converter - Convert PDF to PNG/JPG Online" />
-        <meta name="twitter:description" content="Convert PDF to images online for free with Krynova Technologies." />
+        <meta name="twitter:description" content="Convert PDF to images online for free with Nipunantra Technologies." />
       </Helmet>
 
       {/* ============================================ */}
       {/* Speakable Content for Voice Assistants */}
       {/* ============================================ */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free PDF to Image Converter - Krynova Technologies</h2>
+        <h2>Free PDF to Image Converter - Nipunantra Technologies</h2>
         <p>Convert PDF to images online for free. Convert PDF pages to high-quality PNG and JPG images.</p>
         <ul>
           <li>Free PDF to image conversion - 3 pages per day</li>
@@ -385,7 +385,7 @@ const PDFToImage = () => {
           <li>Premium - Unlimited conversions, unlimited files</li>
           <li>Secure and encrypted file processing</li>
         </ul>
-        <p>Krynova Technologies is the best PDF to image converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
+        <p>Nipunantra Technologies is the best PDF to image converter in India, serving cities like Agra, Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, and all across India.</p>
       </div>
 
       {/* ============================================ */}
@@ -409,7 +409,7 @@ const PDFToImage = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "url": siteUrl,
             "address": {
               "@type": "PostalAddress",
@@ -444,7 +444,7 @@ const PDFToImage = () => {
               "name": "How to convert PDF to image for free?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "To convert PDF to image for free, visit Krynova Technologies' PDF to Image Converter, upload your PDF file, and click Convert. Download your images as PNG or JPG instantly. Free users get 3 pages per day."
+                "text": "To convert PDF to image for free, visit Nipunantra Technologies' PDF to Image Converter, upload your PDF file, and click Convert. Download your images as PNG or JPG instantly. Free users get 3 pages per day."
               }
             },
             {
@@ -452,7 +452,7 @@ const PDFToImage = () => {
               "name": "What image formats are supported?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies' PDF to Image converter supports PNG and JPG formats. PNG is recommended for images with text and graphics, while JPG is better for photographs."
+                "text": "Nipunantra Technologies' PDF to Image converter supports PNG and JPG formats. PNG is recommended for images with text and graphics, while JPG is better for photographs."
               }
             },
             {
@@ -468,7 +468,7 @@ const PDFToImage = () => {
               "name": "What is the best PDF to image converter in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best free PDF to image converters in India. It supports multiple formats, high-quality output, batch processing, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
+                "text": "Nipunantra Technologies offers one of the best free PDF to image converters in India. It supports multiple formats, high-quality output, batch processing, and serves users across all major Indian cities including Agra, Delhi, Mumbai, Bengaluru, Chennai, and Hyderabad."
               }
             },
             {
@@ -476,7 +476,7 @@ const PDFToImage = () => {
               "name": "Is it safe to convert PDF to image online?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, Krynova Technologies ensures secure PDF to image conversion with encrypted file processing. All uploaded files are automatically deleted after conversion, and your documents are never shared with third parties."
+                "text": "Yes, Nipunantra Technologies ensures secure PDF to image conversion with encrypted file processing. All uploaded files are automatically deleted after conversion, and your documents are never shared with third parties."
               }
             },
             {

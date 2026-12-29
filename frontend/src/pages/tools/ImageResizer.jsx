@@ -652,9 +652,9 @@ const ImageResizer = () => {
       {/* ✅ HELMET - SEO + AEO + GEO */}
       {/* ========================================== */}
       <Helmet>
-        <title>Free Image Resizer - Resize Images Online | Krynova Technologies</title>
+        <title>Free Image Resizer - Resize Images Online | Nipunantra Technologies</title>
         <meta name="description" content="Resize images online for free with our image resizer tool. Resize images to any dimension up to 8000x8000, batch processing, quality optimization. No sign-up required. Best free image resizer in India and globally." />
-        <meta name="keywords" content="free image resizer, resize image online, image resizer tool, bulk image resizer, resize photo, image optimizer, best image resizer, image resizer India, Krynova image resizer, resize JPG PNG, image dimensions tool" />
+        <meta name="keywords" content="free image resizer, resize image online, image resizer tool, bulk image resizer, resize photo, image optimizer, best image resizer, image resizer India, Nipunantra image resizer, resize JPG PNG, image dimensions tool" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -674,7 +674,7 @@ const ImageResizer = () => {
         <meta name="language" content="en, hi, bn, te, ta, ur, gu, mr, kn, ml, pa" />
         
         <meta name="question" content="What is the best free image resizer in India?" />
-        <meta name="answer" content="Krynova Technologies offers the best free image resizer in India with custom dimensions up to 8000x8000, batch processing, quality optimization, and multiple format support. No sign-up required." />
+        <meta name="answer" content="Nipunantra Technologies offers the best free image resizer in India with custom dimensions up to 8000x8000, batch processing, quality optimization, and multiple format support. No sign-up required." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -687,11 +687,11 @@ const ImageResizer = () => {
         <meta name="application-category" content="Image Resizer" />
         <meta name="application-rating" content="4.9" />
         
-        <meta property="og:title" content="Free Image Resizer - Resize Images Online | Krynova Technologies" />
+        <meta property="og:title" content="Free Image Resizer - Resize Images Online | Nipunantra Technologies" />
         <meta property="og:description" content="Resize images online for free. Custom dimensions up to 8000x8000, batch processing, quality optimization. No sign-up required." />
         <meta property="og:url" content={`${siteUrl}/tools/image-resizer`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -707,7 +707,7 @@ const ImageResizer = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free Image Resizer - Krynova Technologies</h2>
+        <h2>Free Image Resizer - Nipunantra Technologies</h2>
         <p>Resize images online for free with our image resizer tool. Resize images to any dimension up to 8000x8000, batch processing, quality optimization, and multiple format support.</p>
         <p>Available for users in Agra, Delhi, Mumbai, Bangalore, and all Indian cities, as well as globally in USA, UK, Canada, Australia, and more.</p>
         <ul>
@@ -747,7 +747,7 @@ const ImageResizer = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",

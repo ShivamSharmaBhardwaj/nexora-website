@@ -2342,9 +2342,9 @@ const ResumeBuilder = () => {
     <>
       {/* Helmet, SEO, Schema */}
       <Helmet>
-        <title>Free ATS Resume Builder - 30+ Templates | Krynova Technologies</title>
+        <title>Free ATS Resume Builder - 30+ Templates | Nipunantra Technologies</title>
         <meta name="description" content="Create professional, ATS-friendly resumes with our free resume builder. Choose from 30+ premium templates, get real-time ATS scoring (99.97%+), and download as PDF, Word, or Excel. No sign-up required." />
-        <meta name="keywords" content="free resume builder, ATS resume builder, professional resume maker, online resume creator, resume templates, best resume builder India, free resume maker, ATS friendly resume, resume generator, Krynova resume builder, create resume online, resume with ATS score, premium resume templates, job search resume, free resume maker online" />
+        <meta name="keywords" content="free resume builder, ATS resume builder, professional resume maker, online resume creator, resume templates, best resume builder India, free resume maker, ATS friendly resume, resume generator, Nipunantra resume builder, create resume online, resume with ATS score, premium resume templates, job search resume, free resume maker online" />
         <link rel="canonical" href={`${siteUrl}/tools/resume-builder`} />
         <meta name="geo.region" content="IN-UP" />
         <meta name="geo.placename" content="Agra" />
@@ -2352,7 +2352,7 @@ const ResumeBuilder = () => {
         <meta name="ICBM" content="27.1767, 78.0081" />
         <meta name="areaServed" content={indianCities.join(", ")} />
         <meta name="serviceArea" content={`India, ${globalCountries.join(", ")}, Worldwide`} />
-        <meta property="og:title" content="Free ATS Resume Builder - 30+ Templates | Krynova Technologies" />
+        <meta property="og:title" content="Free ATS Resume Builder - 30+ Templates | Nipunantra Technologies" />
         <meta property="og:description" content="Create professional, ATS-friendly resumes with our free resume builder. 30+ premium templates, real-time ATS scoring (99.97%+). No sign-up required." />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Free ATS Resume Builder - 30+ Templates" />
@@ -2361,7 +2361,7 @@ const ResumeBuilder = () => {
 
       {/* Speakable Content */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Free ATS Resume Builder - Krynova Technologies</h2>
+        <h2>Free ATS Resume Builder - Nipunantra Technologies</h2>
         <p>Create professional, ATS-friendly resumes with our free resume builder. Choose from 30+ premium templates, get real-time ATS scoring (99.97%+), and download as PDF, Word, or Excel.</p>
         <p>Available for users in Agra, Delhi, Mumbai, Bangalore, and all Indian cities, as well as globally in USA, UK, Canada, Australia, and more.</p>
         <ul>
@@ -2394,7 +2394,7 @@ const ResumeBuilder = () => {
           },
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",

@@ -112,7 +112,7 @@ const PaymentModal = ({ isOpen, onClose, userEmail, userId, onSuccess }) => {
           key: data.key_id,
           amount: data.amount,
           currency: data.currency || 'INR',
-          name: 'Krynova Technologies',
+          name: 'Nipunantra Technologies',
           description: `${plans[selectedPlan].name} Premium Plan`,
           order_id: data.order_id,
           prefill: {

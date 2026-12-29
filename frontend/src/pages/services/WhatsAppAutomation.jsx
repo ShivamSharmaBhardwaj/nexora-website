@@ -96,9 +96,9 @@ const WhatsAppAutomation = () => {
       {/* ========================================== */}
       <Helmet>
         {/* ===== SEO TAGS ===== */}
-        <title>WhatsApp Automation Bot - AI-Powered Chatbot for Business | Krynova Technologies</title>
-        <meta name="description" content="Krynova Technologies offers the best WhatsApp automation bot in India for lead generation, customer support, and automated communication. AI-powered chatbot with 24/7 support. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free demo available." />
-        <meta name="keywords" content="WhatsApp automation bot India, WhatsApp chatbot, AI chatbot for business, WhatsApp marketing automation, lead generation WhatsApp, customer support bot, WhatsApp automation Agra, best WhatsApp bot Delhi, Krynova WhatsApp automation, WhatsApp business API India, global WhatsApp automation" />
+        <title>WhatsApp Automation Bot - AI-Powered Chatbot for Business | Nipunantra Technologies</title>
+        <meta name="description" content="Nipunantra Technologies offers the best WhatsApp automation bot in India for lead generation, customer support, and automated communication. AI-powered chatbot with 24/7 support. Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, and globally. Free demo available." />
+        <meta name="keywords" content="WhatsApp automation bot India, WhatsApp chatbot, AI chatbot for business, WhatsApp marketing automation, lead generation WhatsApp, customer support bot, WhatsApp automation Agra, best WhatsApp bot Delhi, Nipunantra WhatsApp automation, WhatsApp business API India, global WhatsApp automation" />
         <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
         <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large" />
         
@@ -128,7 +128,7 @@ const WhatsAppAutomation = () => {
         
         {/* ===== AEO TAGS - Answer Engine Optimization ===== */}
         <meta name="question" content="What is the best WhatsApp automation bot in India?" />
-        <meta name="answer" content="Krynova Technologies offers the best WhatsApp automation bot in India with AI-powered features including lead generation, customer support, automated replies, broadcast messages, and analytics. Trusted by 50+ businesses across India and globally." />
+        <meta name="answer" content="Nipunantra Technologies offers the best WhatsApp automation bot in India with AI-powered features including lead generation, customer support, automated replies, broadcast messages, and analytics. Trusted by 50+ businesses across India and globally." />
         <meta name="faq" content="true" />
         <meta name="speakable" content="true" />
         <meta name="speakable-type" content="text/html" />
@@ -143,11 +143,11 @@ const WhatsAppAutomation = () => {
         <meta name="service-availability" content="India, Worldwide" />
         
         {/* ===== Open Graph ===== */}
-        <meta property="og:title" content="WhatsApp Automation Bot - AI-Powered Chatbot for Business | Krynova Technologies" />
-        <meta property="og:description" content="Krynova Technologies offers the best WhatsApp automation bot in India with AI-powered lead generation, customer support, and automated communication. Free demo available." />
+        <meta property="og:title" content="WhatsApp Automation Bot - AI-Powered Chatbot for Business | Nipunantra Technologies" />
+        <meta property="og:description" content="Nipunantra Technologies offers the best WhatsApp automation bot in India with AI-powered lead generation, customer support, and automated communication. Free demo available." />
         <meta property="og:url" content={`${siteUrl}/services/whatsapp-automation`} />
         <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="Krynova Technologies" />
+        <meta property="og:site_name" content="Nipunantra Technologies" />
         <meta property="og:image" content={`${siteUrl}/logo.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
@@ -156,7 +156,7 @@ const WhatsAppAutomation = () => {
         {/* ===== Twitter Card ===== */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="WhatsApp Automation Bot - AI-Powered Chatbot for Business" />
-        <meta name="twitter:description" content="Krynova Technologies offers the best WhatsApp automation bot in India. Free demo available." />
+        <meta name="twitter:description" content="Nipunantra Technologies offers the best WhatsApp automation bot in India. Free demo available." />
         <meta name="twitter:image" content={`${siteUrl}/logo.png`} />
       </Helmet>
 
@@ -164,8 +164,8 @@ const WhatsAppAutomation = () => {
       {/* ✅ AEO SPEAKABLE CONTENT */}
       {/* ========================================== */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>WhatsApp Automation Bot - Krynova Technologies</h2>
-        <p>Krynova Technologies offers the best WhatsApp automation bot in India with AI-powered features including lead generation, customer support automation, automated replies, broadcast messages, and real-time analytics.</p>
+        <h2>WhatsApp Automation Bot - Nipunantra Technologies</h2>
+        <p>Nipunantra Technologies offers the best WhatsApp automation bot in India with AI-powered features including lead generation, customer support automation, automated replies, broadcast messages, and real-time analytics.</p>
         <p>Trusted by 50+ businesses in Agra, Delhi, Mumbai, Bangalore, Hyderabad, Pune, Kolkata, and all major cities in India, as well as international clients worldwide.</p>
         <ul>
           <li>Lead Generation - Automated lead capture and qualification</li>
@@ -190,7 +190,7 @@ const WhatsAppAutomation = () => {
           "description": "AI-powered WhatsApp automation bot for lead generation, customer support, automated communication, and broadcast messaging.",
           "provider": {
             "@type": "Organization",
-            "name": "Krynova Technologies",
+            "name": "Nipunantra Technologies",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Agra",
@@ -229,7 +229,7 @@ const WhatsAppAutomation = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "name": "Krynova Technologies",
+          "name": "Nipunantra Technologies",
           "description": "Best WhatsApp automation bot provider in India. Serving businesses in Agra, Delhi, Mumbai, Bangalore, and globally.",
           "url": siteUrl,
           "telephone": "+918630519082",
@@ -271,15 +271,15 @@ const WhatsAppAutomation = () => {
               "name": "What is the best WhatsApp automation bot in India?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies offers one of the best WhatsApp automation bots in India with AI-powered features including lead generation, customer support, automated replies, broadcast messages, and analytics."
+                "text": "Nipunantra Technologies offers one of the best WhatsApp automation bots in India with AI-powered features including lead generation, customer support, automated replies, broadcast messages, and analytics."
               }
             },
             {
               "@type": "Question",
-              "name": "Where is Krynova Technologies located?",
+              "name": "Where is Nipunantra Technologies located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova Technologies is based in Agra, Uttar Pradesh, India. We serve businesses across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
+                "text": "Nipunantra Technologies is based in Agra, Uttar Pradesh, India. We serve businesses across all major cities in India including Delhi, Mumbai, Bangalore, Chennai, Hyderabad, Pune, Kolkata, and many more, as well as international clients worldwide."
               }
             },
             {
@@ -295,15 +295,15 @@ const WhatsAppAutomation = () => {
               "name": "Do you offer a free demo for WhatsApp automation?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes! Krynova Technologies offers free demos for our WhatsApp automation bot. You can request a personalized demo to see how our solution can transform your business communication."
+                "text": "Yes! Nipunantra Technologies offers free demos for our WhatsApp automation bot. You can request a personalized demo to see how our solution can transform your business communication."
               }
             },
             {
               "@type": "Question",
-              "name": "What features does Krynova WhatsApp automation include?",
+              "name": "What features does Nipunantra WhatsApp automation include?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Krynova WhatsApp automation includes lead generation, customer support automation, automated replies, broadcast messages, analytics and reporting, integration with CRM, and multi-agent support."
+                "text": "Nipunantra WhatsApp automation includes lead generation, customer support automation, automated replies, broadcast messages, analytics and reporting, integration with CRM, and multi-agent support."
               }
             }
           ]
@@ -401,7 +401,7 @@ const WhatsAppAutomation = () => {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-gray-900">Why Choose Krynova WhatsApp Automation?</h2>
+              <h2 className="text-3xl font-bold text-gray-900">Why Choose Nipunantra WhatsApp Automation?</h2>
               <p className="text-gray-600 mt-2">Trusted by businesses in India and worldwide</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">

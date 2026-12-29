@@ -143,10 +143,10 @@ const Footer = () => {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          "name": "Krynova Technologies",
+          "name": "Nipunantra Technologies",
           "description": "Leading web development company in Agra, India offering custom web solutions, HRMS software, property management systems, and enterprise applications.",
-          "url": "https://krynovatechnology.pythonanywhere.com",
-          "logo": "https://krynovatechnology.pythonanywhere.com/logo.png",
+          "url": "https://nipunantratechnology.pythonanywhere.com",
+          "logo": "https://nipunantratechnology.pythonanywhere.com/logo.png",
           "foundingDate": "2024-03-01",
           "founders": [
             {
@@ -193,12 +193,12 @@ const Footer = () => {
             "Urdu", "Gujarati", "Marathi", "Kannada", "Malayalam", "Punjabi"
           ],
           "sameAs": [
-            "https://www.facebook.com/krynovatechnology",
-            "https://www.twitter.com/krynovatechnology",
-            "https://www.linkedin.com/company/krynovatechnology",
-            "https://www.github.com/krynovatechnology",
-            "https://www.instagram.com/krynovatechnology",
-            "https://www.youtube.com/krynovatechnology"
+            "https://www.facebook.com/nipunantratechnology",
+            "https://www.twitter.com/nipunantratechnology",
+            "https://www.linkedin.com/company/nipunantratechnology",
+            "https://www.github.com/nipunantratechnology",
+            "https://www.instagram.com/nipunantratechnology",
+            "https://www.youtube.com/nipunantratechnology"
           ]
         })}
       </script>
@@ -305,7 +305,7 @@ const Footer = () => {
             {/* Brand Column */}
             <motion.div variants={fadeInUp} className="lg:col-span-1">
               <div className="glass-footer-card p-6 rounded-2xl border border-white/10">
-                <Link to="/" className="flex items-center gap-3 mb-4 group" aria-label="Krynova Technologies Home">
+                <Link to="/" className="flex items-center gap-3 mb-4 group" aria-label="Nipunantra Technologies Home">
                   <motion.div 
                     whileHover={{ rotate: 360, scale: 1.1 }}
                     transition={{ duration: 0.6 }}
@@ -315,7 +315,7 @@ const Footer = () => {
                   </motion.div>
                   <div>
                     <span className="text-xl font-bold gradient-text">
-                      Krynova
+                      Nipunantra
                     </span>
                     <span className="block text-[10px] font-medium text-gray-400 tracking-wider uppercase">
                       Technologies
@@ -610,7 +610,7 @@ const Footer = () => {
               <div className="text-center md:text-left">
                 <p className="text-gray-400 text-sm flex items-center gap-1">
                   <FaRegCopyright className="inline" />
-                  {currentYear} Krynova Technologies. All rights reserved.
+                  {currentYear} Nipunantra Technologies. All rights reserved.
                 </p>
                 <p className="text-gray-500 text-xs mt-1 flex items-center justify-center md:justify-start gap-2 flex-wrap">
                   <span>Enterprise Software Solutions</span>

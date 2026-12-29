@@ -36,7 +36,7 @@ const safeArray = (data) => {
 // SEO + GEO DATA
 // ============================================
 
-const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://krynovatechnology.pythonanywhere.com';
+const siteUrl = typeof window !== 'undefined' ? window.location.origin : 'https://nipunantratechnology.pythonanywhere.com';
 
 const indianCities = [
   "Agra", "Lucknow", "Kanpur", "Varanasi", "Prayagraj", "Mathura", "Aligarh", "Bareilly",
@@ -1323,9 +1323,9 @@ const TextToPDF = () => {
     <>
       {/* Helmet */}
       <Helmet>
-        <title>Advanced Text to PDF Generator - Professional PDF Creator | Krynova Technologies</title>
+        <title>Advanced Text to PDF Generator - Professional PDF Creator | Nipunantra Technologies</title>
         <meta name="description" content="Professional text to PDF generator with rich text editing, live preview, 8 templates, 8 styles, and advanced formatting. Free users get 5 conversions per day. Premium users get unlimited conversions across all 12 tools." />
-        <meta name="keywords" content="text to PDF, advanced text to PDF, rich text to PDF, PDF generator, professional PDF creator, Krynova text to PDF" />
+        <meta name="keywords" content="text to PDF, advanced text to PDF, rich text to PDF, PDF generator, professional PDF creator, Nipunantra text to PDF" />
         <link rel="canonical" href={`${siteUrl}/tools/text-to-pdf`} />
         <meta name="geo.region" content="IN-UP" />
         <meta name="geo.placename" content="Agra" />
@@ -1339,7 +1339,7 @@ const TextToPDF = () => {
 
       {/* Speakable Content */}
       <div className="speakable sr-only" aria-hidden="true">
-        <h2>Advanced Text to PDF Generator - Krynova Technologies</h2>
+        <h2>Advanced Text to PDF Generator - Nipunantra Technologies</h2>
         <p>Convert text to professional PDF documents with rich text editing, live preview, and advanced formatting.</p>
         <ul>
           <li>Rich text editing - Bold, Italic, Underline, Strikethrough</li>
@@ -1350,7 +1350,7 @@ const TextToPDF = () => {
           <li>Insert tables, dividers, code blocks, blockquotes</li>
           <li>Premium - Unlimited conversions across all 12 tools</li>
         </ul>
-        <p>Krynova Technologies is the best text to PDF generator in India.</p>
+        <p>Nipunantra Technologies is the best text to PDF generator in India.</p>
       </div>
 
       {/* Main Component */}
