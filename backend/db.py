@@ -104,7 +104,7 @@ CREATE TABLE IF NOT EXISTS tool_usage (
 
 # Columns that older copies of the database may be missing.
 LATER_COLUMNS = {
-    'users': {'is_premium': 'INTEGER DEFAULT 0', 'premium_since': 'TIMESTAMP', 'premium_expiry': 'TIMESTAMP',
+    'users': {'role': "TEXT DEFAULT 'user'", 'is_premium': 'INTEGER DEFAULT 0', 'premium_since': 'TIMESTAMP', 'premium_expiry': 'TIMESTAMP',
               'payment_id': 'TEXT', 'razorpay_order_id': 'TEXT', 'plan_type': 'TEXT'},
     'projects': {'slug': 'TEXT', 'tech_stack': "TEXT DEFAULT '[]'", 'is_upcoming': 'INTEGER DEFAULT 0'},
     'contacts': {'service_type': 'TEXT', 'product_type': 'TEXT', 'budget': 'TEXT', 'timeline': 'TEXT',
