@@ -59,7 +59,7 @@ function Results({ tool: s, id }) {
       <ul className="max-h-80 divide-y divide-line overflow-y-auto">
         {s.files.map((f, i) => <li key={i} className="flex items-center justify-between gap-3 py-2.5"><span className="min-w-0"><span className="block truncate font-semibold text-ink">{f.name}</span><span className="text-sm">{size(f.blob.size)}{f.note && ` · ${f.note}`}</span></span><button type="button" className={cx(s.files.length > 1 ? 'btn-line' : 'btn', 'btn-sm shrink-0')} onClick={() => download(f.blob, f.name)}><Download className="h-4 w-4" aria-hidden />Download</button></li>)}
       </ul>
-      {s.files.length > 1 && <button type="button" className="btn mt-4 w-full" disabled={zipping} onClick={async () => { setZipping(true); download(await zip(s.files), `krynova-${id}.zip`); setZipping(false); }}>{zipping && <Spinner />}Download all as ZIP</button>}
+      {s.files.length > 1 && <button type="button" className="btn mt-4 w-full" disabled={zipping} onClick={async () => { setZipping(true); download(await zip(s.files), `nipunantra-${id}.zip`); setZipping(false); }}>{zipping && <Spinner />}Download all as ZIP</button>}
       {s.left != null && <p className="mt-3 text-sm">{s.left ? `${s.left} more free ${s.left === 1 ? 'use' : 'uses'} of this tool today.` : 'That was your last free use of this tool today.'}</p>}
     </div>
   );

@@ -1,6 +1,6 @@
 // Business details used across the whole site. Change them here once.
 export const company = {
-  name: 'Krynova Technologies',
+  name: 'Nipunantra', // also change BRAND in backend/config.py
   city: 'Agra, Uttar Pradesh',
   phone: '+91 86305 19082',
   phoneLink: 'tel:+918630519082',

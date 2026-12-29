@@ -1,4 +1,4 @@
-const KEY = 'krynova_session';
+const KEY = 'nipunantra_session';
 
 export const session = {
   get() { try { return localStorage.getItem(KEY); } catch { return null; } },

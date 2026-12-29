@@ -1,41 +1,48 @@
-@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/hanken-grotesk';
+@import '@fontsource/eczar/latin-700.css';
+@import '@fontsource/mukta/devanagari-500.css';
+@import '@fontsource/mukta/devanagari-700.css';
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  --page: 255 255 255; --card: 255 255 255; --mist: 241 245 252; --ink: 11 27 69; --body: 68 82 115;
-  --line: 217 225 239; --brand: 11 79 224; --sky: 13 162 224; --ok: 11 122 80; --warn: 158 93 0; --bad: 190 38 32;
+  --page: 213 232 247; --card: 255 255 255; --mist: 234 243 250; --ink: 10 27 51; --body: 52 71 98;
+  --line: 190 210 226; --brand: 11 84 146; --sky: 13 130 190; --ok: 10 112 74; --warn: 145 84 0; --bad: 184 34 30;
   color-scheme: light;
 }
 .dark {
-  --page: 9 16 36; --card: 17 27 54; --mist: 14 23 47; --ink: 236 241 252; --body: 170 183 211;
-  --line: 42 56 92; --brand: 92 148 255; --sky: 56 189 248; --ok: 74 208 150; --warn: 240 176 76; --bad: 255 128 120;
+  --page: 7 17 34; --card: 18 34 60; --mist: 28 48 80; --ink: 240 246 253; --body: 178 197 220;
+  --line: 48 72 108; --brand: 140 196 245; --sky: 110 190 240; --ok: 90 214 158; --warn: 244 188 92; --bad: 255 138 130;
   color-scheme: dark;
 }
 
 @layer base {
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body { @apply bg-page font-sans text-body antialiased; }
-  h1, h2, h3 { @apply font-bold text-ink; text-wrap: balance; }
-  h1, h2 { font-stretch: 114%; letter-spacing: -0.015em; }
-  h1 { @apply text-4xl leading-[1.08] sm:text-5xl; }
-  h2 { @apply text-2xl leading-tight sm:text-3xl; }
-  :focus-visible { @apply outline outline-2 outline-offset-2 outline-brand; }
+  html, body { overflow-anchor: none; }
+  body { @apply bg-page font-sans text-[17px] text-body antialiased; }
+  h1, h2, h3 { @apply font-extrabold text-ink; text-wrap: balance; letter-spacing: -0.03em; }
+  h1 { font-size: clamp(40px, 5.6vw, 76px); line-height: 0.98; letter-spacing: -0.045em; }
+  h2 { font-size: clamp(30px, 3.8vw, 52px); line-height: 1.02; letter-spacing: -0.04em; }
+  :focus-visible { @apply outline outline-[3px] outline-offset-2 outline-brand; }
   table { font-variant-numeric: tabular-nums; }
   @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 }
 @layer components {
-  .wrap { @apply mx-auto w-full max-w-site px-5; }
-  .btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-brand px-5 py-2.5 text-[15px] font-semibold text-white transition-colors hover:bg-brand/90 disabled:cursor-not-allowed disabled:opacity-55 dark:text-navy; }
-  .btn-line { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-line bg-card px-5 py-2.5 text-[15px] font-semibold text-ink transition-colors hover:border-brand hover:text-brand disabled:opacity-55; }
-  .btn-sm { @apply min-h-9 px-3 py-1.5 text-sm; }
-  .icon-btn { @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-body transition-colors hover:bg-mist hover:text-ink disabled:opacity-40; }
-  .card { @apply rounded-xl border border-line bg-card; }
-  .link { @apply font-semibold text-brand underline-offset-4 hover:underline; }
-  .field { @apply w-full rounded-lg border border-line bg-card px-3.5 py-2.5 text-base text-ink placeholder:text-body/60 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/25; }
-  .chip { @apply inline-flex items-center rounded-md px-2 py-0.5 text-xs font-semibold; }
+  .wrap { @apply mx-auto w-full max-w-site px-5 sm:px-8; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-navy px-6 py-2.5 text-[17px] font-bold text-white transition-colors hover:bg-brand disabled:cursor-not-allowed disabled:opacity-55 dark:bg-lime dark:text-navy dark:hover:bg-white; }
+  .btn-line { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-line bg-card px-6 py-2 text-[17px] font-bold text-ink transition-colors hover:border-ink disabled:opacity-55; }
+  .btn-sm { @apply min-h-10 px-4 py-1.5 text-[15px]; }
+  .icon-btn { @apply inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-ink transition-colors hover:bg-card disabled:opacity-40; }
+  .card { @apply rounded-[24px] bg-card; }
+  .link { @apply font-bold text-brand underline decoration-2 underline-offset-4 hover:text-ink; }
+  .field { @apply w-full rounded-2xl border-2 border-line bg-card px-4 py-2.5 text-[17px] text-ink placeholder:text-body/70 focus:border-ink focus:outline-none; }
+  .chip { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-[13px] font-bold; }
   .prose-page { @apply max-w-2xl space-y-4 leading-relaxed; }
-  .prose-page h2 { @apply pt-6 text-xl; }
+  .prose-page h2 { @apply pt-6; font-size: 24px; letter-spacing: -0.02em; }
   .prose-page ul { @apply list-disc space-y-1.5 pl-5; }
 }
+.panel-in > * { animation: panel .45s cubic-bezier(.2, .8, .2, 1) both; }
+.panel-in > :nth-child(2) { animation-delay: .05s; } .panel-in > :nth-child(3) { animation-delay: .1s; } .panel-in > :nth-child(4) { animation-delay: .15s; }
+@keyframes panel { from { opacity: 0; transform: translateY(12px); } }
+@media print { .no-print, header, footer { display: none !important; } }

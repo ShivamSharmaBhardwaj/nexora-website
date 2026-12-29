@@ -17,7 +17,7 @@ const example = { name: 'Ananya Mishra', title: 'Accounts Executive', email: 'an
 
 export default function Resume() {
   const tool = useTool('resume-builder');
-  const [r, setR, clear] = useDraft('krynova_resume', blank);
+  const [r, setR, clear] = useDraft('nipunantra_resume', blank);
   const [err, setErr] = useState(null);
   const set = (k) => ({ value: r[k], onChange: (e) => setR({ ...r, [k]: e.target.value }) });
   const chosen = templates.find((t) => t.id === r.template) || templates[0];

@@ -7,7 +7,7 @@ export const hasDemo = (p) => p.demo_url === `/demos/${p.slug}` && !!demos[p.slu
 export default function ProductCard({ p }) {
   return (
     <article className="card flex flex-col overflow-hidden">
-      {p.image_url && <Link to={`/products/${p.slug}`} tabIndex={-1} aria-hidden className="border-b border-line bg-mist"><img src={p.image_url} alt="" loading="lazy" width="960" height="600" className="aspect-[8/5] w-full object-cover object-top" /></Link>}
+      {p.image_url && <Link to={`/products/${p.slug}`} tabIndex={-1} aria-hidden className="border-b border-line bg-mist"><img src={p.image_url} alt={`${p.title} software screenshot`} loading="lazy" width="960" height="600" className="aspect-[8/5] w-full object-cover object-top" /></Link>}
       <div className="flex flex-1 flex-col p-5">
         <h3 className="text-lg"><Link className="hover:text-brand" to={`/products/${p.slug}`}>{p.title}</Link></h3>
         <p className="mt-1.5 flex-1">{p.short_desc}</p>

@@ -12,7 +12,7 @@ export default function Service() {
   if (!s) return <NotFound />;
   return (
     <>
-      <section className="border-b border-line bg-mist">
+      <section>
         <div className="wrap py-14 sm:py-20">
           <h1 className="max-w-3xl">{s.title}</h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed">{s.intro}</p>

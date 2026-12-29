@@ -8,10 +8,10 @@ import { api } from '../lib/api';
 const interests = ['Website', 'Online store', 'HRMS', 'Property management', 'GST Billing', 'WhatsApp bot', 'Task management', 'Complaint management', 'Custom software', 'Something else'];
 
 export default function Contact() {
-  const [params] = useSearchParams();
-  const about = (params.get('about') || '').slice(0, 80);
+  const [params] = useSearchParams(); const [plan] = useState(() => { try { return params.get('plan') ? JSON.parse(sessionStorage.getItem('plan')) : null; } catch { return null; } });
+  const about = (params.get('about') || plan?.about || '').slice(0, 80);
   const known = interests.find((i) => i.toLowerCase() === about.toLowerCase());
-  const [f, setF] = useState({ name: '', email: '', phone: '', company: '', interest: known || about || 'Website', budget: 'Not sure yet', timeline: 'No fixed date', preferred: 'Phone', message: '', website: '' });
+  const [f, setF] = useState({ name: '', email: '', phone: '', company: '', interest: known || about || 'Website', budget: 'Not sure yet', timeline: 'No fixed date', preferred: 'Phone', message: plan ? `My plan from your website:\n\n${plan.text}\n\n` : '', website: '' });
   const [state, setState] = useState({ errors: {} });
   const bind = (k) => ({ value: f[k], error: state.errors?.[k], onChange: (e) => setF({ ...f, [k]: e.target.value }) });
 
@@ -44,7 +44,7 @@ export default function Contact() {
             <Field label="Phone" optional={f.preferred === 'Email'} type="tel" autoComplete="tel" maxLength={20} {...bind('phone')} />
           </div>
           <Field label="What is it about?" options={about && !known ? [about, ...interests] : interests} {...bind('interest')} />
-          <Field label="Message" as="textarea" rows={6} maxLength={5000} placeholder="What do you want to build or fix? How is it done today?" {...bind('message')} />
+          <Field label="Message" as="textarea" rows={plan ? 14 : 6} maxLength={5000} placeholder="What do you want to build or fix? How is it done today?" {...bind('message')} />
           <div className="grid gap-5 sm:grid-cols-2">
             <Field label="Budget" options={['Not sure yet', '₹15,000 to ₹50,000', '₹50,000 to ₹1 lakh', '₹1 lakh to ₹5 lakh', 'Above ₹5 lakh']} {...bind('budget')} />
             <Field label="When do you need it?" options={['No fixed date', 'As soon as possible', 'Within a month', '1 to 3 months', 'Later than 3 months']} {...bind('timeline')} />

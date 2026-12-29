@@ -22,7 +22,7 @@ function compose(f) {
 export default function CoverLetter() {
   const tool = useTool('cover-letter');
   const toast = useToast();
-  const [f, setF, clear] = useDraft('krynova_letter', blank);
+  const [f, setF, clear] = useDraft('nipunantra_letter', blank);
   const [letter, setLetter] = useState('');
   const [errors, setErrors] = useState({});
   const bind = (k) => ({ value: f[k], error: errors[k], onChange: (e) => setF({ ...f, [k]: e.target.value }) });
@@ -39,7 +39,7 @@ export default function CoverLetter() {
       const D = await import('docx');
       const P = (text, o = {}) => new D.Paragraph({ spacing: { after: o.after ?? 200 }, children: String(text).split('\n').map((l, i) => new D.TextRun({ text: l, break: i ? 1 : 0, bold: o.bold, size: o.size || 22, color: o.color, font: 'Calibri' })) });
       const kids = [P(f.name, { bold: true, size: 32, after: 40 }), P(contact, { color: '555555', size: 20, after: 360 }), P(today), ...letter.split(/\n{2,}/).map((x) => P(x))];
-      return [{ name: `${name}.docx`, blob: await D.Packer.toBlob(new D.Document({ sections: [{ children: kids, footers: tool.premium ? undefined : { default: new D.Footer({ children: [P('Made with Krynova', { size: 15, color: '7a859c' })] }) } }] })) }];
+      return [{ name: `${name}.docx`, blob: await D.Packer.toBlob(new D.Document({ sections: [{ children: kids, footers: tool.premium ? undefined : { default: new D.Footer({ children: [P('Made with Nipunantra', { size: 15, color: '7a859c' })] }) } }] })) }];
     }
     const { createWriter, credit } = await import('../lib/writer');
     const d = await createWriter({ sample: letter + JSON.stringify(f) });

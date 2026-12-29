@@ -13,7 +13,7 @@ export default function ProductDetail() {
   const { slug } = useParams();
   const { products, error } = useProducts();
   const p = products?.find((x) => x.slug === slug);
-  useEffect(() => { if (p) document.title = `${p.title} software | Krynova Technologies`; }, [p]);
+  useEffect(() => { if (p) document.title = `${p.title} software | Nipunantra`; }, [p]);
   if (error && !products) return <div className="wrap py-16"><Alert>{error}</Alert></div>;
   if (!products) return <Loading />;
   if (!p) return <NotFound />;

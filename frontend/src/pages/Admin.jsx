@@ -9,16 +9,16 @@ import { api } from '../lib/api';
 import { useAuth } from '../lib/auth';
 import { csv, download } from '../lib/files';
 
-const TABS = ['Overview', 'Enquiries', 'Reviews', 'Products', 'Customers', 'Payments', 'Settings'];
+const TABS = ['Overview', 'Enquiries', 'Questions', 'Reviews', 'Products', 'Customers', 'Payments', 'Settings'];
 
 export default function Admin() {
   const { user, ready, signOut } = useAuth();
   const [tab, setTab] = useState('Overview');
-  useEffect(() => { document.title = 'Admin | Krynova Technologies'; }, []);
+  useEffect(() => { document.title = 'Admin | Nipunantra'; }, []);
   if (!ready) return <Loading />;
   if (!user) return <Navigate to="/login?next=/admin" replace />;
   if (user.role !== 'admin') return <Navigate to="/account" replace />;
-  const Panel = { Overview, Enquiries, Reviews, Products, Customers, Payments, Settings: ChangePassword }[tab];
+  const Panel = { Overview, Enquiries, Questions, Reviews, Products, Customers, Payments, Settings: ChangePassword }[tab];
   return (
     <div className="wrap pt-10">
       <div className="mb-5 flex flex-wrap items-center justify-between gap-3"><h1 className="!text-3xl">Admin</h1><button type="button" className="btn-line btn-sm" onClick={signOut}>Sign out</button></div>
@@ -71,12 +71,12 @@ function Overview({ go }) {
 
 function Enquiries() {
   const { data, act, wait } = useList('/contact');
-  const [q, setQ] = useState('');
+  const [q, setQ] = useState(''); const [first, setFirst] = useState(false);
   if (wait) return wait;
-  const rows = data.filter((c) => `${c.name} ${c.email} ${c.phone} ${c.company_name} ${c.message}`.toLowerCase().includes(q.toLowerCase()));
+  const rows = [...data].sort((a, b) => (first ? b.rating.score - a.rating.score : 0)).filter((c) => `${c.name} ${c.email} ${c.phone} ${c.company_name} ${c.message}`.toLowerCase().includes(q.toLowerCase()));
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap gap-3"><input type="search" aria-label="Search enquiries" placeholder="Search" className="field !w-64 !py-2" value={q} onChange={(e) => setQ(e.target.value)} />
+      <div className="flex flex-wrap gap-3"><input type="search" aria-label="Search enquiries" placeholder="Search" className="field !w-64 !py-2" value={q} onChange={(e) => setQ(e.target.value)} /><button type="button" aria-pressed={first} className={first ? 'btn btn-sm' : 'btn-line btn-sm'} onClick={() => setFirst(!first)}>Most urgent first</button>
         <Export name="enquiries" rows={rows} cols={[['Date', 'created_at'], ['Name', 'name'], ['Email', 'email'], ['Phone', 'phone'], ['Company', 'company_name'], ['About', 'subject'], ['Budget', 'budget'], ['Timeline', 'timeline'], ['Message', 'message']]} /></div>
       {!rows.length && <p>No enquiries {q ? 'match' : 'yet'}.</p>}
       {rows.map((c) => {
@@ -89,11 +89,22 @@ function Enquiries() {
             </div>
             <p className="my-3 whitespace-pre-line break-words text-ink">{c.message}</p>
             <p className="flex flex-wrap gap-x-5 gap-y-1"><a className="link break-all" href={`mailto:${c.email}`}>{c.email}</a>{digits && <><a className="link" href={`tel:${c.phone}`}>{c.phone}</a><a className="link" target="_blank" rel="noreferrer" href={`https://wa.me/${digits.length === 10 ? `91${digits}` : digits}`}>WhatsApp</a></>}</p>
+            <p className="mt-2 text-[15px]"><Tag tone={c.rating.score >= 60 ? 'ok' : c.rating.score >= 40 ? 'info' : 'none'}>{c.rating.score >= 60 ? 'Call first' : c.rating.score >= 40 ? 'Good' : 'Normal'}</Tag> {c.rating.why.join(', ')}</p><Draft c={c} />
           </article>
         );
       })}
     </div>
   );
+}
+
+function Questions() {
+  const { data, wait } = useList('/admin/questions'); const [only, setOnly] = useState(false); if (wait) return wait; const rows = data.items.filter((q) => !only || !q.answered); const missed = data.items.filter((q) => !q.answered).length;
+  return <div className="space-y-4"><p>What visitors asked the assistant. {data.ai ? 'Gemini is connected.' : 'The built-in assistant is answering. Add GEMINI_API_KEY in backend/.env for freer answers.'} Questions are deleted after 180 days.</p><label className="flex items-center gap-2 font-semibold text-ink"><input type="checkbox" className="h-5 w-5" checked={only} onChange={(e) => setOnly(e.target.checked)} />Only those without an answer ({missed})</label>{!rows.length ? <p>Nothing here yet.</p> : <Table head={['Question', 'Page', 'Answered', 'Date']}>{rows.map((q) => <tr key={q.id}><td className="break-words font-semibold">{q.question}</td><td>{q.page}</td><td><Tag tone={q.answered ? 'ok' : 'warn'}>{!q.answered ? 'No' : q.by_ai ? 'By AI' : 'Yes'}</Tag></td><td className="whitespace-nowrap">{date(q.created_at)}</td></tr>)}</Table>}</div>;
+}
+function Draft({ c }) {
+  const [t, setT] = useState(null); const [busy, setBusy] = useState(false); const toast = useToast(); const digits = (c.phone || '').replace(/\D/g, '');
+  const make = async () => { setBusy(true); try { setT((await api(`/admin/enquiries/${c.id}/reply`, { data: {} })).text); } catch (e) { toast(e.message, true); } setBusy(false); };
+  return t == null ? <button type="button" className="btn btn-sm mt-4" disabled={busy} onClick={make}>{busy && <Spinner />}Write a reply</button> : <div className="mt-4 space-y-3"><Field label="Reply. Check it before you send." as="textarea" rows={9} value={t} onChange={(e) => setT(e.target.value)} /><div className="flex flex-wrap gap-2"><a className="btn btn-sm" href={`mailto:${c.email}?subject=${encodeURIComponent(`About ${c.subject || 'your enquiry'}`)}&body=${encodeURIComponent(t)}`}>Open in email</a>{digits && <a className="btn-line btn-sm" target="_blank" rel="noreferrer" href={`https://wa.me/${digits.length === 10 ? `91${digits}` : digits}?text=${encodeURIComponent(t)}`}>Open in WhatsApp</a>}<button type="button" className="btn-line btn-sm" onClick={() => setT(null)}>Close</button></div></div>;
 }
 
 function Reviews() {

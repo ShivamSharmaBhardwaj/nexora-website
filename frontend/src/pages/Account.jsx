@@ -11,7 +11,7 @@ export default function Account() {
   const [paid, setPaid] = useState([]);
   const [msg, setMsg] = useState(null);
   const [busy, setBusy] = useState(false);
-  useEffect(() => { document.title = 'Your account | Krynova Technologies'; }, []);
+  useEffect(() => { document.title = 'Your account | Nipunantra'; }, []);
   useEffect(() => { if (user) api('/payments/mine').then(setPaid).catch(() => {}); }, [user]);
   if (!ready) return <Loading />;
   if (!user) return <Navigate to="/login?next=/account" replace />;

@@ -35,8 +35,8 @@ export function Choice({ label, value, onChange, options, className }) {
           const [v, text] = Array.isArray(o) ? o : [o, o];
           return (
             <button key={v} type="button" aria-pressed={value === v} onClick={() => onChange(v)}
-              className={cx('min-h-10 rounded-lg border px-3.5 py-1.5 text-sm font-semibold transition-colors',
-                value === v ? 'border-brand bg-brand/10 text-brand' : 'border-line bg-card text-body hover:border-brand/60')}>{text}</button>
+              className={cx('min-h-11 rounded-full border-2 px-4 py-1.5 text-base font-bold transition-colors',
+                value === v ? 'border-ink bg-navy text-white dark:bg-lime dark:text-navy' : 'border-line bg-card text-ink hover:border-ink')}>{text}</button>
           );
         })}
       </div>
@@ -48,8 +48,8 @@ export const Spinner = ({ className }) => <LoaderCircle className={cx('h-5 w-5 a
 export const Loading = () => <div className="flex min-h-[50vh] items-center justify-center gap-3" role="status"><Spinner /> Loading</div>;
 
 export const Alert = ({ kind = 'bad', children, className }) => (
-  <div role={kind === 'bad' ? 'alert' : 'status'} className={cx('flex items-start gap-2.5 rounded-lg border px-4 py-3 text-[15px]',
-    kind === 'bad' ? 'border-bad/40 bg-bad/5 text-bad' : kind === 'warn' ? 'border-warn/40 bg-warn/5 text-warn' : 'border-ok/40 bg-ok/5 text-ok', className)}>
+  <div role={kind === 'bad' ? 'alert' : 'status'} className={cx('flex items-start gap-2.5 rounded-2xl border-2 bg-card px-4 py-3 text-[15px]',
+    kind === 'bad' ? 'border-bad/40 text-bad' : kind === 'warn' ? 'border-warn/40 text-warn' : 'border-ok/40 text-ok', className)}>
     {kind === 'ok' ? <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0" aria-hidden /> : <AlertCircle className="mt-0.5 h-5 w-5 shrink-0" aria-hidden />}
     <div className="min-w-0">{children}</div>
   </div>
@@ -72,9 +72,9 @@ export function ToastProvider({ children }) {
 }
 
 export const PageHead = ({ title, children }) => (
-  <div className="wrap pb-8 pt-12 sm:pt-16">
+  <div className="wrap pb-9 pt-8 sm:pt-12">
     <h1 className="max-w-3xl">{title}</h1>
-    {children && <p className="mt-4 max-w-2xl text-lg leading-relaxed">{children}</p>}
+    {children && <p className="mt-4 max-w-2xl text-xl leading-relaxed">{children}</p>}
   </div>
 );
 

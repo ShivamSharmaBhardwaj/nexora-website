@@ -17,8 +17,8 @@ export default function Login({ reset }) {
   const [f, setF] = useState({ name: '', email: '', password: '' });
   const [s, setS] = useState({ errors: {} });
   const next = params.get('next');
-  const home = (u) => (next && /^\/(?![/\\])/.test(next) ? next : u.role === 'admin' ? '/admin' : '/account');
-  useEffect(() => { document.title = `${copy[mode][0]} | Krynova Technologies`; }, [mode]);
+  const home = (u) => (next && /^\/(?![/\\])[^\\\s]*$/.test(next) ? next : u.role === 'admin' ? '/admin' : '/account');
+  useEffect(() => { document.title = `${copy[mode][0]} | Nipunantra`; }, [mode]);
   useEffect(() => { if (user && mode !== 'reset') go(home(user), { replace: true }); }, [user]); // eslint-disable-line
   const bind = (k) => ({ value: f[k], error: s.errors[k], onChange: (e) => setF({ ...f, [k]: e.target.value }) });
   const swap = (m) => { setMode(m); setS({ errors: {} }); };

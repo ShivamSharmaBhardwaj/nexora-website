@@ -9,7 +9,7 @@ export default function Demo() {
   const { slug } = useParams();
   const { products, error } = useProducts();
   const p = products?.find((x) => x.slug === slug);
-  useEffect(() => { if (p) document.title = `${p.title} live demo | Krynova Technologies`; }, [p]);
+  useEffect(() => { if (p) document.title = `${p.title} live demo | Nipunantra`; }, [p]);
   if (!demos[slug] || (products && !p)) return <NotFound />;
   if (!p && !error) return <Loading />;
   const title = p?.title || 'Product';

@@ -14,6 +14,7 @@ const Service = page(() => import('./pages/Service'));
 const Tools = page(() => import('./pages/Tools'));
 const Pricing = page(() => import('./pages/Pricing'));
 const Reviews = page(() => import('./pages/Reviews'));
+const Plan = page(() => import('./pages/Plan'));
 const Contact = page(() => import('./pages/Contact'));
 const Login = page(() => import('./pages/Login'));
 const Account = page(() => import('./pages/Account'));
@@ -84,6 +85,7 @@ export default function App() {
             <Route path="/tools/:id" element={<ToolPage />} />
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/testimonials" element={<Reviews />} />
+            <Route path="/plan" element={<Plan />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
             <Route path="/forgot-password" element={<Navigate to="/login?forgot=1" replace />} />

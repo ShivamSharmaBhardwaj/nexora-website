@@ -61,7 +61,7 @@ export async function createWriter({ size: [w, h] = [595.28, 841.89], serif = fa
     rect(p, x, y, rw, rh, color) { out.ensure(p); pages[p].push({ k: 'r', x, y, w: rw, h: rh, color }); },
     async finish(title) {
       if (title) pdf.setTitle(title);
-      pdf.setProducer('Krynova'); pdf.setCreator('Krynova Technologies');
+      pdf.setProducer('Nipunantra'); pdf.setCreator('Nipunantra');
       for (const ops of pages) {
         const page = pdf.addPage([w, h]);
         if (asPicture) {
@@ -85,4 +85,4 @@ export async function createWriter({ size: [w, h] = [595.28, 841.89], serif = fa
   return out;
 }
 
-export const credit = (d) => d.pages.forEach((_, i) => d.text(i, 'Made with Krynova · krynovatechnology.pythonanywhere.com', d.w / 2, d.h - 18, 7.5, { color: '#7a859c', align: 'center' }));
+export const credit = (d) => d.pages.forEach((_, i) => d.text(i, `Made with Nipunantra · ${window.location.host}`, d.w / 2, d.h - 18, 7.5, { color: '#7a859c', align: 'center' }));

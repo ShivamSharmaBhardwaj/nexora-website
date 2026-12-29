@@ -4,6 +4,8 @@ import { ChevronDown, Menu, MessageCircle, Moon, Sun, UserRound, X } from 'lucid
 import { company } from '../data/company';
 import { services } from '../data/offers';
 import { useAuth } from '../lib/auth';
+import Helper from './Helper';
+import { Logo } from './Logo';
 import { cx } from './ui';
 
 const serviceLinks = Object.entries(services).map(([id, s]) => [`/services/${id}`, s.nav]);
@@ -20,13 +22,6 @@ function useTheme() {
   return [dark, () => setDark((d) => !d)];
 }
 
-export const Logo = ({ light }) => (
-  <span className="flex items-center gap-2.5">
-    <span className={cx('flex h-10 w-11 items-center justify-center rounded-lg', light && 'bg-white', 'dark:bg-white')}><img src="/mark.webp" alt="" width="40" height="31" /></span>
-    <span className={cx('text-lg font-extrabold tracking-wide [font-stretch:125%]', light ? 'text-white' : 'text-ink')}>Krynova</span>
-  </span>
-);
-
 function ServicesMenu() {
   const [open, setOpen] = useState(false);
   const box = useRef(null);
@@ -41,19 +36,19 @@ function ServicesMenu() {
   return (
     <div ref={box} className="relative">
       <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}
-        className={cx('flex items-center gap-1 rounded-lg px-3 py-2 text-[15px] font-semibold hover:text-brand', pathname.startsWith('/services') ? 'text-brand' : 'text-ink')}>
-        Services <ChevronDown className={cx('h-4 w-4 transition-transform', open && 'rotate-180')} aria-hidden />
+        className={cx('flex items-center gap-1 rounded-full px-3 py-2 text-[17px] font-semibold hover:text-brand', pathname.startsWith('/services') ? 'text-brand' : 'text-ink')}>
+        Software <ChevronDown className={cx('h-4 w-4 transition-transform', open && 'rotate-180')} aria-hidden />
       </button>
       {open && (
-        <div className="card absolute left-0 top-full mt-2 w-60 p-2 shadow-xl shadow-navy/10">
-          {serviceLinks.map(([to, label]) => <Link key={to} to={to} className="block rounded-lg px-3 py-2.5 text-[15px] font-medium text-ink hover:bg-mist hover:text-brand">{label}</Link>)}
+        <div className="card absolute left-0 top-full mt-2 w-64 p-2 shadow-2xl shadow-navy/25">
+          {serviceLinks.map(([to, label]) => <Link key={to} to={to} className="block rounded-2xl px-4 py-2.5 font-semibold text-ink hover:bg-mist hover:text-brand">{label}</Link>)}
         </div>
       )}
     </div>
   );
 }
 
-const main = [['/products', 'Products'], ['/tools', 'Free tools'], ['/pricing', 'Pricing'], ['/testimonials', 'Reviews']];
+const main = [['/products', 'Demos'], ['/plan', 'Make a plan'], ['/tools', 'Free tools'], ['/pricing', 'Prices'], ['/testimonials', 'Reviews']];
 
 export default function Layout({ children }) {
   const { user } = useAuth();
@@ -66,25 +61,25 @@ export default function Layout({ children }) {
   return (
     <div className="flex min-h-screen flex-col">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-2 focus:rounded focus:bg-card focus:px-4 focus:py-2">Skip to content</a>
-      <header className="sticky top-0 z-40 border-b border-line bg-page/95 backdrop-blur">
-        <div className="wrap flex h-16 items-center justify-between gap-4">
-          <Link to="/" aria-label="Krynova Technologies home"><Logo /></Link>
+      <header className="sticky top-0 z-40 bg-page/95 backdrop-blur">
+        <div className="wrap flex h-20 items-center justify-between gap-4">
+          <Link to="/" aria-label="Nipunantra home"><Logo /></Link>
           <nav aria-label="Main" className="hidden items-center lg:flex">
             <ServicesMenu />
-            {main.map(([to, label]) => <NavLink key={to} to={to} className={({ isActive }) => cx('rounded-lg px-3 py-2 text-[15px] font-semibold hover:text-brand', isActive ? 'text-brand' : 'text-ink')}>{label}</NavLink>)}
+            {main.map(([to, label]) => <NavLink key={to} to={to} className={({ isActive }) => cx('rounded-full px-3 py-2 text-[17px] font-semibold hover:text-brand', isActive ? 'text-brand' : 'text-ink')}>{label}</NavLink>)}
           </nav>
           <div className="flex items-center gap-1">
             <button type="button" className="icon-btn" onClick={toggle} aria-label={dark ? 'Use light colours' : 'Use dark colours'}>{dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}</button>
-            <Link to={account[0]} className="hidden items-center gap-1.5 rounded-lg px-3 py-2 text-[15px] font-semibold text-ink hover:text-brand lg:flex"><UserRound className="h-4 w-4" aria-hidden />{account[1]}</Link>
-            <Link to="/contact" className="btn ml-1 hidden sm:inline-flex">Get a quote</Link>
+            <Link to={account[0]} className="hidden items-center gap-1.5 rounded-full px-3 py-2 text-[17px] font-semibold text-ink hover:text-brand lg:flex"><UserRound className="h-4 w-4" aria-hidden />{account[1]}</Link>
+            <Link to="/contact" className="btn ml-1 hidden sm:inline-flex">Talk to a person</Link>
             <button type="button" className="icon-btn lg:hidden" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Menu">{open ? <X /> : <Menu />}</button>
           </div>
         </div>
         {open && (
-          <nav aria-label="Mobile" className="max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-line bg-page lg:hidden">
+          <nav aria-label="Mobile" className="max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-line bg-page lg:hidden">
             <div className="wrap grid gap-0.5 py-4">
               {[...main, account, ['/contact', 'Contact']].map(([to, label]) => <NavLink key={to} to={to} className="rounded-lg px-3 py-3 text-lg font-semibold text-ink">{label}</NavLink>)}
-              <p className="mt-3 border-t border-line px-3 pb-1 pt-4 text-sm font-semibold">Services</p>
+              <p className="mt-3 border-t border-line px-3 pb-1 pt-4 text-sm font-semibold">Software</p>
               {serviceLinks.map(([to, label]) => <NavLink key={to} to={to} className="rounded-lg px-3 py-2.5 font-medium text-ink">{label}</NavLink>)}
             </div>
           </nav>
@@ -93,13 +88,13 @@ export default function Layout({ children }) {
 
       <main id="main" className="flex-1">{children}</main>
 
-      <footer className="mt-20 bg-navy text-[15px] text-[#B9C6E6]">
+      <footer className="mt-24 bg-navy text-[#C9D7E8]">
         <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.3fr]">
           <div>
             <Logo light />
-            <p className="mt-4 max-w-xs leading-relaxed">Websites and business software, built in Agra since March 2024.</p>
+            <p className="mt-4 max-w-xs leading-relaxed">Nipun, skilled. Yantra, machine. Business software and websites from Agra, since March 2024.</p>
           </div>
-          <FootList title="Services" links={serviceLinks} />
+          <FootList title="Software" links={serviceLinks} />
           <FootList title="Website" links={[...main, ['/contact', 'Contact'], account]} />
           <div>
             <h3 className="mb-3 font-semibold !text-white">Contact</h3>
@@ -121,6 +116,7 @@ export default function Layout({ children }) {
           </div>
         </div>
       </footer>
+      {pathname !== '/' && !pathname.startsWith('/admin') && <Helper />}
     </div>
   );
 }

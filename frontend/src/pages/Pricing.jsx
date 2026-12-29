@@ -31,7 +31,7 @@ export default function Pricing() {
       await loadCheckout();
       const o = await api('/payments/order', { data: { plan: plan.id } });
       const box = new window.Razorpay({
-        key: o.key_id, order_id: o.order_id, amount: o.amount, currency: o.currency, name: 'Krynova Technologies', description: `Premium tools, ${o.plan_name}`,
+        key: o.key_id, order_id: o.order_id, amount: o.amount, currency: o.currency, name: 'Nipunantra', description: `Premium tools, ${o.plan_name}`,
         prefill: { name: user.name, email: user.email }, theme: { color: '#0B4FE0' }, modal: { ondismiss: () => setBusy(null) },
         handler: async (r) => {
           try {
@@ -57,9 +57,9 @@ export default function Pricing() {
           {msg && <Alert kind={msg[0]} className="mt-6">{msg[1]}</Alert>}
           {info && (
             <div className="mt-8 grid gap-4 md:grid-cols-3">
-              <Plan name="Free" price="₹0" note="No account needed" items={[`Every tool, ${info.free_daily_limit} times a day each`, 'Three resume templates', 'Small Krynova line on documents you create here']}><Link className="btn-line" to="/tools">Open the tools</Link></Plan>
+              <Plan name="Free" price="₹0" note="No account needed" items={[`Every tool, ${info.free_daily_limit} times a day each`, 'Three resume templates', 'Small Nipunantra line on documents you create here']}><Link className="btn-line" to="/tools">Open the tools</Link></Plan>
               {info.plans.map((p) => (
-                <Plan key={p.id} name={`Premium, ${p.days} days`} price={rupees(p.amount / 100)} items={['No daily limit', 'All six resume templates', 'No Krynova line on your documents', 'Batches of up to 100 files']}
+                <Plan key={p.id} name={`Premium, ${p.days} days`} price={rupees(p.amount / 100)} items={['No daily limit', 'All six resume templates', 'No Nipunantra line on your documents', 'Batches of up to 100 files']}
                   note={p.id === 'yearly' && month ? `${rupees(p.amount / 1200)} a month, ${rupees((month.amount * 12 - p.amount) / 100)} less than paying monthly` : `About ${rupees(p.amount / 100 / p.days, 2)} a day`}>
                   <button type="button" className="btn" disabled={!!busy || !info.enabled} onClick={() => buy(p)}>{busy === p.id && <Spinner />}{user?.is_premium ? `Add ${p.days} days` : 'Buy'}</button>
                 </Plan>

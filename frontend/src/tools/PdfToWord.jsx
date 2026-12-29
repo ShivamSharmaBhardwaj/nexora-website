@@ -41,7 +41,7 @@ export default function PdfToWord() {
       flush();
     });
     const { width, height } = pages[0];
-    const doc = new D.Document({ creator: 'Krynova', sections: [{ properties: { page: { size: { width: Math.round(Math.min(width, height) * 20), height: Math.round(Math.max(width, height) * 20) }, margin: { top: 1000, bottom: 1000, left: 1000, right: 1000 } } }, children }] });
+    const doc = new D.Document({ creator: 'Nipunantra', sections: [{ properties: { page: { size: { width: Math.round(Math.min(width, height) * 20), height: Math.round(Math.max(width, height) * 20) }, margin: { top: 1000, bottom: 1000, left: 1000, right: 1000 } } }, children }] });
     return { files: [{ name: `${base(files[0].name)}.docx`, blob: await D.Packer.toBlob(doc) }], warn: empty ? `${empty} page${empty > 1 ? 's' : ''} had no text and may be scanned pictures.` : null };
   });
   return (
