@@ -46,7 +46,8 @@ def submit():
 def list_all():
     with get_db() as db:
         rows = db.execute('SELECT * FROM contacts ORDER BY id DESC').fetchall()
-    return jsonify([dict(r) for r in rows])
+    from routes.assistant import rate
+    return jsonify([{**dict(r), 'rating': rate(dict(r))} for r in rows])
 
 
 @bp.put('/<int:cid>/read')

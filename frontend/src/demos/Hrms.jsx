@@ -18,7 +18,7 @@ export default function Hrms() {
   const pay = staff.map((s) => {
     const absent = s.absent + (marks[s.id] === 'Absent' ? 1 : 0);
     const earned = Math.round((s.salary / DAYS) * (DAYS - absent));
-    const pf = Math.round(Math.min(earned * 0.5, 15000) * 0.12);
+    const pf = Math.round(Math.min(earned * 0.5, 25000) * 0.12);
     return { ...s, absent, earned, pf, net: earned - pf };
   });
   const count = (k) => Object.values(marks).filter((m) => m === k).length;
@@ -39,7 +39,7 @@ export default function Hrms() {
           <Table head={['Employee', 'Monthly', 'Absent', 'Earned', 'PF', 'To pay']}>
             {pay.map((p) => <tr key={p.id}><td className="font-semibold">{p.name}</td><td>{rupees(p.salary)}</td><td>{p.absent}</td><td>{rupees(p.earned)}</td><td>{rupees(p.pf)}</td><td className="font-bold">{rupees(p.net)}</td></tr>)}
           </Table>
-          <p className="text-[13px]">Mark someone absent in Attendance and their salary changes here. {DAYS} working days; PF at 12% of basic (half of salary earned, up to ₹15,000) in this sample.</p>
+          <p className="text-[13px]">Mark someone absent in Attendance and their salary changes here. {DAYS} working days; PF at 12% of basic (half of salary earned, up to ₹25,000) in this sample.</p>
         </>
       )}
       {tab === 'Leave requests' && (

@@ -1,9 +1,9 @@
 import { Component, lazy, Suspense, useEffect } from 'react';
 import { Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
-import meta from '../../backend/site_meta.json';
 import Layout from './components/Layout';
 import { Loading } from './components/ui';
 import { company } from './data/company';
+import { head } from './lib/seo';
 import Home from './pages/Home';
 
 const page = (load) => lazy(load);
@@ -19,6 +19,10 @@ const Contact = page(() => import('./pages/Contact'));
 const Login = page(() => import('./pages/Login'));
 const Account = page(() => import('./pages/Account'));
 const Admin = page(() => import('./pages/Admin'));
+const Guides = page(() => import('./pages/Guides'));
+const Guide = page(() => import('./pages/Guides').then((m) => ({ default: m.Guide })));
+const Questions = page(() => import('./pages/Questions'));
+const About = page(() => import('./pages/About'));
 const Legal = page(() => import('./pages/Legal'));
 const NotFound = page(() => import('./pages/NotFound'));
 
@@ -39,7 +43,7 @@ function ToolPage() {
 function usePage() {
   const { pathname, hash } = useLocation();
   useEffect(() => {
-    if (meta[pathname]) document.title = meta[pathname].title;
+    const h = head(pathname.replace(/(.)\/$/, '$1')); if (h) { document.title = h.title; document.querySelector('meta[name=description]')?.setAttribute('content', h.description); document.querySelector('link[rel=canonical]')?.setAttribute('href', window.location.origin + (pathname === '/' ? '/' : pathname.replace(/\/$/, ''))); }
     if (!hash) window.scrollTo({ top: 0, behavior: 'instant' });
     window.gtag?.('event', 'page_view', { page_path: pathname });
   }, [pathname, hash]);
@@ -86,6 +90,10 @@ export default function App() {
             <Route path="/pricing" element={<Pricing />} />
             <Route path="/testimonials" element={<Reviews />} />
             <Route path="/plan" element={<Plan />} />
+            <Route path="/guides" element={<Guides />} />
+            <Route path="/guides/:slug" element={<Guide />} />
+            <Route path="/faq" element={<Questions />} />
+            <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
             <Route path="/forgot-password" element={<Navigate to="/login?forgot=1" replace />} />

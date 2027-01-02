@@ -18,6 +18,8 @@ export const modules = {
   whatsapp: { name: 'WhatsApp bot', from: 20000, weeks: [2, 4], ask: 'We miss messages from customers', what: 'Answers common questions, saves leads and hands over to your staff.', to: '/services/whatsapp-automation' },
   tasks: { name: 'Task management', from: null, weeks: [1, 3], ask: 'Work is forgotten or late', what: 'Tasks from voice, reminders, proof photos, approvals and escalation.', to: '/products/task-management' },
   complaints: { name: 'Complaint management', from: null, weeks: [1, 3], ask: 'Complaints get lost', what: 'Ticket numbers, an owner for each, and a status until it is closed.', to: '/products/complaint-management' },
-  billing: { name: 'GST billing', from: null, weeks: [2, 4], ask: 'Billing is slow or in a register', what: 'GST invoices, tax split, and paid and pending lists.', to: '/products/billing' },
+  billing: { name: 'Rent and GST billing', from: null, weeks: [2, 4], ask: 'Monthly bills take days', what: 'GST bills for rent, CAM, electricity and diesel, shares of several owners, dues and GST report.', to: '/products/billing' },
+  registry: { name: 'Property registry', from: null, weeks: [1, 3], ask: 'Property papers are scattered', what: 'Deeds, owners and shares, papers, court cases, loans and reminders.', to: '/products/estate-registry' },
+  plants: { name: 'STP and solar', from: null, weeks: [1, 2], ask: 'STP or solar log is on paper', what: 'Daily readings, water tests, service, breakdowns and savings.', to: '/products/stp-solar' },
   custom: { name: 'Custom software', from: null, weeks: [12, 24], ask: 'Something else', what: 'Built around how you work, delivered in stages.', to: '/services/enterprise-software' },
 };

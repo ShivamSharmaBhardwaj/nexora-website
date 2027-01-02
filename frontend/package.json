@@ -1,20 +1,17 @@
 {
-  "name": "krynova-frontend",
+  "name": "nipunantra-website",
   "private": true,
-  "version": "2.0.0",
+  "version": "3.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node prerender.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "^6.0.1",
     "@fontsource-variable/hanken-grotesk": "^6.0.1",
     "@fontsource/eczar": "^6.0.0",
     "@fontsource/mukta": "^6.0.0",
-    "@fontsource/noto-sans": "^6.0.1",
-    "@fontsource/noto-serif": "^6.0.1",
     "@pdf-lib/fontkit": "^1.1.1",
     "docx": "^9.21.0",
     "fflate": "^0.8.4",
@@ -24,7 +21,7 @@
     "qrcode": "^1.5.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.30.6",
+    "react-router-dom": "^7.18.8",
     "write-excel-file": "^2.3.10"
   },
   "devDependencies": {

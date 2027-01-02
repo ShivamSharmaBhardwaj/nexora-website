@@ -7,7 +7,7 @@ import bcrypt
 
 from config import BASE_DIR, DB_PATH
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 3
 
 TABLES = '''
 CREATE TABLE IF NOT EXISTS users (
@@ -94,6 +94,10 @@ CREATE TABLE IF NOT EXISTS contacts (
     ip_address TEXT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+CREATE TABLE IF NOT EXISTS questions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT, question TEXT NOT NULL, answered INTEGER DEFAULT 1, by_ai INTEGER DEFAULT 0,
+    page TEXT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
 CREATE TABLE IF NOT EXISTS rate_events (key TEXT NOT NULL, ts INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS idx_rate_events ON rate_events (key, ts);
 CREATE TABLE IF NOT EXISTS tool_usage (
@@ -104,7 +108,7 @@ CREATE TABLE IF NOT EXISTS tool_usage (
 
 # Columns that older copies of the database may be missing.
 LATER_COLUMNS = {
-    'users': {'role': "TEXT DEFAULT 'user'", 'is_premium': 'INTEGER DEFAULT 0', 'premium_since': 'TIMESTAMP', 'premium_expiry': 'TIMESTAMP',
+    'users': {'is_premium': 'INTEGER DEFAULT 0', 'premium_since': 'TIMESTAMP', 'premium_expiry': 'TIMESTAMP',
               'payment_id': 'TEXT', 'razorpay_order_id': 'TEXT', 'plan_type': 'TEXT'},
     'projects': {'slug': 'TEXT', 'tech_stack': "TEXT DEFAULT '[]'", 'is_upcoming': 'INTEGER DEFAULT 0'},
     'contacts': {'service_type': 'TEXT', 'product_type': 'TEXT', 'budget': 'TEXT', 'timeline': 'TEXT',
@@ -165,10 +169,39 @@ def init_db():
                     conn.execute(f'ALTER TABLE {table} ADD COLUMN {name} {kind}')
         if conn.execute('PRAGMA user_version').fetchone()[0] < 1:
             upgrade_to_v1(conn)
-            conn.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
+        if conn.execute('PRAGMA user_version').fetchone()[0] < 2:
+            upgrade_to_v2(conn)
+        if conn.execute('PRAGMA user_version').fetchone()[0] < 3:
+            upgrade_to_v3(conn)
+        conn.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
         conn.commit()
     finally:
         conn.close()
+
+
+def upgrade_to_v2(conn):
+    """New wording for the task software, only where the owner has not changed it."""
+    p = next(x for x in seed_products() if x['slug'] == 'task-management')
+    conn.execute('UPDATE projects SET short_desc=?, description=?, features=? WHERE slug=? AND short_desc=?',
+                 (p['short_desc'], p['description'], json.dumps(p['features']), p['slug'], 'Who is doing what, and by when.'))
+
+
+# The short lines of the version before. A product that still has its line was not changed by the owner.
+BEFORE_V3 = {'hrms': 'Attendance, leave and payroll in one place.', 'billing': 'GST invoices with CGST, SGST and IGST worked out for you.',
+             'complaint-management': 'Every complaint logged, assigned and closed.', 'task-management': 'Say it once. It gets done, checked and followed up.',
+             'property-management': 'Units, tenants, rent and dues without the spreadsheet.', 'whatsapp-bot': 'Answers common questions and captures leads on WhatsApp.'}
+
+
+def upgrade_to_v3(conn):
+    """New products, and new wording where the owner has not written an own one."""
+    for p in seed_products():
+        row = conn.execute('SELECT id, short_desc FROM projects WHERE slug=?', (p['slug'],)).fetchone()
+        if not row:
+            if p['slug'] not in BEFORE_V3 or not conn.execute('SELECT 1 FROM projects LIMIT 1').fetchone():
+                insert_product(conn, p)  # one of the older products that is missing was deleted on purpose
+        elif row['short_desc'] == BEFORE_V3.get(p['slug']):
+            conn.execute('UPDATE projects SET title=?, category=?, short_desc=?, description=?, features=?, priority=?, updated_at=CURRENT_TIMESTAMP WHERE id=?',
+                         (p['title'], p['category'], p['short_desc'], p['description'], json.dumps(p['features']), p['priority'], row['id']))
 
 
 def upgrade_to_v1(conn):

@@ -13,7 +13,7 @@ fi
 
 if [ ! -f .env ]; then
   cp .env.new .env
-  echo "Created backend/.env from the values you had before."
+  echo "Created backend/.env. Write your Gmail app password and Razorpay secret into it, or copy your old .env here."
 fi
 chmod 600 .env
 rm -f .env.new

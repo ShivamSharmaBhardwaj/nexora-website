@@ -3,19 +3,20 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, MessageCircle, Moon, Sun, UserRound, X } from 'lucide-react';
 import { company } from '../data/company';
 import { services } from '../data/offers';
+import { software } from '../data/software';
 import { useAuth } from '../lib/auth';
 import Helper from './Helper';
 import { Logo } from './Logo';
 import { cx } from './ui';
 
 const serviceLinks = Object.entries(services).map(([id, s]) => [`/services/${id}`, s.nav]);
+const softwareLinks = Object.entries(software).map(([id, s]) => [`/products/${id}`, s.nav]);
+const menuLinks = [...softwareLinks, serviceLinks[0], serviceLinks.at(-1)];
 
 function useTheme() {
-  const [dark, setDark] = useState(() => {
-    try { const t = localStorage.getItem('theme'); if (t) return t === 'dark'; } catch { /* private mode */ }
-    return false;
-  });
+  const [dark, setDark] = useState(null); // null until the browser's choice is known, so the prepared page fits
   useEffect(() => {
+    if (dark === null) { let t = null; try { t = localStorage.getItem('theme'); } catch { /* private mode */ } setDark(t === 'dark'); return; }
     document.documentElement.classList.toggle('dark', dark);
     try { localStorage.setItem('theme', dark ? 'dark' : 'light'); } catch { /* private mode */ }
   }, [dark]);
@@ -36,19 +37,19 @@ function ServicesMenu() {
   return (
     <div ref={box} className="relative">
       <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}
-        className={cx('flex items-center gap-1 rounded-full px-3 py-2 text-[17px] font-semibold hover:text-brand', pathname.startsWith('/services') ? 'text-brand' : 'text-ink')}>
+        className={cx('flex items-center gap-1 rounded-full px-3 py-2 text-[17px] font-semibold hover:text-brand', /^\/(services|products\/)/.test(pathname) ? 'text-brand' : 'text-ink')}>
         Software <ChevronDown className={cx('h-4 w-4 transition-transform', open && 'rotate-180')} aria-hidden />
       </button>
       {open && (
-        <div className="card absolute left-0 top-full mt-2 w-64 p-2 shadow-2xl shadow-navy/25">
-          {serviceLinks.map(([to, label]) => <Link key={to} to={to} className="block rounded-2xl px-4 py-2.5 font-semibold text-ink hover:bg-mist hover:text-brand">{label}</Link>)}
+        <div className="card absolute left-0 top-full mt-2 w-72 p-2 shadow-2xl shadow-navy/25">
+          {menuLinks.map(([to, label]) => <Link key={to} to={to} className="block rounded-2xl px-4 py-2 font-semibold text-ink hover:bg-mist hover:text-brand">{label}</Link>)}
         </div>
       )}
     </div>
   );
 }
 
-const main = [['/products', 'Demos'], ['/plan', 'Make a plan'], ['/tools', 'Free tools'], ['/pricing', 'Prices'], ['/testimonials', 'Reviews']];
+const main = [['/products', 'Live demos'], ['/plan', 'Make a plan'], ['/tools', 'Free tools'], ['/guides', 'Guides'], ['/pricing', 'Prices']];
 
 export default function Layout({ children }) {
   const { user } = useAuth();
@@ -80,7 +81,7 @@ export default function Layout({ children }) {
             <div className="wrap grid gap-0.5 py-4">
               {[...main, account, ['/contact', 'Contact']].map(([to, label]) => <NavLink key={to} to={to} className="rounded-lg px-3 py-3 text-lg font-semibold text-ink">{label}</NavLink>)}
               <p className="mt-3 border-t border-line px-3 pb-1 pt-4 text-sm font-semibold">Software</p>
-              {serviceLinks.map(([to, label]) => <NavLink key={to} to={to} className="rounded-lg px-3 py-2.5 font-medium text-ink">{label}</NavLink>)}
+              {menuLinks.map(([to, label]) => <NavLink key={to} to={to} className="rounded-lg px-3 py-2.5 font-medium text-ink">{label}</NavLink>)}
             </div>
           </nav>
         )}
@@ -89,13 +90,14 @@ export default function Layout({ children }) {
       <main id="main" className="flex-1">{children}</main>
 
       <footer className="mt-24 bg-navy text-[#C9D7E8]">
-        <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.3fr]">
+        <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1.1fr_1fr_1fr_1.3fr]">
           <div>
             <Logo light />
             <p className="mt-4 max-w-xs leading-relaxed">Nipun, skilled. Yantra, machine. Business software and websites from Agra, since March 2024.</p>
           </div>
-          <FootList title="Software" links={serviceLinks} />
-          <FootList title="Website" links={[...main, ['/contact', 'Contact'], account]} />
+          <FootList title="Software" links={softwareLinks} />
+          <FootList title="Services" links={[...serviceLinks, ['/pricing', 'Prices'], ['/plan', 'Make a plan']]} />
+          <FootList title="Learn" links={[['/products', 'Live demos'], ['/guides', 'Guides'], ['/faq', 'Questions'], ['/tools', 'Free tools'], ['/testimonials', 'Reviews'], ['/about', 'About us'], ['/contact', 'Contact'], account]} />
           <div>
             <h3 className="mb-3 font-semibold !text-white">Contact</h3>
             <ul className="space-y-2.5">
@@ -116,7 +118,7 @@ export default function Layout({ children }) {
           </div>
         </div>
       </footer>
-      {pathname !== '/' && !pathname.startsWith('/admin') && <Helper />}
+      {pathname !== '/' && !/^\/(admin|demos)/.test(pathname) && <Helper />}
     </div>
   );
 }

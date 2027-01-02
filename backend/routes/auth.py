@@ -86,9 +86,9 @@ def forgot_password():
     user = _find(email)
     if user:
         link = f"{SITE_URL}/reset-password#{make_token(user, 'reset')}"
-        mailer.send(user['email'], 'Set a new Krynova password',
+        mailer.send(user['email'], 'Set a new Nipunantra password',
                     f"Hello {user['name']},\n\nUse this link to set a new password. It works once, for one hour:\n\n{link}\n\n"
-                    "If you did not ask for this, ignore this email; nothing has changed.\n\nKrynova Technologies")
+                    "If you did not ask for this, ignore this email; nothing has changed.\n\nNipunantra")
     return jsonify(message='If that email has an account, a link is on its way. Check spam too.')
 
 

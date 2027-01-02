@@ -20,7 +20,7 @@ def send(to, subject, text, reply_to=None):
     try:
         msg = EmailMessage()
         msg['Subject'] = ' '.join(subject.split())[:180]
-        msg['From'] = f'Krynova Technologies <{EMAIL_USER}>'
+        msg['From'] = f'Nipunantra <{EMAIL_USER}>'
         msg['To'] = to
         if reply_to:
             msg['Reply-To'] = reply_to

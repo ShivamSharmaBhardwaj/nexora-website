@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Check } from 'lucide-react';
 import { Alert, date, PageHead, rupees, Spinner } from '../components/ui';
 import { api } from '../lib/api';
+import { software } from '../data/software';
 import { useAuth } from '../lib/auth';
 import { Packages } from './Home';
 
@@ -49,7 +50,8 @@ export default function Pricing() {
   return (
     <>
       <PageHead title="Pricing">Websites and software are priced per project. The online tools are free every day, with a paid plan for heavy use.</PageHead>
-      <section className="wrap"><h2 className="!text-2xl">Websites</h2><Packages /></section>
+      <section className="wrap"><h2 className="!text-3xl">Software</h2><p className="mt-3 max-w-2xl text-lg">Starting prices for a small business, with setup and training. You get the final price in writing before work starts.</p><ul className="mt-6 grid gap-x-10 sm:grid-cols-2">{Object.entries(software).map(([k, s]) => <li key={k} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-t border-line py-4"><Link className="text-lg font-bold text-ink hover:text-brand" to={`/products/${k}`}>{s.nav}</Link><span>{s.from ? <b className="text-ink">from {rupees(s.from)}</b> : 'written quote'}</span></li>)}</ul></section>
+      <section className="wrap mt-16"><h2 className="!text-3xl">Websites</h2><Packages /></section>
       <section id="premium" className="mt-20 scroll-mt-16 bg-mist py-16">
         <div className="wrap">
           <h2>Premium tools</h2>

@@ -5,7 +5,7 @@ import { Alert, Choice, Field, PageHead, Spinner } from '../components/ui';
 import { company } from '../data/company';
 import { api } from '../lib/api';
 
-const interests = ['Website', 'Online store', 'HRMS', 'Property management', 'GST Billing', 'WhatsApp bot', 'Task management', 'Complaint management', 'Custom software', 'Something else'];
+const interests = ['Website', 'Online store', 'HRMS', 'Property management', 'Rent and GST billing', 'Property registry', 'WhatsApp bot', 'Task management', 'Complaint management', 'STP and solar', 'Custom software', 'Something else'];
 
 export default function Contact() {
   const [params] = useSearchParams(); const [plan] = useState(() => { try { return params.get('plan') ? JSON.parse(sessionStorage.getItem('plan')) : null; } catch { return null; } });

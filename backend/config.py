@@ -10,7 +10,11 @@ load_dotenv(BASE_DIR / '.env')
 
 DB_PATH = os.environ.get('DB_PATH') or str(BASE_DIR / 'nexora.db')
 DIST_DIR = Path(os.environ.get('DIST_DIR') or BASE_DIR.parent / 'frontend' / 'dist')
-SITE_URL = (os.environ.get('SITE_URL') or 'https://krynovatechnology.pythonanywhere.com').rstrip('/')
+# On PythonAnywhere the address comes from the account name, so it needs no setting.
+_HOME = BASE_DIR.parts[2] if len(BASE_DIR.parts) > 2 and BASE_DIR.parts[1] == 'home' else 'nipunantra'
+SITE_URL = (os.environ.get('SITE_URL') or f'https://{_HOME}.pythonanywhere.com').rstrip('/')
+BRAND = 'Nipunantra'
+PHONE, EMAIL = '+918630519082', 'princeb744@gmail.com'
 
 
 def _load_secret():
@@ -41,6 +45,10 @@ EMAIL_PASS = os.environ.get('EMAIL_PASS', '').replace(' ', '').strip()
 NOTIFY_EMAIL = os.environ.get('NOTIFY_EMAIL', '').strip() or EMAIL_USER
 
 # Free visitors: runs per tool per day. Premium has no limit.
+# Optional: a Gemini key makes the website assistant answer freely. Without it the built-in one answers.
+GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', '').strip()
+GEMINI_MODEL = os.environ.get('GEMINI_MODEL', '').strip() or 'gemini-3.8-flash'
+
 FREE_DAILY_LIMIT = int(os.environ.get('FREE_DAILY_LIMIT') or 5)
 
 # Amounts are in paise. Prices live here only; the website reads them from the API.
@@ -54,3 +62,7 @@ TOOLS = {
     'pdf-to-excel', 'image-to-pdf', 'pdf-compressor', 'merge-pdf', 'split-pdf',
     'image-resizer', 'text-to-pdf',
 }
+
+# For search engines. Bing: the code of its "meta tag" check. IndexNow: any 32 letters and digits; then run "python manage.py tell-bing".
+BING_CODE = os.environ.get('BING_CODE', '').strip()
+INDEXNOW_KEY = os.environ.get('INDEXNOW_KEY', '').strip()

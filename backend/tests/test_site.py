@@ -1,4 +1,5 @@
 """Run from the backend folder:  python -m pytest"""
+import gzip
 import hashlib
 import hmac
 import json
@@ -13,6 +14,18 @@ TMP = Path(tempfile.mkdtemp())
 (TMP / 'dist' / 'assets').mkdir(parents=True)
 (TMP / 'dist' / 'index.html').write_text('<html><head><!--PAGE_META--></head></html>')
 (TMP / 'dist' / 'assets' / 'a.js').write_text('1')
+SEED = [{k: v for k, v in p.items() if k != 'old_titles'} | {'is_upcoming': False}
+        for p in json.loads((Path(__file__).resolve().parents[1] / 'seed_products.json').read_text(encoding='utf-8'))]
+(TMP / 'dist' / 'index.html').write_text('<html><head><!--PAGE_META--></head><body><div id="root"></div></body></html>')
+(TMP / 'dist' / 'pages.json').write_text(json.dumps({'products': SEED, 'pages': {
+    p: {'title': f'T {p}', 'description': 'D', 'date': '2027-01-02', 'ld': [{'@type': 'X', 'url': f'%SITE%{p}', 'name': '</script>'}], 'html': f'<h1>Real text {p}</h1>'}
+    for p in ('/', '/products', '/products/hrms', '/demos/hrms', '/guides/x', '/products/billing')}}))
+(TMP / 'dist' / 'llms.txt').write_text('See %SITE%/faq')
+(TMP / 'dist' / 'live' / 'hrms' / 'data').mkdir(parents=True)
+(TMP / 'dist' / 'live' / 'hrms' / 'index.html').write_text('<p>demo</p>')
+(TMP / 'dist' / 'live' / 'hrms' / 'data' / 'a.json').write_text('{}')
+(TMP / 'dist' / 'live' / 'hrms' / 'data' / 'a.json.gz').write_bytes(gzip.compress(b'{}'))
+(TMP / 'dist' / 'live' / 'demo.js').write_text('1')
 os.environ.update(DB_PATH=str(TMP / 't.db'), DIST_DIR=str(TMP / 'dist'), SECRET_FILE=str(TMP / 'key'), JWT_SECRET='your_secret',
                   SECRET_KEY='', RAZORPAY_KEY_ID='rzp_test_x', RAZORPAY_KEY_SECRET='s3cret', RAZORPAY_WEBHOOK_SECRET='hook',
                   EMAIL_USER='', EMAIL_PASS='', FREE_DAILY_LIMIT='5')
@@ -199,3 +212,90 @@ def test_pages(web):
     assert 'immutable' in web.get('/assets/a.js').headers['Cache-Control']
     assert b'/demos/hrms' in web.get('/sitemap.xml').data
     assert web.get('/api/health').json == {'status': 'ok'}
+
+
+def test_assistant(web, monkeypatch):
+    from routes import assistant
+    assert web.post('/api/assistant', json={'question': 'What about SEO?', 'known': False}).json == {'reply': None}
+    monkeypatch.setattr(assistant.config, 'GEMINI_API_KEY', 'k')
+    (TMP / 'dist' / 'facts.json').write_text('{"price": "15000"}')
+    seen = []
+    monkeypatch.setattr(assistant, 'gemini', lambda s, q, **k: seen.append((s, q)) or 'From 15,000 rupees.')
+    assert web.post('/api/assistant', json={'question': 'Price?', 'known': True}).json['reply'] == 'From 15,000 rupees.'
+    assert '15000' in seen[0][0] and seen[0][1] == 'Price?'
+
+    def broken(*a, **k):
+        raise OSError('blocked')
+    monkeypatch.setattr(assistant, 'gemini', broken)
+    assert web.post('/api/assistant', json={'question': 'Price?', 'known': True}).json['reply'] is None
+    assert web.get('/api/admin/questions').status_code == 401
+    head = admin(web)
+    assert [q['answered'] for q in web.get('/api/admin/questions', headers=head).json['items']][-1] == 0
+    for _ in range(30):
+        last = web.post('/api/assistant', json={'question': 'again'})
+    assert last.json.get('limited')
+
+
+def test_enquiry_rating_and_reply(web):
+    web.post('/api/contact', json=GOOD)
+    web.post('/api/contact', json={**GOOD, 'phone': '9000000001', 'budget': '₹1 lakh to ₹5 lakh', 'timeline': 'As soon as possible'})
+    web.post('/api/contact', json={**GOOD, 'message': 'We offer SEO service and backlinks'})
+    head = admin(web)
+    rows = web.get('/api/contact', headers=head).json
+    assert [r['rating']['score'] for r in rows] == [10, 85, 30]
+    text = web.post(f"/api/admin/enquiries/{rows[1]['id']}/reply", headers=head, json={}).json['text']
+    assert 'Asha' in text and web.post(f"/api/admin/enquiries/{rows[1]['id']}/reply", json={}).status_code == 401
+
+
+def test_new_name(web):
+    home = web.get('/').data.decode()
+    assert 'Nipunantra' in home and 'ld+json' in home and 'rynova' not in home
+    assert web.get('/plan').status_code == 200
+
+
+def test_text_for_readers_without_javascript(web):
+    """Search engines and AI readers get the real page; the browser may continue it as it is."""
+    page = web.get('/products/hrms').data.decode()
+    assert 'Real text /products/hrms' in page and 'data-ready="1"' in page and 'id="products"' in page
+    assert '%SITE%' not in page and page.count('</script>') == 2  # text inside the data cannot end it
+    assert web.get('/guides/x').status_code == 200 and web.get('/guides/none').status_code == 404
+    assert '/guides/x</loc><lastmod>2027-01-02' in web.get('/sitemap.xml').data.decode()
+    assert b'%SITE%' not in web.get('/llms.txt').data
+    assert web.get('/pages.json').status_code == 301
+    small = web.get('/', headers={'Accept-Encoding': 'gzip'})
+    assert small.headers['Content-Encoding'] == 'gzip' and b'Real text' in gzip.decompress(small.data)
+
+
+def test_changed_product_shows_the_owners_words(web):
+    head = admin(web)
+    row = next(p for p in web.get('/api/projects').json if p['slug'] == 'billing')
+    web.put(f"/api/projects/{row['id']}", headers=head, json={**row, 'description': 'My own <b>words</b> here'})
+    page = web.get('/products/billing').data.decode()
+    assert 'My own &lt;b&gt;words' in page and 'data-ready' not in page and 'Real text' not in page
+    web.put(f"/api/projects/{row['id']}", headers=head, json=row)
+
+
+def test_live_demos(web):
+    r = web.get('/live/hrms/hiring')
+    assert b'demo' in r.data and "frame-ancestors 'self'" in r.headers['Content-Security-Policy'] and r.headers['X-Robots-Tag'] == 'noindex'
+    assert web.get('/').headers['X-Frame-Options'] == 'DENY'
+    assert web.get('/live/demo.js').data == b'1' and web.get('/live/hrms').status_code == 301
+    assert web.get('/live/hrms/data/a.json', headers={'Accept-Encoding': 'gzip'}).headers['Content-Encoding'] == 'gzip'
+    for path in ('/live/none/', '/live/hrms/data/b.json', '/live/hrms/api/x', '/live/../app.py', '/live/hrms/../../../backend/app.py'):
+        assert web.get(path).status_code == 404, path
+
+
+def test_upgrade_from_version_2(tmp_path, monkeypatch):
+    import db
+    monkeypatch.setattr(db, 'DB_PATH', str(tmp_path / 'old.db'))
+    db.init_db()
+    with db.get_db() as c:
+        c.execute("DELETE FROM projects WHERE slug IN ('estate-registry', 'stp-solar', 'whatsapp-bot')")  # the last one was deleted by the owner
+        c.execute("UPDATE projects SET title='HRMS', short_desc=? WHERE slug='hrms'", (db.BEFORE_V3['hrms'],))
+        c.execute("UPDATE projects SET short_desc='My own line' WHERE slug='billing'")
+        c.execute('PRAGMA user_version=2')
+    db.init_db()
+    with db.get_db() as c:
+        rows = {r['slug']: r['short_desc'] for r in c.execute('SELECT slug, short_desc FROM projects')}
+    assert {'estate-registry', 'stp-solar'} <= set(rows) and 'whatsapp-bot' not in rows
+    assert rows['billing'] == 'My own line' and rows['hrms'] != db.BEFORE_V3['hrms']
