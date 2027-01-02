@@ -1,0 +1,641 @@
+# Nipunantra
+
+> Software company in Agra, India, started in March 2024 by Shivam Sharma. Business software with live demos, and websites.
+
+Phone and WhatsApp: +91 86305 19082. Email: princeb744@gmail.com. Hours: Monday to Friday, 9 am to 6 pm.
+
+## Software
+- [TaskFlow](%SITE%/products/task-management): TaskFlow is task management software for companies where the work happens away from a desk. Price by written quote. [Live demo](%SITE%/demos/task-management)
+- [HRMS](%SITE%/products/hrms): Nipunantra HRMS follows a person from the first interview to the last day. From ₹25,000. [Live demo](%SITE%/demos/hrms)
+- [Rent and GST billing](%SITE%/products/billing): Nipunantra’s billing software makes the monthly GST bills of a commercial property: rent, CAM, water, power backup, electricity, diesel and branding. Price by written quote. [Live demo](%SITE%/demos/billing)
+- [Estate Registry Pro](%SITE%/products/estate-registry): Estate Registry Pro keeps every registry and property record in one place. Price by written quote. [Live demo](%SITE%/demos/estate-registry)
+- [Complaint Desk](%SITE%/products/complaint-management): Complaint Desk gives every complaint a number, a person and a time limit. Price by written quote. [Live demo](%SITE%/demos/complaint-management)
+- [STP and Solar Desk](%SITE%/products/stp-solar): STP and Solar Desk is a daily log for sewage treatment plants and solar plants. Price by written quote. [Live demo](%SITE%/demos/stp-solar)
+- [Property management](%SITE%/products/property-management): Property management software shows which shop, office or flat is let, who has paid and who has not. From ₹30,000. [Live demo](%SITE%/demos/property-management)
+- [WhatsApp bot](%SITE%/products/whatsapp-bot): A WhatsApp bot answers the questions you get every day, such as price, timing, location and order status, at any hour. From ₹20,000. [Live demo](%SITE%/demos/whatsapp-bot)
+
+## Websites
+- Basic website: from ₹15,000, usually 1 to 2 weeks
+- Business website: from ₹35,000, usually 2 to 4 weeks
+- Web application: from ₹75,000, usually 1 to 3 months
+
+## Guides
+- [How to split one rent between joint owners](%SITE%/guides/rent-split-joint-owners): Write down each owner’s percentage, multiply the full rent by it, and let each owner send a bill for their own part with their own GSTIN and bill number.
+- [How to work out a tenant’s electricity bill from a sub-meter](%SITE%/guides/tenant-electricity-bill): Units are this month’s reading minus last month’s reading, times the meter’s multiplier.
+- [How to share diesel generator cost between tenants](%SITE%/guides/diesel-generator-cost-sharing): Diesel used is the opening stock plus what was filled, minus the closing stock.
+- [STP daily log: what to write down and why](%SITE%/guides/stp-daily-log): Each day write the inlet and outlet meter, electricity meter, pH, how the aeration tank looks, chemicals used and anything that stopped.
+- [Is my solar plant making enough units?](%SITE%/guides/solar-plant-daily-units): Divide the day’s units by the size of the plant in kWp.
+- [Complaint response times: a starting table](%SITE%/guides/complaint-response-times): Set two times for each kind of complaint: when somebody must answer, and when it must be solved.
+- [What to ready before you start an HRMS](%SITE%/guides/hrms-checklist-india): Ready five things: a clean list of people, the salary parts of each person, leave rules with today’s balances, shifts and holidays, and your letter formats.
+- [Which papers to keep for every property](%SITE%/guides/property-papers-checklist): Keep the registered deed, the chain of earlier deeds, the mutation order, the latest land or tax record, approved plans, tax receipts, and every loan and court paper.
+- [Business software on your own computer or online?](%SITE%/guides/own-computer-or-online): Choose your own computer when most users sit in one office, the data is private and you want no monthly hosting bill.
+
+## More
+- [Questions and answers](%SITE%/faq)
+- [About](%SITE%/about)
+- [Prices](%SITE%/pricing)
+- [Free PDF, image and resume tools](%SITE%/tools)
+- [Everything in one text](%SITE%/llms-full.txt)
+
+
+# Questions
+
+**What does Nipunantra do?**
+Nipunantra makes business software and websites in Agra, India. There are eight ready systems: task management, HRMS, rent and GST billing, property registry, complaints, STP and solar plants, property management and WhatsApp bots. Each has a working demo on this website.
+
+**How much does the software cost?**
+HRMS starts at ₹25,000, property management at ₹30,000 and a WhatsApp bot at ₹20,000. Websites start at ₹15,000. The other systems are quoted in writing after a free talk, because the work differs for each business.
+
+**Are the demos the real program?**
+Yes, for task management, HRMS, billing, property registry, complaints, and STP and solar. You see the same screens a customer uses, with a sample company. Your own copy adds your logins, your data and saving.
+
+**Can the software run on our own computer?**
+Yes. Most of our systems run on an ordinary office computer with Windows, so the data stays with you. People in the office open it in a browser, and it can also be opened from outside through a secure link.
+
+**Do you work outside Agra?**
+Yes. We work with clients across India by call and screen sharing.
+
+**How do I start?**
+Send a message or call. The first talk is free, and you get a written quote with the price and the date after it. Nothing starts before you agree.
+
+**What happens after the support period?**
+You can continue on a maintenance plan, or run it yourself. We agree on this before the project starts.
+
+**How long does it take?**
+A ready system usually takes 1 to 4 weeks with training. A basic website takes 1 to 2 weeks. Software made only for you takes about 3 to 6 months, and you get working parts earlier.
+
+**Can you bring in our old data from Excel?**
+Yes. We check the lists with you, bring them in, and compare the totals with your sheets before you start.
+
+**Does the software work in Hindi?**
+Task management, complaints, and STP and solar have Hindi screens for daily work. The assistants understand Hindi, English and a mix of both.
+
+**What does the AI do?**
+It turns speech into tasks, answers questions from your own records, and warns you about late work. It asks before it sends or changes anything. The built-in assistants work without internet and know set kinds of questions.
+
+**Who owns the code?**
+This is agreed in writing before work starts.
+
+**Are the tools on this website free?**
+Yes. Twelve tools for PDFs, photos, QR codes and resumes are free a few times a day. Your files stay on your own device.
+
+**What does the name Nipunantra mean?**
+It joins two words: nipun, skilled, and yantra, machine.
+
+# TaskFlow
+%SITE%/products/task-management
+
+TaskFlow is task management software for companies where the work happens away from a desk. You say or type the work in Hindi or English, it becomes a task with a person and a date, people are reminded, and nothing counts as done until the proof is approved.
+
+For: Builders, hotels, factories, property owners and offices with several departments.
+Price: written quote
+Runs: On your own Windows computer with MySQL, or on a server. Everyone else opens it in a browser on the office network, or from outside through a secure link.
+
+- Director, GM, manager, staff: A director sees all work. A manager sees only their department. Staff see and update only their own.
+- Proof before it is closed: A photo, with the time and the distance from the site. You approve it or send it back.
+- Reminders and escalation: WhatsApp reminders before the date, and late work goes up to the next person by itself.
+- Projects and workflows: Timelines, step-by-step work with time limits, and jobs that repeat every day, week or month.
+- Requests by QR code: Customers or staff scan, fill a short form, and it becomes a task for the right person.
+- Reports and assistant: Who is overloaded, what will be late, and a weekly report. Works without internet.
+
+**Can each manager see only their own team?**
+Yes. There are five levels: admin, director, GM, manager and staff. Managers see the people of their department, and staff see only their own work.
+
+**Does it work in Hindi?**
+Yes. The screens are in English and Hindi, and you can type or speak work in Hindi, English or a mix.
+
+**Do staff need to install an app?**
+No. It opens in the phone browser. It can be added to the home screen like an app when it runs on an https address.
+
+**Can staff answer on WhatsApp instead of opening it?**
+Yes, when your WhatsApp bot is connected. They can write “tasks” for their list, or “done 245” with a photo.
+
+**Is our data stored with you?**
+No. It runs on your own computer or server, so the tasks, photos and reports stay with you.
+
+# HRMS
+%SITE%/products/hrms
+
+Nipunantra HRMS follows a person from the first interview to the last day. Hiring, offer letter, joining, attendance, leave, salary, raises and exit are connected, so a detail typed once is used in every later step.
+
+For: Companies that run salary from Excel or registers, from a few people to several departments.
+Price: from ₹25,000
+Runs: On your own Windows computer with MySQL, or on a server. Everyone else opens it in a browser on the office network, or from outside through a secure link.
+
+- Hiring to joining: Request, approval, interview, offer with a private link, papers and joining. The employee record is made from the offer.
+- Letters with your letterhead: Offer, appointment, confirmation, raise, transfer, experience and more, with your logo, signature and seal.
+- Attendance and leave: Daily marking or import, shifts, leave balances, approvals and a team calendar.
+- Salary: Worked out from the days present, with PF, ESI, professional tax, income tax and a payslip for each person.
+- Maker and checker: One person adds an employee, another approves. The login works only after the approval.
+- Exit: Notice, handover, final settlement and letters, in order.
+
+**What does HRMS software cost?**
+It starts at ₹25,000 for a small company. The final price depends on the number of employees and the parts you need, and you get it in writing before work starts.
+
+**Does it calculate PF and ESI?**
+Yes. PF and ESI are worked out from the salary parts you set. The rates and limits are settings, because the government changes them.
+
+**Can it make offer and appointment letters?**
+Yes, on your own letterhead with your logo, signature and seal. Have your labour adviser check the wording once before you use it.
+
+**Can employees apply for leave themselves?**
+Yes. Each employee has a login for attendance, leave, payslips, claims and letters, and sees only their own record.
+
+**Can you bring in our present data?**
+Yes, from Excel. We check it with you before the first salary is made.
+
+# Rent and GST billing
+%SITE%/products/billing
+
+Nipunantra’s billing software makes the monthly GST bills of a commercial property: rent, CAM, water, power backup, electricity, diesel and branding. It splits one rent between several owners, and raises the amount by itself when the agreement says so.
+
+For: Malls, markets, office buildings and families who own property together.
+Price: written quote
+Runs: On your own Windows computer with MySQL, or on a server. Everyone else opens it in a browser on the office network, or from outside through a secure link.
+
+- Joint owners: Each owner bills their own share with their own GSTIN, bank account and bill numbers.
+- Agreements: Start, end, lock-in and increase for each kind of bill, with the signed PDF. The rent goes up on the right day.
+- Meters and diesel: Units from the readings, fixed charge, FPPA and duty. Diesel from opening, filled and closing litres.
+- Bills in one go: Make the month for all tenants, check the drafts, approve, and download every PDF sorted by year, month and tenant.
+- Payments and dues: Receipts, TDS, advance, ledger and how old each due is.
+- GST report and old data: GST report in Excel, and your old sheets can be brought in and checked for doubles.
+
+**Can one rent be billed by several owners?**
+Yes. You write each owner’s percentage once. Every month the program makes a separate bill for each owner, with that owner’s GSTIN and number.
+
+**How is electricity billed to tenants?**
+From the meter readings: units multiplied by the rate, plus fixed charge, fuel adjustment and duty as you set them. You see the working before you approve the bill.
+
+**Does the rent increase by itself?**
+Yes. You write the percentage and the period in the agreement, for example 5% every 12 months, and the new amount starts on that date.
+
+**Can a wrong bill be corrected?**
+Yes. An admin can correct the amount. The tax is worked out again and the new PDF takes the place of the old one.
+
+**Can we keep our own invoice format?**
+Yes. You can upload a format made in Excel and choose it for a tenant.
+
+# Estate Registry Pro
+%SITE%/products/estate-registry
+
+Estate Registry Pro keeps every registry and property record in one place. For each deed you see who owns which share, the land and its area, the papers, court cases, loans and rent, and what is missing.
+
+For: Developers, families with many properties, property dealers and advocates who keep records for clients.
+Price: written quote
+Runs: On your own Windows computer with MySQL, or on a server. Everyone else opens it in a browser on the office network, or from outside through a secure link.
+
+- Deeds and owners: Sale, purchase, gift and lease deeds with each owner’s share, stamp duty and price.
+- Land and buildings: Khasra, survey or plot numbers, area in any local unit, and a map.
+- Papers: Registry, mutation, tax and plan papers on the right deed, with a list of what is missing.
+- Court cases: Case number, court, next date and notes, linked to the property.
+- Loans and dues: Loans on a property, house tax, lease rent and insurance, with reminders and who holds the original papers.
+- Bring in old records: From Excel, or many deed papers at once. Each becomes a record for you to check.
+
+**Is this connected to the government registry?**
+No. It is your own private record. It does not read or change government land records, and it does not prove ownership.
+
+**Can it read scanned Hindi deeds?**
+It can, when you connect an AI model of your choice. You check every detail before it is saved. Without a model, typed PDFs are read.
+
+**Who can see Aadhaar and PAN numbers?**
+Only people with the right to edit. Someone who may only look sees them hidden.
+
+**Does it work outside Uttar Pradesh?**
+Yes. You choose the state, the local name for a piece of land and the units. Stamp duty rates are filled in for Uttar Pradesh; for other states you add them from the state’s website.
+
+**Can we keep records of several clients?**
+Yes, as groups. For real secrecy between companies, each should have its own copy.
+
+# Complaint Desk
+%SITE%/products/complaint-management
+
+Complaint Desk gives every complaint a number, a person and a time limit. People write it without a login by scanning a QR code, follow it on a private link, and confirm when it is solved. Late complaints go up to the next person by themselves.
+
+For: Buildings, malls, housing societies, hotels, factories, schools and HR or IT help desks.
+Price: written quote
+Runs: On your own Windows computer with MySQL, or on a server. Everyone else opens it in a browser on the office network, or from outside through a secure link.
+
+- No login to complain: A QR code for each floor or shop opens the form with the place already filled in.
+- Goes to the right person: By kind of work and department, with its own time limit and questions.
+- Three late warnings: First the person, then the head, then the top. Waiting for a part does not count as late.
+- Solved means confirmed: The person gives stars or opens it again. Cost, cause and photos are kept.
+- Private complaints: Confidential kinds, and complaints without a name.
+- Reports: By place, kind, person and cause, in Excel and for printing.
+
+**Do people need an app or login to complain?**
+No. They scan a QR code or open a web page, and get a private link to follow the complaint.
+
+**What happens when nobody acts?**
+The person gets a reminder, then the department head, then the next level. You set the hours for each kind of complaint.
+
+**Can it be used for HR or IT, not only maintenance?**
+Yes. There are ready lists for property, HR, IT and others, and you can make your own kinds and questions.
+
+**Can a complaint be anonymous?**
+Yes, if you allow it. Then no name is saved at all.
+
+**How many complaints can it hold?**
+There is no set limit in the program. In practice it depends on your computer and the photos you keep.
+
+# STP and Solar Desk
+%SITE%/products/stp-solar
+
+STP and Solar Desk is a daily log for sewage treatment plants and solar plants. The operator writes the meter readings on a phone, and the program works out the water treated, units made, savings and anything outside the limits.
+
+For: Malls, hotels, hospitals, housing societies and factories with an STP, a solar plant or both.
+Price: written quote
+Runs: On your own Windows computer with MySQL, or on a server. Everyone else opens it in a browser on the office network, or from outside through a secure link.
+
+- Daily readings: Water, electricity and solar meters. A reading lower than yesterday is refused unless the meter was changed.
+- Water tests: pH, BOD, COD, TSS and others against the limits you choose, with the lab report.
+- Solar: Units per day, percent of expected, performance ratio, and money saved.
+- Chemicals and sludge: Stock, use, and a warning before it runs out.
+- Service and breakdowns: Cleaning and service on time, breakdowns with the hours lost and the cost.
+- Papers: Consent, insurance and net metering with their end dates.
+
+**Does it read the meters by itself?**
+No. The operator types what the meter or inverter shows. The program checks it and asks again when it looks wrong.
+
+**Which discharge limits does it use?**
+You can start with the ministry’s 2017 rule or the National Green Tribunal’s 2019 order. Your own consent letter from the pollution control board decides, so you can change every limit.
+
+**Can the operator use it in Hindi?**
+Yes. Each person can choose Hindi for the entry pages.
+
+**Can one person manage several plants?**
+Yes. You can add several STPs and solar plants, and compare them in one report.
+
+**Does it make the report for the pollution board?**
+It makes the log and the test history in Excel and for printing. Your board may want its own form, so check the format it asks for.
+
+# Property management
+%SITE%/products/property-management
+
+Property management software shows which shop, office or flat is let, who has paid and who has not. Lease end dates and repair requests stay with the unit, so nothing depends on memory or a spreadsheet.
+
+For: Owners and managers of shops, offices, flats and warehouses.
+Price: from ₹30,000
+Runs: On your own computer or online.
+
+- Units and tenants: What is let, what is empty, and who to call.
+- Rent and dues: Full and part payments, and what is still outstanding.
+- Leases: A warning before a lease ends.
+- Repairs: Requests logged against the unit until they are fixed.
+
+**What is the difference to the rent billing software?**
+This one is for simple rent and occupancy. Choose Rent and GST billing when you also bill CAM, electricity or diesel, or when several owners share a rent.
+
+**Can it handle several properties?**
+Yes. Units are grouped by property, and reports work for one or all of them.
+
+**Can you import our Excel list?**
+Yes. We clean the list with you and bring it in.
+
+# WhatsApp bot
+%SITE%/products/whatsapp-bot
+
+A WhatsApp bot answers the questions you get every day, such as price, timing, location and order status, at any hour. It takes the customer’s name and need, and passes the chat to a person when it should.
+
+For: Hotels, clinics, shops, schools and service companies.
+Price: from ₹20,000
+Runs: On the official WhatsApp Business Platform. Meta charges for messages separately.
+
+- Answers: Your prices, timings, location and common questions.
+- Leads: Name, number and need, saved for follow-up.
+- Order status: Customers check without calling.
+- Hand-over: A person takes over whenever it is needed.
+
+**Is a WhatsApp bot allowed?**
+Yes, on the official WhatsApp Business Platform and under Meta’s rules. Unofficial tools can get a number blocked.
+
+**What does it cost each month?**
+We charge for building it, from ₹20,000. Meta’s charge per message depends on the kind of message and changes, so we show you its present price list.
+
+**Can we change the replies ourselves?**
+Yes. You get a panel for replies and menus.
+
+# How to split one rent between joint owners
+%SITE%/guides/rent-split-joint-owners
+Updated 2027-01-02
+
+Write down each owner’s percentage, multiply the full rent by it, and let each owner send a bill for their own part with their own GSTIN and bill number. Give the last paise to one owner, so that the parts always add up to the full rent.
+
+## A worked example
+A shop pays ₹1,00,000 a month and three people own it. Two are registered for GST and the rate used here is 18%.
+| Owner | Share | Rent | GST 18% | Bill |
+|---|---|---|---|---|
+| Owner A (registered) | 50% | ₹50,000 | ₹9,000 | ₹59,000 |
+| Owner B (registered) | 25% | ₹25,000 | ₹4,500 | ₹29,500 |
+| Owner C (not registered) | 25% | ₹25,000 | none | ₹25,000 |
+| Together | 100% | ₹1,00,000 | ₹13,500 | ₹1,13,500 |
+
+
+## Does each owner get the GST limit separately?
+Advance rulings in Kerala and West Bengal looked at co-owners whose share is fixed and paid separately, and applied the registration limit to each owner’s own share, not to the whole rent. An advance ruling binds only the person who asked for it, so confirm your case with your chartered accountant.
+
+## Mistakes that cost time
+- One bill in the name of all owners. Each registered owner needs an own invoice with an own number series.
+- Three equal parts of 33.33%. They make 99.99%, so one owner should have 33.34%.
+- A rent increase applied to one owner and forgotten for another. Raise the full rent and split again.
+- A share nobody bills. Write it down as “not billed”, so the missing amount is explained.
+
+## Put it in the agreement
+Name each owner, their percentage, GSTIN and bank account in the lease. The tenant then knows why several bills arrive, and how much TDS belongs to whom.
+
+**Can one owner collect the whole rent?**
+In practice yes, and the rulings below also deal with one person collecting for the others. Each share must stay definite and be passed on. Ask your accountant how to show it in the books.
+
+**What if the shares change?**
+Use the new percentages from the first bill after the change, and leave the old bills as they are.
+
+Sources: West Bengal advance ruling 28/2019, GST Council https://www.gstcouncil.gov.in/sites/default/files/AAR/wb_aar_28_2019_21.10.2019_rst.pdf; Kerala ruling on co-owners, Taxscan https://www.taxscan.in/co-owner-obtain-gst-registration-individual-turnover-exceed-20-lakhs-aar/29439
+
+# How to work out a tenant’s electricity bill from a sub-meter
+%SITE%/guides/tenant-electricity-bill
+Updated 2027-01-02
+
+Units are this month’s reading minus last month’s reading, times the meter’s multiplier. Units times the rate gives the energy charge. Add the fixed charge for the tenant’s load, then the fuel adjustment (FPPA) and electricity duty as percentages.
+
+## The example
+The rates here are only an example. Use those on your own electricity bill for the same month.
+| Step | Working | Amount |
+|---|---|---|
+| Units | 13,390 − 12,480 = 910, multiplier 1 | 910 units |
+| Energy charge | 910 × ₹8.32 | ₹7,571.20 |
+| Fixed charge | 30 kW × ₹430 | ₹12,900.00 |
+| Together |  | ₹20,471.20 |
+| FPPA | 5.72% of ₹20,471.20 | ₹1,170.95 |
+| Duty | 7.5% of ₹20,471.20 | ₹1,535.34 |
+| Total |  | ₹23,177.49 |
+
+
+## Check these before you send it
+- The reading date is the same for every tenant, or the units are not comparable.
+- The multiplier. A meter with current transformers can need 20, 40 or more. A wrong one makes the bill many times too small or large.
+- Which amounts the percentages are charged on. Your supply company’s bill shows it.
+- Units compared with last month and with the same month last year. A jump usually means a typing mistake, a changed meter or a leak.
+
+## Common areas and losses
+All sub-meters together are always less than the main meter, because lifts, pumps, corridor lights and losses are not on any tenant’s meter. Show that difference as its own line in your records and charge it through CAM, not hidden in the unit rate.
+
+## Ask first
+Check with your supply company what it allows for sub-metering, and with your accountant whether GST applies to what you recover.
+
+**What is FPPA on an electricity bill?**
+Fuel and power purchase adjustment: a percentage the supply company adds or takes away because its cost of fuel and power changed. It can change each month.
+
+**What if the meter was changed in the month?**
+Add the units of the old meter up to its last reading and the units of the new one from its first reading.
+
+# How to share diesel generator cost between tenants
+%SITE%/guides/diesel-generator-cost-sharing
+Updated 2027-01-02
+
+Diesel used is the opening stock plus what was filled, minus the closing stock. Multiply by the price per litre, then divide the cost by a rule that every tenant has agreed to, such as load in kW or generator units.
+
+## Step 1: litres used
+Opening 420 litres, filled 300, closing 250. Used: 420 + 300 − 250 = 470 litres. At ₹92 a litre that is ₹43,240.
+
+## Step 2: divide it
+
+| Tenant | Load | Share | Amount |
+|---|---|---|---|
+| Shop 1 | 40 kW | 40% | ₹17,296 |
+| Shop 2 | 35 kW | 35% | ₹15,134 |
+| Common area | 25 kW | 25% | ₹10,810 |
+| Together | 100 kW | 100% | ₹43,240 |
+
+
+## Which rule is fair?
+
+| Rule | Good when | Weak point |
+|---|---|---|
+| By load | No generator meters | A closed shop still pays |
+| By generator units | Each tenant has a generator meter | Needs a second reading each month |
+| Fixed amount | Power cuts are few and similar | You lose money in a bad month |
+
+
+## Keep the proof
+- Measure the tank at the same mark and time each month.
+- Keep the pump bill for every filling.
+- Write the running hours. Litres per hour that suddenly rise mean a leak, a theft or a fault.
+- If two months are billed together, show both dates on the bill.
+
+**Should generator service be in the diesel bill?**
+Keep it apart. Oil, filters and service belong to a fixed power backup charge. The diesel bill then shows only litres and price, and can be checked by the tenant.
+
+# STP daily log: what to write down and why
+%SITE%/guides/stp-daily-log
+Updated 2027-01-02
+
+Each day write the inlet and outlet meter, electricity meter, pH, how the aeration tank looks, chemicals used and anything that stopped. Each week check the sludge. Each month send a sample to a laboratory and compare it with the limits in your consent letter.
+
+## The log
+
+| How often | Write down | It tells you |
+|---|---|---|
+| Every day | Inlet, outlet and reuse meters | Water treated and where the rest went |
+| Every day | Electricity meter | Cost for each thousand litres |
+| Every day | pH, colour, foam and smell | Trouble before the laboratory sees it |
+| Every day | Chemicals used and left | When to order |
+| Every week | Settled sludge and sludge removed | If the plant is overloaded |
+| Every month | Laboratory report: BOD, COD, TSS and others | If the water is inside your limits |
+
+
+## Which limits apply?
+Two sets are quoted most often. Your own consent letter from the State Pollution Control Board decides, and it can be stricter.
+| Value | Ministry rule, 13 October 2017 | NGT order, 30 April 2019 |
+|---|---|---|
+| pH | 6.5 to 9.0 | 5.5 to 9.0 |
+| BOD | 30 mg/l (20 in metro cities) | 10 mg/l |
+| TSS | below 100 mg/l (50 in metro cities) | 20 mg/l |
+| COD | not set | 50 mg/l |
+| Faecal coliform | below 1,000 MPN/100 ml | below 230, better below 100 |
+
+
+## Signs to act on
+- Outlet more than inlet: a meter is wrong, or rain water enters.
+- Electricity falls while the inlet stays the same: a blower may be off.
+- White foam for several days: the plant is young or overloaded.
+- No reading for a day: write why. A gap without a reason is the first question at an inspection.
+
+**Is a paper register enough?**
+Ask your pollution control board. A register works, but it does not warn you when a value is wrong or a day is missing.
+
+**How long should the log be kept?**
+At least as long as your consent is valid, including its renewal. Your consent letter may ask for more.
+
+Sources: Ministry reply in Parliament on G.S.R. 1265(E) of 13.10.2017 https://eparlib.nic.in/bitstream/123456789/1059301/1/AU193.pdf; CPCB report with both sets of limits, National Green Tribunal https://www.greentribunal.gov.in/sites/default/files/news_updates/Compliance%20Report%20of%20CPCB%20in%20OA%20NO%20200%20of%202014%20(M.C.Mehta%20Vs.%20UOI%20&%20Ors.).pdf
+
+# Is my solar plant making enough units?
+%SITE%/guides/solar-plant-daily-units
+Updated 2027-01-02
+
+Divide the day’s units by the size of the plant in kWp. The government’s guide says 1 kWp can make 4 to 5.5 units on a clear sunny day. Cloud, heat, dust and shade bring it down, so compare with your installer’s figure for the month.
+
+## Example: a 100 kWp plant
+
+| Check | Working | Result |
+|---|---|---|
+| Units per kWp each day | 12,000 units ÷ 100 kWp ÷ 30 days | 4.0 |
+| CUF | 12,000 ÷ (100 × 24 × 30) | 16.7% |
+| Used yourself | 9,000 × ₹8 | ₹72,000 saved |
+| Sent to the grid | 3,000 × ₹3 | ₹9,000 credit |
+
+
+## What to write each day
+- Units made, from the inverter or meter.
+- Units sent to the grid and taken from it.
+- Cloudy, rain or clear. One word is enough.
+- Any inverter alarm and the hours it was off.
+- The day the panels were washed.
+
+## When units fall
+Look for the easy causes first: dust, a new shadow from a tree or tank, a tripped string, or an inverter that stopped at noon because the grid voltage was high. Compare with the same month last year, not with last month, because the season changes the output.
+
+**What is performance ratio?**
+The units made compared with what the sunlight of that day could have given. It needs a sunlight reading, and it is fairer than units alone because it removes the weather.
+
+**How often should panels be cleaned?**
+It depends on dust. Wash one row, compare it with the next for a week, and let the difference decide.
+
+Sources: Rooftop solar questions and answers, Press Information Bureau https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc202242850101.pdf
+
+# Complaint response times: a starting table
+%SITE%/guides/complaint-response-times
+Updated 2027-01-02
+
+Set two times for each kind of complaint: when somebody must answer, and when it must be solved. Make danger the shortest, tell one level higher each time it is late, and stop the clock while you wait for a part or for the person who complained.
+
+## A table to begin with
+These are our suggestions for a building with its own staff, not a legal standard. Change them after the first month with your real figures.
+| Kind | First answer | Solved | Example |
+|---|---|---|---|
+| Danger | 10 minutes | 2 hours | Spark, person in the lift, gas smell |
+| Work is stopped | 30 minutes | 8 hours | No electricity, no water |
+| Inconvenience | 2 hours | 2 days | Tap, light, AC not cooling |
+| Request | 1 day | 7 days | Paint, new point, key copy |
+
+
+## Who is told when it is late
+- First warning: the person who has the complaint.
+- Second warning: the department head.
+- Third warning: the owner or general manager.
+
+## Make the numbers honest
+A complaint is solved when the person who wrote it says so, not when staff close it. Count the ones that were opened again. Ten quick closures with four reopened are worse than eight slow ones that stayed closed.
+
+## Look for the cause
+Every month list the same place with the same problem three times or more. Repairing that one cause usually removes more complaints than answering faster.
+
+**Should nights and Sundays count?**
+For danger, yes, always. For requests, count working hours only, and say so on the form.
+
+**What should the first answer say?**
+A name and a time: “Imran will come before 4 pm.” That alone stops most second calls.
+
+# What to ready before you start an HRMS
+%SITE%/guides/hrms-checklist-india
+Updated 2027-01-02
+
+Ready five things: a clean list of people, the salary parts of each person, leave rules with today’s balances, shifts and holidays, and your letter formats. Then make one month’s salary in the software and by your old way, and compare before you switch.
+
+## The lists
+- People: name, joining date, department, manager, bank account, UAN and ESI number.
+- Salary: basic, HRA and other parts, with the date of the last raise.
+- Leave: kinds, days in a year, what carries over, and each balance today.
+- Shifts, weekly off and holidays for each office.
+- Letters: offer, appointment, confirmation, raise, experience.
+
+## PF and ESI today
+Checked on 2 January 2027. These change, so confirm with your consultant before each financial year.
+|  | PF | ESI |
+|---|---|---|
+| Employee pays | 12% | 0.75% |
+| Employer pays | 12%, plus charges | 3.25% |
+| Monthly wage limit | ₹25,000 since 17 September 2026 (₹15,000 before) | ₹21,000 |
+
+
+## The first month
+- Keep the old sheet running for one more month.
+- Compare the net pay of every person, not only the total.
+- Find the reason for each difference. Half days and late joining are the usual ones.
+- Show five people their payslip before you send all.
+
+## Who may see salary
+Decide it before the first login. Usually HR and the owner see all, a manager sees attendance and leave but no salary, and an employee sees only their own record.
+
+**Is HR software needed for 10 people?**
+Not always. If salary takes you less than an hour a month and nobody disputes leave, a sheet is enough. It starts to pay when you have shifts, several sites or frequent joining and leaving.
+
+**How long does it take to start?**
+For a small company usually 1 to 2 weeks, and most of that is getting the lists right.
+
+Sources: PF wage limit raised to ₹25,000, Press Information Bureau https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313790&lang=2&reg=48; ESI limit and the PF change, SRF Capital https://srfcapital.studio/resources/articles/epf-wage-ceiling-25000
+
+# Which papers to keep for every property
+%SITE%/guides/property-papers-checklist
+Updated 2027-01-02
+
+Keep the registered deed, the chain of earlier deeds, the mutation order, the latest land or tax record, approved plans, tax receipts, and every loan and court paper. For each one write where the original is, who has it and when it has to be renewed.
+
+## The checklist
+
+| Paper | Land | Flat or shop | Why |
+|---|---|---|---|
+| Registered deed | yes | yes | Your purchase |
+| Earlier deeds | yes | yes | Where the seller’s right came from |
+| Mutation (dakhil kharij) | yes | yes | Your name in the revenue or municipal record |
+| Khatauni, latest | yes |  | Land record today |
+| Approved plan and completion |  | yes | What was allowed to be built |
+| House tax and lease rent receipts |  | yes | No old dues |
+| Loan and release letter | if any | if any | The bank’s charge is gone |
+| Court papers | if any | if any | Next date and orders |
+
+
+## Write these beside each paper
+- Where the original is, and who signed for it.
+- The share of each owner, adding up to 100%.
+- Area in the unit of the deed and in square metres.
+- Next date: tax, lease rent, insurance, court.
+
+## Check with the government record
+In Uttar Pradesh the khatauni is on the Bhulekh portal and registered deeds can be searched on the IGRS portal. Your own list, on paper or in software, is not proof of ownership. Before you buy, have an advocate search the record.
+
+**Is mutation proof of ownership?**
+It is mainly a record for tax and revenue. The registered deed and the chain before it matter more. Ask an advocate about your case.
+
+**Should I keep scans?**
+Yes, in two places, and never as the only copy. Scan both sides, because stamps are often on the back.
+
+Sources: UP Bhulekh, land records https://upbhulekh.gov.in; IGRS UP, registered deeds https://igrsup.gov.in
+
+# Business software on your own computer or online?
+%SITE%/guides/own-computer-or-online
+Updated 2027-01-02
+
+Choose your own computer when most users sit in one office, the data is private and you want no monthly hosting bill. Choose online when people work in many places, or when nobody can look after a computer and its backup.
+
+## Side by side
+
+|  | Own computer | Online |
+|---|---|---|
+| Monthly cost | Electricity | Hosting |
+| Without internet | Works in the office | Stops |
+| From outside | Through a secure link, while the computer is on | Always |
+| Backup | Your duty | Part of the service, but ask how often |
+| When it breaks | You need a second computer and the backup | The host repairs it |
+| Who can reach the data | You | You and the hosting company |
+
+
+## If you choose your own computer
+- Use one that stays on, with a UPS.
+- Copy the backup to another disk every week, and keep one outside the office.
+- Bring a backup back once as a test. A backup nobody has tried is only a hope.
+- Give each person an own login, and remove it on the day they leave.
+
+## You can change later
+A program that uses a normal database can move from an office computer to a server with its data. Ask for this in writing before you buy.
+
+**Is software on my own computer safer?**
+Only if you do the work: updates, passwords and a tested backup. A neglected office computer is less safe than a well kept server.

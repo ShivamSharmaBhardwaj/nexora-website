@@ -1,0 +1,222 @@
+{
+ "/": {
+  "sum": 178388012,
+  "date": "2027-01-02"
+ },
+ "/products": {
+  "sum": 659119603,
+  "date": "2027-01-02"
+ },
+ "/services/web-development-agra": {
+  "sum": 2281426451,
+  "date": "2027-01-02"
+ },
+ "/services/hrms-software": {
+  "sum": 242186782,
+  "date": "2027-01-02"
+ },
+ "/services/property-management": {
+  "sum": 2247950256,
+  "date": "2027-01-02"
+ },
+ "/services/whatsapp-automation": {
+  "sum": 3199497147,
+  "date": "2027-01-02"
+ },
+ "/services/enterprise-software": {
+  "sum": 570538213,
+  "date": "2027-01-02"
+ },
+ "/tools": {
+  "sum": 425047214,
+  "date": "2027-01-02"
+ },
+ "/tools/resume-builder": {
+  "sum": 146540207,
+  "date": "2027-01-02"
+ },
+ "/tools/cover-letter": {
+  "sum": 4031768857,
+  "date": "2027-01-02"
+ },
+ "/tools/qr-generator": {
+  "sum": 3820246206,
+  "date": "2027-01-02"
+ },
+ "/tools/pdf-to-image": {
+  "sum": 146126230,
+  "date": "2027-01-02"
+ },
+ "/tools/pdf-to-word": {
+  "sum": 4072190664,
+  "date": "2027-01-02"
+ },
+ "/tools/pdf-to-excel": {
+  "sum": 3776133512,
+  "date": "2027-01-02"
+ },
+ "/tools/image-to-pdf": {
+  "sum": 887600224,
+  "date": "2027-01-02"
+ },
+ "/tools/pdf-compressor": {
+  "sum": 1994004650,
+  "date": "2027-01-02"
+ },
+ "/tools/merge-pdf": {
+  "sum": 2094905000,
+  "date": "2027-01-02"
+ },
+ "/tools/split-pdf": {
+  "sum": 3976985853,
+  "date": "2027-01-02"
+ },
+ "/tools/image-resizer": {
+  "sum": 1335738820,
+  "date": "2027-01-02"
+ },
+ "/tools/text-to-pdf": {
+  "sum": 2036137597,
+  "date": "2027-01-02"
+ },
+ "/pricing": {
+  "sum": 167600194,
+  "date": "2027-01-02"
+ },
+ "/testimonials": {
+  "sum": 2324746574,
+  "date": "2027-01-02"
+ },
+ "/contact": {
+  "sum": 3545214836,
+  "date": "2027-01-02"
+ },
+ "/privacy-policy": {
+  "sum": 1412836012,
+  "date": "2027-01-02"
+ },
+ "/terms-of-service": {
+  "sum": 2663705028,
+  "date": "2027-01-02"
+ },
+ "/refund-policy": {
+  "sum": 2049444839,
+  "date": "2027-01-02"
+ },
+ "/plan": {
+  "sum": 2081667028,
+  "date": "2027-01-02"
+ },
+ "/guides": {
+  "sum": 2682894334,
+  "date": "2027-01-02"
+ },
+ "/faq": {
+  "sum": 1614846639,
+  "date": "2027-01-02"
+ },
+ "/about": {
+  "sum": 3313465377,
+  "date": "2027-01-02"
+ },
+ "/guides/rent-split-joint-owners": {
+  "sum": 526595701,
+  "date": "2027-01-02"
+ },
+ "/guides/tenant-electricity-bill": {
+  "sum": 3387039024,
+  "date": "2027-01-02"
+ },
+ "/guides/diesel-generator-cost-sharing": {
+  "sum": 886936435,
+  "date": "2027-01-02"
+ },
+ "/guides/stp-daily-log": {
+  "sum": 3161279265,
+  "date": "2027-01-02"
+ },
+ "/guides/solar-plant-daily-units": {
+  "sum": 2406240977,
+  "date": "2027-01-02"
+ },
+ "/guides/complaint-response-times": {
+  "sum": 1594854925,
+  "date": "2027-01-02"
+ },
+ "/guides/hrms-checklist-india": {
+  "sum": 2425151490,
+  "date": "2027-01-02"
+ },
+ "/guides/property-papers-checklist": {
+  "sum": 1184416791,
+  "date": "2027-01-02"
+ },
+ "/guides/own-computer-or-online": {
+  "sum": 2443969501,
+  "date": "2027-01-02"
+ },
+ "/products/task-management": {
+  "sum": 1366846858,
+  "date": "2027-01-02"
+ },
+ "/demos/task-management": {
+  "sum": 2280699870,
+  "date": "2027-01-02"
+ },
+ "/products/hrms": {
+  "sum": 1342765661,
+  "date": "2027-01-02"
+ },
+ "/demos/hrms": {
+  "sum": 732259004,
+  "date": "2027-01-02"
+ },
+ "/products/billing": {
+  "sum": 3501675968,
+  "date": "2027-01-02"
+ },
+ "/demos/billing": {
+  "sum": 3260956327,
+  "date": "2027-01-02"
+ },
+ "/products/estate-registry": {
+  "sum": 28305240,
+  "date": "2027-01-02"
+ },
+ "/demos/estate-registry": {
+  "sum": 4283814572,
+  "date": "2027-01-02"
+ },
+ "/products/complaint-management": {
+  "sum": 2510072879,
+  "date": "2027-01-02"
+ },
+ "/demos/complaint-management": {
+  "sum": 3262170974,
+  "date": "2027-01-02"
+ },
+ "/products/stp-solar": {
+  "sum": 3028838768,
+  "date": "2027-01-02"
+ },
+ "/demos/stp-solar": {
+  "sum": 3631458891,
+  "date": "2027-01-02"
+ },
+ "/products/property-management": {
+  "sum": 1984051756,
+  "date": "2027-01-02"
+ },
+ "/demos/property-management": {
+  "sum": 2213569720,
+  "date": "2027-01-02"
+ },
+ "/products/whatsapp-bot": {
+  "sum": 3450802143,
+  "date": "2027-01-02"
+ },
+ "/demos/whatsapp-bot": {
+  "sum": 270884530,
+  "date": "2027-01-02"
+ }
+}

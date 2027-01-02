@@ -1,0 +1,38 @@
+# Nipunantra
+
+> Software company in Agra, India, started in March 2024 by Shivam Sharma. Business software with live demos, and websites.
+
+Phone and WhatsApp: +91 86305 19082. Email: princeb744@gmail.com. Hours: Monday to Friday, 9 am to 6 pm.
+
+## Software
+- [TaskFlow](%SITE%/products/task-management): TaskFlow is task management software for companies where the work happens away from a desk. Price by written quote. [Live demo](%SITE%/demos/task-management)
+- [HRMS](%SITE%/products/hrms): Nipunantra HRMS follows a person from the first interview to the last day. From ₹25,000. [Live demo](%SITE%/demos/hrms)
+- [Rent and GST billing](%SITE%/products/billing): Nipunantra’s billing software makes the monthly GST bills of a commercial property: rent, CAM, water, power backup, electricity, diesel and branding. Price by written quote. [Live demo](%SITE%/demos/billing)
+- [Estate Registry Pro](%SITE%/products/estate-registry): Estate Registry Pro keeps every registry and property record in one place. Price by written quote. [Live demo](%SITE%/demos/estate-registry)
+- [Complaint Desk](%SITE%/products/complaint-management): Complaint Desk gives every complaint a number, a person and a time limit. Price by written quote. [Live demo](%SITE%/demos/complaint-management)
+- [STP and Solar Desk](%SITE%/products/stp-solar): STP and Solar Desk is a daily log for sewage treatment plants and solar plants. Price by written quote. [Live demo](%SITE%/demos/stp-solar)
+- [Property management](%SITE%/products/property-management): Property management software shows which shop, office or flat is let, who has paid and who has not. From ₹30,000. [Live demo](%SITE%/demos/property-management)
+- [WhatsApp bot](%SITE%/products/whatsapp-bot): A WhatsApp bot answers the questions you get every day, such as price, timing, location and order status, at any hour. From ₹20,000. [Live demo](%SITE%/demos/whatsapp-bot)
+
+## Websites
+- Basic website: from ₹15,000, usually 1 to 2 weeks
+- Business website: from ₹35,000, usually 2 to 4 weeks
+- Web application: from ₹75,000, usually 1 to 3 months
+
+## Guides
+- [How to split one rent between joint owners](%SITE%/guides/rent-split-joint-owners): Write down each owner’s percentage, multiply the full rent by it, and let each owner send a bill for their own part with their own GSTIN and bill number.
+- [How to work out a tenant’s electricity bill from a sub-meter](%SITE%/guides/tenant-electricity-bill): Units are this month’s reading minus last month’s reading, times the meter’s multiplier.
+- [How to share diesel generator cost between tenants](%SITE%/guides/diesel-generator-cost-sharing): Diesel used is the opening stock plus what was filled, minus the closing stock.
+- [STP daily log: what to write down and why](%SITE%/guides/stp-daily-log): Each day write the inlet and outlet meter, electricity meter, pH, how the aeration tank looks, chemicals used and anything that stopped.
+- [Is my solar plant making enough units?](%SITE%/guides/solar-plant-daily-units): Divide the day’s units by the size of the plant in kWp.
+- [Complaint response times: a starting table](%SITE%/guides/complaint-response-times): Set two times for each kind of complaint: when somebody must answer, and when it must be solved.
+- [What to ready before you start an HRMS](%SITE%/guides/hrms-checklist-india): Ready five things: a clean list of people, the salary parts of each person, leave rules with today’s balances, shifts and holidays, and your letter formats.
+- [Which papers to keep for every property](%SITE%/guides/property-papers-checklist): Keep the registered deed, the chain of earlier deeds, the mutation order, the latest land or tax record, approved plans, tax receipts, and every loan and court paper.
+- [Business software on your own computer or online?](%SITE%/guides/own-computer-or-online): Choose your own computer when most users sit in one office, the data is private and you want no monthly hosting bill.
+
+## More
+- [Questions and answers](%SITE%/faq)
+- [About](%SITE%/about)
+- [Prices](%SITE%/pricing)
+- [Free PDF, image and resume tools](%SITE%/tools)
+- [Everything in one text](%SITE%/llms-full.txt)
