@@ -1,28 +1,122 @@
 {
- "/": {"title":"Krynova Technologies | Websites and business software, Agra","description":"Websites, HRMS, property management, GST billing and WhatsApp bots for Indian businesses. Try every product as a live demo. Websites from ₹15,000."},
- "/products": {"title":"Business software with live demos | Krynova Technologies","description":"HRMS, property management, GST billing, WhatsApp bot, tasks and complaints. Open a working demo of each before you talk to us."},
- "/services/web-development-agra": {"title":"Web development in Agra | Krynova Technologies","description":"Business websites, online stores and web applications built in Agra. Clear prices from ₹15,000, usually delivered in 1 to 4 weeks."},
- "/services/hrms-software": {"title":"HRMS software for Indian businesses | Krynova Technologies","description":"Attendance, leave and payroll software set up for your office. From ₹25,000, with training included. Try the live demo."},
- "/services/property-management": {"title":"Property management software | Krynova Technologies","description":"Track units, tenants, rent and maintenance in one place. From ₹30,000. Try the live demo."},
- "/services/whatsapp-automation": {"title":"WhatsApp bots for business | Krynova Technologies","description":"Answer common questions, capture leads and share order status on WhatsApp automatically. From ₹20,000. Try the live demo."},
- "/services/enterprise-software": {"title":"Custom business software | Krynova Technologies","description":"Software built around the way your company works: ERP modules, dashboards and integrations. Quoted after a free consultation."},
- "/tools": {"title":"Free PDF, image and resume tools | Krynova Technologies","description":"12 free tools: merge, split and compress PDFs, convert to Word or Excel, resize photos, make QR codes and resumes. Files stay on your device."},
- "/tools/resume-builder": {"title":"Free resume builder with PDF download | Krynova","description":"Fill in your details, choose a template and download a clean PDF resume with selectable text."},
- "/tools/cover-letter": {"title":"Free cover letter generator | Krynova","description":"Create a cover letter from your details, edit it, and download it as PDF or Word."},
- "/tools/qr-generator": {"title":"Free QR code generator: links, UPI, WiFi, WhatsApp | Krynova","description":"Make QR codes for links, UPI payments, WhatsApp, WiFi and contact cards. Download PNG or SVG."},
- "/tools/pdf-to-image": {"title":"PDF to JPG or PNG, free | Krynova","description":"Turn PDF pages into JPG or PNG images in your browser. Your file is not uploaded."},
- "/tools/pdf-to-word": {"title":"PDF to Word converter, free | Krynova","description":"Extract the text of a PDF into an editable Word document. Works in your browser."},
- "/tools/pdf-to-excel": {"title":"PDF to Excel converter, free | Krynova","description":"Pull tables out of a PDF into Excel or CSV. Works in your browser."},
- "/tools/image-to-pdf": {"title":"JPG to PDF converter, free | Krynova","description":"Combine photos and scans into one PDF. Choose page size, order and margins."},
- "/tools/pdf-compressor": {"title":"Compress PDF online, free | Krynova","description":"Make a PDF smaller for email and form uploads, without uploading it anywhere."},
- "/tools/merge-pdf": {"title":"Merge PDF files, free | Krynova","description":"Join PDFs in the order you want. Files stay on your device."},
- "/tools/split-pdf": {"title":"Split PDF or extract pages, free | Krynova","description":"Take out the pages you need, or split a PDF into separate files."},
- "/tools/image-resizer": {"title":"Resize photo to 20KB, 50KB or any size, free | Krynova","description":"Resize photos by pixels or to a target file size for exam and government forms."},
- "/tools/text-to-pdf": {"title":"Text to PDF, free | Krynova","description":"Turn plain text into a clean PDF. English, Hindi and other languages."},
- "/pricing": {"title":"Pricing | Krynova Technologies","description":"Website packages from ₹15,000 and Premium access to the online tools from ₹99."},
- "/testimonials": {"title":"Client reviews | Krynova Technologies","description":"Reviews from people who have worked with Krynova Technologies. Share your own."},
- "/contact": {"title":"Contact | Krynova Technologies, Agra","description":"Tell us what you need built. Call or WhatsApp +91 86305 19082, or send a message."},
- "/privacy-policy": {"title":"Privacy policy | Krynova Technologies","description":"What information this website collects, why, and how to have it removed."},
- "/terms-of-service": {"title":"Terms of service | Krynova Technologies","description":"The terms for using this website and the Premium tools."},
- "/refund-policy": {"title":"Refund and cancellation policy | Krynova Technologies","description":"How Premium payments, renewals and refunds work."}
+ "/": {
+  "title": "Business software and websites in Agra, India | Nipunantra",
+  "description": "Task management, HRMS, rent and GST billing, property registry, complaints, STP and solar. Open eight live demos without signing up. Websites from ₹15,000."
+ },
+ "/products": {
+  "title": "Business software with live demos, India | Nipunantra",
+  "description": "Eight systems: tasks, HRMS, rent and GST billing, property registry, complaints, STP and solar, property management, WhatsApp bot. Open each demo free."
+ },
+ "/services/web-development-agra": {
+  "title": "Web development in Agra | Nipunantra",
+  "description": "Business websites, online stores and web applications built in Agra. Clear prices from ₹15,000, usually delivered in 1 to 4 weeks."
+ },
+ "/services/hrms-software": {
+  "title": "HRMS software for Indian businesses | Nipunantra",
+  "description": "Attendance, leave and payroll software set up for your office. From ₹25,000, with training included. Try the live demo."
+ },
+ "/services/property-management": {
+  "title": "Property management software | Nipunantra",
+  "description": "Track units, tenants, rent and maintenance in one place. From ₹30,000. Try the live demo."
+ },
+ "/services/whatsapp-automation": {
+  "title": "WhatsApp bots for business | Nipunantra",
+  "description": "Answer common questions, capture leads and share order status on WhatsApp automatically. From ₹20,000. Try the live demo."
+ },
+ "/services/enterprise-software": {
+  "title": "Custom business software | Nipunantra",
+  "description": "Software built around the way your company works: ERP modules, dashboards and integrations. Quoted after a free consultation."
+ },
+ "/tools": {
+  "title": "Free PDF, image and resume tools | Nipunantra",
+  "description": "12 free tools: merge, split and compress PDFs, convert to Word or Excel, resize photos, make QR codes and resumes. Files stay on your device."
+ },
+ "/tools/resume-builder": {
+  "title": "Free resume builder with PDF download | Nipunantra",
+  "description": "Fill in your details, choose a template and download a clean PDF resume with selectable text."
+ },
+ "/tools/cover-letter": {
+  "title": "Free cover letter generator | Nipunantra",
+  "description": "Create a cover letter from your details, edit it, and download it as PDF or Word."
+ },
+ "/tools/qr-generator": {
+  "title": "Free QR code generator: links, UPI, WiFi, WhatsApp | Nipunantra",
+  "description": "Make QR codes for links, UPI payments, WhatsApp, WiFi and contact cards. Download PNG or SVG."
+ },
+ "/tools/pdf-to-image": {
+  "title": "PDF to JPG or PNG, free | Nipunantra",
+  "description": "Turn PDF pages into JPG or PNG images in your browser. Your file is not uploaded."
+ },
+ "/tools/pdf-to-word": {
+  "title": "PDF to Word converter, free | Nipunantra",
+  "description": "Extract the text of a PDF into an editable Word document. Works in your browser."
+ },
+ "/tools/pdf-to-excel": {
+  "title": "PDF to Excel converter, free | Nipunantra",
+  "description": "Pull tables out of a PDF into Excel or CSV. Works in your browser."
+ },
+ "/tools/image-to-pdf": {
+  "title": "JPG to PDF converter, free | Nipunantra",
+  "description": "Combine photos and scans into one PDF. Choose page size, order and margins."
+ },
+ "/tools/pdf-compressor": {
+  "title": "Compress PDF online, free | Nipunantra",
+  "description": "Make a PDF smaller for email and form uploads, without uploading it anywhere."
+ },
+ "/tools/merge-pdf": {
+  "title": "Merge PDF files, free | Nipunantra",
+  "description": "Join PDFs in the order you want. Files stay on your device."
+ },
+ "/tools/split-pdf": {
+  "title": "Split PDF or extract pages, free | Nipunantra",
+  "description": "Take out the pages you need, or split a PDF into separate files."
+ },
+ "/tools/image-resizer": {
+  "title": "Resize photo to 20KB, 50KB or any size, free | Nipunantra",
+  "description": "Resize photos by pixels or to a target file size for exam and government forms."
+ },
+ "/tools/text-to-pdf": {
+  "title": "Text to PDF, free | Nipunantra",
+  "description": "Turn plain text into a clean PDF. English, Hindi and other languages."
+ },
+ "/pricing": {
+  "title": "Pricing | Nipunantra",
+  "description": "Websites from ₹15,000, HRMS from ₹25,000, property management from ₹30,000, WhatsApp bots from ₹20,000. Premium online tools from ₹99."
+ },
+ "/testimonials": {
+  "title": "Client reviews | Nipunantra",
+  "description": "Reviews from people who have worked with Nipunantra. Share your own."
+ },
+ "/contact": {
+  "title": "Contact | Nipunantra, Agra",
+  "description": "Tell us what you need built. Call or WhatsApp +91 86305 19082, or send a message."
+ },
+ "/privacy-policy": {
+  "title": "Privacy policy | Nipunantra",
+  "description": "What information this website collects, why, and how to have it removed."
+ },
+ "/terms-of-service": {
+  "title": "Terms of service | Nipunantra",
+  "description": "The terms for using this website and the Premium tools."
+ },
+ "/refund-policy": {
+  "title": "Refund and cancellation policy | Nipunantra",
+  "description": "How Premium payments, renewals, cancellations and refunds work on the Nipunantra website."
+ },
+ "/plan": {
+  "title": "Make your software plan in a minute | Nipunantra",
+  "description": "Answer five questions and get a written plan with modules, starting price and time. No sign-up."
+ },
+ "/guides": {
+  "title": "Guides: rent, electricity, STP, solar, HR | Nipunantra",
+  "description": "Short guides with worked examples: split a rent, bill a tenant's electricity, share diesel cost, keep an STP log, check solar units, prepare for an HRMS."
+ },
+ "/faq": {
+  "title": "Questions about price, demos and data | Nipunantra",
+  "description": "Answers about cost, time, Hindi, old data, own computer or online, and how each Nipunantra system works."
+ },
+ "/about": {
+  "title": "About Nipunantra, software company in Agra | Nipunantra",
+  "description": "Nipunantra is a software company in Agra started in March 2024 by Shivam Sharma. What we make, how we work and how to reach us."
+ }
 }

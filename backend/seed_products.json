@@ -1,8 +1,188 @@
 [
- {"slug":"hrms","old_titles":["HRMS System","Enterprise HRMS"],"title":"HRMS","category":"Human resources","short_desc":"Attendance, leave and payroll in one place.","description":"Keep one record for every employee, mark attendance daily, approve leave, and let payroll work itself out from the days actually worked. Built around how Indian offices run: monthly salaries, paid leave balances, PF deductions and printable salary slips.","features":["Employee records","Daily attendance","Leave requests and approvals","Payroll from days worked","PF deduction and salary slips","Department-wise reports"],"image_url":"/products/hrms.webp","demo_url":"/demos/hrms","priority":10,"is_featured":true},
- {"slug":"property-management","old_titles":["Estate Management","Property Management System","Property Management"],"title":"Property Management","category":"Real estate","short_desc":"Units, tenants, rent and dues without the spreadsheet.","description":"See which units are occupied, whose rent is due and what is still outstanding. Record payments as they arrive, track lease end dates and log maintenance requests against the right unit.","features":["Units and occupancy","Tenant and lease records","Rent collection and dues","Lease expiry tracking","Maintenance requests","Monthly collection report"],"image_url":"/products/property-management.webp","demo_url":"/demos/property-management","priority":9,"is_featured":true},
- {"slug":"billing","old_titles":["E-Billing System","E-Billing"],"title":"GST Billing","category":"Billing","short_desc":"GST invoices with CGST, SGST and IGST worked out for you.","description":"Create an invoice, add items with their GST rates, and the tax split is calculated from the place of supply. Keep track of what has been paid and what is pending.","features":["GST tax invoices","CGST/SGST and IGST split","Customer and item lists","Paid and pending tracking","Printable invoices","Sales summary"],"image_url":"/products/billing.webp","demo_url":"/demos/billing","priority":8,"is_featured":true},
- {"slug":"whatsapp-bot","old_titles":["WhatsApp Bot","WhatsApp Business Bot"],"title":"WhatsApp Bot","category":"Customer support","short_desc":"Answers common questions and captures leads on WhatsApp.","description":"A bot that greets customers, answers the questions you get every day, takes their name and requirement, and passes the conversation to a person when it should. Runs on the official WhatsApp Business Platform; Meta's own messaging charges apply.","features":["Menu and quick replies","Answers to common questions","Lead capture","Order status lookup","Hand-over to your staff","Conversation history"],"image_url":"/products/whatsapp-bot.webp","demo_url":"/demos/whatsapp-bot","priority":7,"is_featured":true},
- {"slug":"task-management","old_titles":["TODO System","Task Management System"],"title":"Task Management","category":"Productivity","short_desc":"Who is doing what, and by when.","description":"Give every task an owner, a priority and a due date, then move it across the board as work happens. Overdue work stands out, so nothing depends on somebody remembering.","features":["Task board","Owners and due dates","Priorities","Overdue highlighting","Team workload view","Progress summary"],"image_url":"/products/task-management.webp","demo_url":"/demos/task-management","priority":6,"is_featured":false},
- {"slug":"complaint-management","old_titles":["Complaint Management System"],"title":"Complaint Management","category":"Operations","short_desc":"Every complaint logged, assigned and closed.","description":"Staff or customers raise a complaint, it gets a ticket number, someone is made responsible, and its status is visible until it is resolved. Useful for housing societies, factories, offices and service teams.","features":["Ticket numbers","Assignment to staff","Status tracking","Priority levels","Search and filters","Resolution record"],"image_url":"/products/complaint-management.webp","demo_url":"/demos/complaint-management","priority":5,"is_featured":false}
+ {
+  "slug": "task-management",
+  "old_titles": [
+   "TODO System",
+   "Task Management System"
+  ],
+  "title": "Task Management",
+  "category": "Productivity",
+  "short_desc": "Say it once. It gets done, checked and followed up.",
+  "description": "Speak or paste the work in Hindi or English and it becomes tasks with a person, a date and a WhatsApp reminder. Directors see everything, managers see their department and staff see their own work. Staff send a photo as proof, you approve it, and late work goes up by itself. It runs on your own office computer.",
+  "features": [
+   "Director, GM, manager and staff levels",
+   "Tasks from voice, notes or WhatsApp text",
+   "WhatsApp reminders and escalation",
+   "Photo and location proof, with approval",
+   "Projects, timelines and workflows",
+   "Public QR forms for requests",
+   "Reports, scores and late-task warnings",
+   "Runs on your own computer"
+  ],
+  "image_url": "/products/task-management.webp",
+  "demo_url": "/demos/task-management",
+  "priority": 10,
+  "is_featured": false
+ },
+ {
+  "slug": "hrms",
+  "old_titles": [
+   "HRMS System",
+   "Enterprise HRMS"
+  ],
+  "title": "HRMS",
+  "category": "Human resources",
+  "short_desc": "Hiring, letters, attendance, leave and salary, connected.",
+  "description": "One record for every person from the first interview to the last day. Hiring, offer and appointment letters, attendance, leave, salary with PF and ESI, raises and exit follow each other, so nothing is typed twice.",
+  "features": [
+   "Hiring, offer and joining",
+   "Letters on your letterhead",
+   "Attendance, shifts and leave",
+   "Salary with PF, ESI and payslips",
+   "Maker and checker approvals",
+   "Exit and final settlement",
+   "Reports in Excel"
+  ],
+  "image_url": "/products/hrms.webp",
+  "demo_url": "/demos/hrms",
+  "priority": 9,
+  "is_featured": true
+ },
+ {
+  "slug": "billing",
+  "old_titles": [
+   "E-Billing System",
+   "E-Billing"
+  ],
+  "title": "Rent and GST billing",
+  "category": "Billing",
+  "short_desc": "Monthly GST bills for rent, CAM, electricity and diesel.",
+  "description": "Make the month’s bills for every tenant in one go: rent, CAM, water, power backup, electricity from meter readings, diesel and branding. One rent can be split between several owners, each with an own GSTIN and bill number.",
+  "features": [
+   "Rent split between joint owners",
+   "Agreements with automatic increase",
+   "Electricity from meter readings",
+   "Diesel and power backup",
+   "Bulk bills and PDF folders",
+   "Payments, TDS and dues",
+   "GST report in Excel",
+   "Old data from your sheets"
+  ],
+  "image_url": "/products/billing.webp",
+  "demo_url": "/demos/billing",
+  "priority": 8,
+  "is_featured": true
+ },
+ {
+  "slug": "estate-registry",
+  "old_titles": [],
+  "title": "Estate Registry Pro",
+  "category": "Real estate",
+  "short_desc": "Deeds, owners, papers and dates of every property.",
+  "description": "Registry and property records in one place: land, plots, flats, shops, offices and buildings, with owners and shares, papers, court cases, loans, rent and reminders.",
+  "features": [
+   "Deeds with each owner’s share",
+   "Land in any local unit, with a map",
+   "Papers and what is missing",
+   "Court cases and next dates",
+   "Loans, house tax and lease rent",
+   "Bring in old lists from Excel",
+   "Assistant in Hindi and English"
+  ],
+  "image_url": "/products/estate-registry.webp",
+  "demo_url": "/demos/estate-registry",
+  "priority": 7,
+  "is_featured": true
+ },
+ {
+  "slug": "complaint-management",
+  "old_titles": [
+   "Complaint Management System"
+  ],
+  "title": "Complaint Desk",
+  "category": "Operations",
+  "short_desc": "Every complaint gets a person, a time limit and an end.",
+  "description": "People write a complaint by QR code without a login and follow it on a private link. It goes to the right person with a time limit, late ones go up by themselves, and it closes when the person is satisfied.",
+  "features": [
+   "QR codes, no login needed",
+   "Goes to the right person by itself",
+   "Three late warnings",
+   "Photos, cost and cause",
+   "Stars and open again",
+   "Confidential complaints",
+   "Reports by place and kind"
+  ],
+  "image_url": "/products/complaint-management.webp",
+  "demo_url": "/demos/complaint-management",
+  "priority": 6,
+  "is_featured": false
+ },
+ {
+  "slug": "stp-solar",
+  "old_titles": [],
+  "title": "STP and Solar Desk",
+  "category": "Plants",
+  "short_desc": "Daily log of sewage and solar plants, with warnings.",
+  "description": "The operator writes the readings on a phone. The program works out water treated, units made and money saved, compares water tests with the limits, and reminds you of service and papers.",
+  "features": [
+   "Daily readings with checks",
+   "Water tests against the limits",
+   "Solar units and savings",
+   "Chemicals and sludge",
+   "Service and breakdowns",
+   "Consent and insurance dates",
+   "Reports for all plants"
+  ],
+  "image_url": "/products/stp-solar.webp",
+  "demo_url": "/demos/stp-solar",
+  "priority": 5,
+  "is_featured": true
+ },
+ {
+  "slug": "property-management",
+  "old_titles": [
+   "Estate Management",
+   "Property Management System",
+   "Property Management"
+  ],
+  "title": "Property Management",
+  "category": "Real estate",
+  "short_desc": "Units, tenants, rent and dues without the spreadsheet.",
+  "description": "See which units are occupied, whose rent is due and what is still outstanding. Record payments as they arrive, track lease end dates and log maintenance requests against the right unit.",
+  "features": [
+   "Units and occupancy",
+   "Tenant and lease records",
+   "Rent collection and dues",
+   "Lease expiry tracking",
+   "Maintenance requests",
+   "Monthly collection report"
+  ],
+  "image_url": "/products/property-management.webp",
+  "demo_url": "/demos/property-management",
+  "priority": 4,
+  "is_featured": true
+ },
+ {
+  "slug": "whatsapp-bot",
+  "old_titles": [
+   "WhatsApp Bot",
+   "WhatsApp Business Bot"
+  ],
+  "title": "WhatsApp Bot",
+  "category": "Customer support",
+  "short_desc": "Answers common questions and captures leads on WhatsApp.",
+  "description": "A bot that greets customers, answers the questions you get every day, takes their name and requirement, and passes the conversation to a person when it should. Runs on the official WhatsApp Business Platform; Meta's own messaging charges apply.",
+  "features": [
+   "Menu and quick replies",
+   "Answers to common questions",
+   "Lead capture",
+   "Order status lookup",
+   "Hand-over to your staff",
+   "Conversation history"
+  ],
+  "image_url": "/products/whatsapp-bot.webp",
+  "demo_url": "/demos/whatsapp-bot",
+  "priority": 3,
+  "is_featured": true
+ }
 ]
